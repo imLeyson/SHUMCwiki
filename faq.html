@@ -53,7 +53,7 @@
 <p>输入 <code class="cmd">/guide</code> 打开新手绘本，点左下角 🎁：30 茶屋币 + 面包 ×8 + 樱花树苗 ×2，每人限领一次。</p>
 
 <h3>在哪里盖房子？</h3>
-<p>三种选择：主城里租 31×31 庄园（<code class="cmd">/dipi</code>，30 币 / 7 天）、商业街租旺铺（<code class="cmd">/playershop</code>，50 币 / 7 天），或者走出任意城门去樱花山谷自由建造、用金铲子圈地（永久、免费）。详见 <a href="land.html">领地与家</a>。</p>
+<p>去<strong>主城外围</strong>：出东 / 西 / 南 / 北任意城门，走到离主城中心 116 格以外（出了主城保护范围），用金铲子圈地造家（<code class="cmd">/lingdi</code> 免费领金铲，永久、不收租金）。大家现在都在外围造家。主城里的 31×31 庄园（<code>/dipi</code>，30 币 / 7 天）只有 12 块、常常住满；开店可以租商业街旺铺（<code class="cmd">/playershop</code>，50 币 / 7 天）。详见 <a href="land.html">领地与家</a>。</p>
 
 <h3>最高能盖到多高？</h3>
 <p>主世界可以建造的范围是 <strong>Y -64 ~ 511</strong>（原版只到 319）。地形没有变，只是天空更高了。租的环城庄园和商街旺铺也不限高，能一直建到 Y 511（换模板 / 换装修会把正上方清空，见 <a href="land.html">领地与家</a>）。</p>
@@ -63,7 +63,7 @@
 <p>（2026-11-26 起每 7 天的自动重置已恢复正常，之前有一段时间没真正重建。<code class="cmd">/ziyuan</code> 面板的「⏳ 每周重置倒计时」能看到下次和上次重置时间。）</p>
 
 <h3>主城里为什么不能挖、不能放方块？</h3>
-<p>主城和环城规划区（中心周围约 ±116 格）受保护，只能在自己租的庄园、旺铺里，或搭子 / 好友授权的地方建造。出城门就能随便建。</p>
+<p>主城和环城规划区（中心周围 ±116 格）受保护，只能在自己租的庄园、旺铺里，或搭子 / 好友授权的地方建造。出城门走到离中心 116 格外就是主城外围，在那里圈地造家。</p>
 
 <h3>死了怎么办？</h3>
 <p>别慌，全服都是<strong>死亡不掉落</strong>：主世界、资源世界、下界、末地都一样，背包和经验都保留。死后聊天栏会出现可点的 <code>[↩ 回到死亡地点]</code>，点一下或输入 <code class="cmd">/back</code> 就回到倒下的地方。<strong>星渊秘境和小游戏世界里的位置不能用 /back 回去</strong>，要从星渊井 / 游园会正常进出。</p>
@@ -84,7 +84,7 @@
 <p>你刚打中别人或被人打中，15 秒内算「打架中」：不能 <code>/home</code> <code>/spawn</code> <code>/tpa</code>、不能扔东西，<strong>这时下线会直接死亡</strong>。等 15 秒就好。</p>
 
 <h3>怎么回家、回主城、去朋友那？</h3>
-<p><code class="cmd">/spawn</code> 回主城，<code class="cmd">/sethome</code> 设家、<code class="cmd">/home</code> 回家，<code class="cmd">/back</code> 回上一个位置，<code class="cmd">/tpa 玩家名</code> 请求传送到朋友身边。租了庄园可以 <code>/dipi home</code>。</p>
+<p><code class="cmd">/spawn</code> 回主城，<code class="cmd">/sethome</code> 设家、<code class="cmd">/home</code> 回家，<code class="cmd">/back</code> 回上一个位置，<code class="cmd">/tpa 玩家名</code> 请求传送到朋友身边。在主城外围造了家，站在家里 <code class="cmd">/sethome</code> 一次，以后 <code class="cmd">/home</code> 就能回去；租了庄园可以 <code>/dipi home</code>。</p>
 
 <h3>为什么同样的东西越卖越便宜？</h3>
 <p>出货有两层额度：每类玩法（鱼 / 作物 / 牧场 / 昆虫 / 工坊 / 冒险）每天前 10,000 币全价，之后 70%、超过 20,000 币后 40%；同一种东西每天前 64 件全价，之后 75%、50%。第二天零点重置。换一样东西卖就不受影响，详见 <a href="economy.html#每日额度-换着玩最划算">每日额度</a>。</p>
@@ -166,8 +166,8 @@
 <tr><td>星辉精英</td><td>夜晚野外和矿洞里随机出现的精英怪。</td></tr>
 <tr><td>秘境试炼</td><td>在野外召唤的限时 Boss 战，三个难度。</td></tr>
 <tr><td><img class="px" src="images/art/cottage.png" alt="">庄园 / 旺铺</td><td>主城里按周租的 31×31 住宅地皮（H01–H12）和商业街 15×15 店铺（01–08）。</td></tr>
-<tr><td>领地 / 领地额度</td><td>城外用金铲子圈的保护区域；圈多大扣多少额度，在线时间越长额度越多。</td></tr>
-<tr><td>自由区</td><td>城门外永久不重置、可以自由建造的樱花山谷。</td></tr>
+<tr><td>领地 / 领地额度</td><td>主城外围用金铲子圈的保护区域；圈多大扣多少额度，在线时间越长额度越多。</td></tr>
+<tr><td>主城外围</td><td>出城门、离主城中心 116 格以外的樱花山谷，永久不重置，大家在这里圈地造家。</td></tr>
 <tr><td>资源世界</td><td>每 7 天重置的采集世界（含下界、末地），死亡不掉落。</td></tr>
 <tr><td><img class="px" src="images/art/mice.png" alt="">搭子</td><td>用 <code class="cmd">/partner</code> 结成的 2–4 人合居小队，共享家园，在一起有加成。</td></tr>
 <tr><td>收集包 / 献祭</td><td>全服一起交物资修的 6 个收集包，修好后全服永久多一项特权。</td></tr>

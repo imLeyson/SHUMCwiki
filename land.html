@@ -39,21 +39,22 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">在哪安家：主城里租庄园和商铺，或者出城门在樱花山谷自由建造、圈地保护；回家、授权好友、开箱子商店</p></div></div>
+<div class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">在哪安家：大家都在<strong>主城外围</strong>造家——出城门走到离主城中心 116 格外，用金铲圈地；主城里还有名额有限的庄园和商铺。回家、授权好友、开箱子商店</p></div></div>
+<div class="callout tip"><img class="px" src="images/items/claim_wand.png" alt=""><div><p class="c-title">去哪造家：主城外围</p><p>现在大家的家都盖在<strong>主城世界的外围</strong>：出东 / 西 / 南 / 北任意一个城门，沿大道走到<strong>离主城中心 116 格以外</strong>（城门在 115 格，出门再走两步），动作栏出现「🏕 已到主城外围」就出了主城保护范围。挑一块空地，用金铲子右键两个对角圈地，你的家就圈好了。金铲子在 <code class="cmd">/lingdi</code> 领地菜单里免费领，详见下面的<a href="#主城外围圈地造家">主城外围圈地造家</a>。环城庄园只有 12 块、常常住满，满了打开 <code>/dipi</code> 也会提示你去外围。</p></div></div>
 <h2>三种安家方式</h2>
 <div class="table-wrap"><table>
-<tr><th></th><th><img class="px" src="images/art/cottage.png" alt="">环城庄园</th><th><img class="px" src="images/art/market.png" alt="">商业街旺铺</th><th><img class="px" src="images/art/map.png" alt="">城外自由区</th></tr>
-<tr><td>大小</td><td>31×31，自带一栋木屋</td><td>15×15 双层临街店，带精装店面</td><td>你圈多大就多大</td></tr>
-<tr><td>费用</td><td>30 币 / 7 天</td><td>50 币 / 7 天</td><td>免费（用领地额度）</td></tr>
-<tr><td>数量</td><td>12 块（H01–H12），每人限 1 块</td><td>8 间（01–08），每人限 1 间</td><td>不限</td></tr>
-<tr><td>到期</td><td colspan="2">不续租就自动收回，变回待租；可以提前续租叠加天数</td><td>永久，不重置</td></tr>
-<tr><td>指令</td><td><code class="cmd">/dipi</code></td><td><code class="cmd">/playershop</code></td><td>金铲子 / <code class="cmd">/lingdi</code></td></tr>
-<tr><td>能建多高</td><td colspan="2"><strong>一直到世界顶 Y 511</strong>（往下：庄园到地坪下 6 格、店铺到地坪下 4 格）</td><td>Y -64 ~ 511</td></tr>
+<tr><th></th><th><img class="px" src="images/art/map.png" alt="">主城外围（推荐）</th><th><img class="px" src="images/art/cottage.png" alt="">环城庄园</th><th><img class="px" src="images/art/market.png" alt="">商业街旺铺</th></tr>
+<tr><td>大小</td><td>你圈多大就多大</td><td>31×31，自带一栋木屋</td><td>15×15 双层临街店，带精装店面</td></tr>
+<tr><td>费用</td><td>免费（用领地额度）</td><td>30 币 / 7 天</td><td>50 币 / 7 天</td></tr>
+<tr><td>数量</td><td>不限</td><td>12 块（H01–H12），每人限 1 块，常常住满</td><td>8 间（01–08），每人限 1 间</td></tr>
+<tr><td>到期</td><td>永久，不重置</td><td colspan="2">不续租就自动收回，变回待租；可以提前续租叠加天数</td></tr>
+<tr><td>指令</td><td>金铲子 / <code class="cmd">/lingdi</code></td><td><code class="cmd">/dipi</code></td><td><code class="cmd">/playershop</code></td></tr>
+<tr><td>能建多高</td><td>Y -64 ~ 511</td><td colspan="2"><strong>一直到世界顶 Y 511</strong>（往下：庄园到地坪下 6 格、店铺到地坪下 4 格）</td></tr>
 </table></div>
-<div class="callout tip"><img class="px" src="images/items/mochi_coin.png" alt=""><div><p>新手见面礼的 30 币刚好够租一块庄园 7 天。资源世界每周重置，<strong>千万别在资源世界里盖家</strong>。</p></div></div>
+<div class="callout tip"><img class="px" src="images/items/mochi_coin.png" alt=""><div><p>在主城外围圈地不花茶屋币，只扣领地额度。资源世界每周重置，<strong>千万别在资源世界里盖家</strong>。</p></div></div>
 
 <h2>环城庄园 /dipi</h2>
-<p><code class="cmd">/dipi</code>（别名 <code>/地皮</code>、<code>/租地</code>、<code>/买地</code>）打开庄园列表：绿色是空地，左键传送到门口看房，右键直接租下。12 块庄园分布在北苑 H01–H03、南苑 H04–H06、西苑 H07–H10、东苑 H11–H12。</p>
+<p><code class="cmd">/dipi</code>（别名 <code>/地皮</code>、<code>/租地</code>、<code>/买地</code>）打开庄园列表：绿色是空地，左键传送到门口看房，右键直接租下。12 块庄园分布在北苑 H01–H03、南苑 H04–H06、西苑 H07–H10、东苑 H11–H12。<strong>名额有限、常常住满</strong>：住满时打开 <code>/dipi</code> 会在聊天里说「环城 12 块庄园现在都住满啦」，并给一个「🛡 领金铲 · 打开领地」按钮；菜单右上的金铲按钮会显示还剩几块空庄园，点它直接去领地菜单。想造家，去<a href="#主城外围圈地造家">主城外围</a>圈地就好。</p>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
 <tr><td><code>/dipi rent H05</code></td><td>租下指定庄园</td></tr>
@@ -71,11 +72,11 @@
 <p><code class="cmd">/playershop</code>（别名 <code>/玩家店铺</code>）：正南商业大街两侧 8 间 15×15 双层店铺，租下后随便改建，还能在店里开<a href="#箱子商店-cshop">箱子商店</a>。用法和庄园一样：<code>rent 01</code> / <code>renew</code> / <code>tp</code> / <code>unrent</code> / <code>trust 好友</code>，一键装修是 <code>/playershop style teashop|blacksmith|florist|empty</code>（成套 120 币，清空免费）。</p>
 <figure class="menu-shot"><a href="images/menus/full/shop_plots.png"><img src="images/menus/shop_plots.png" alt="铺位租赁 01–08（/playershop）" loading="lazy"></a><figcaption>铺位租赁 01–08（/playershop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 
-<h2>城外自由区与圈地</h2>
-<p>走出东南西北任意城门（离主城中心约 116 格以外），整片樱花山谷都能自由生存建造，开服后永不重置。主世界可以建造的高度是 <strong>Y -64 ~ 511</strong>（比原版的 319 高出近 200 格），塔楼、空中花园都放得下。为了不被别人动你的东西，记得<strong>圈地</strong>：</p>
+<h2>主城外围圈地造家</h2>
+<p>出东 / 西 / 南 / 北任意城门，沿大道走到离主城中心 <strong>116 格以外</strong>（城门在 115 格），就出了主城保护范围：动作栏会提示「🏕 已到主城外围（出了主城保护范围）· 这里起可以用金铲圈地造家」；还没走出去时会提示「还在主城保护范围里 · 再往外走」。主城外围整片樱花山谷都能自由生存建造，开服后永不重置。主世界可以建造的高度是 <strong>Y -64 ~ 511</strong>（比原版的 319 高出近 200 格），塔楼、空中花园都放得下。为了不被别人动你的东西，记得<strong>圈地</strong>：</p>
 <ul>
-  <li><strong>金铲子</strong>：手持金铲子（或杂货铺的 <img class="px" src="images/items/claim_wand.png" alt="">茶屋金铲圈地杖）分别右键两个对角方块，就能圈出一块受保护的领地，别人不能破坏或开箱。</li>
-  <li><strong>放第一个箱子</strong>：在野外放下你的第一个箱子会自动圈出 9×9。</li>
+  <li><strong>金铲子</strong>：在 <code class="cmd">/lingdi</code> 领地菜单点 🪄 领取圈地工具免费领一把（背包里已有就不重复发）。手持金铲子（或杂货铺的 <img class="px" src="images/items/claim_wand.png" alt="">茶屋金铲圈地杖）分别右键两个对角方块，就能圈出一块受保护的领地，别人不能破坏或开箱。</li>
+  <li><strong>放第一个箱子</strong>：在主城外围放下你的第一个箱子会自动圈出 9×9。</li>
   <li><strong>领地额度</strong>：圈地按面积扣「额度」（1 格 = 1×1 地面）。菜单显示新玩家初始 400 格，在线每小时再 +150 格；用金铲子手动圈的一块至少要 100 格。<code>/abandonclaim</code> 放弃领地时额度全额退回。手里拿根<strong>木棍</strong>右键可以查看附近领地的边界。</li>
   <li><code class="cmd">/lingdi</code>（别名 <code>/领地</code>、<code>/圈地</code>）：领地便携管理面板。<strong>⚡ 一键圈地</strong>以脚下为中心圈 11×11 / 15×15 / 21×21 / 25×25（消耗领地额度）；<strong>快捷扩容</strong>朝你面向的方向推出 3 / 5 / 10 / 20 格；还能看「我的领地」列表、高亮边界与中心点、管理好友权限，第 2 行是 🧩 圈新地并合并 · 📍 名字 / 传送点 · 👩‍🌾 帮工。</li>
 </ul>
@@ -160,10 +161,10 @@
 <p>杂货铺的<strong>茶屋传呼铃</strong>右键也能一键回主城。在野外设了家，你的家就会出现在 <code class="cmd">/visit</code> 邻里家园榜上，朋友可以来做客。</p>
 
 <h2>箱子商店 /cshop</h2>
-<p>在自己的店铺或庄园里摆箱子卖东西，别人来买，茶屋币自动进你的账：</p>
+<p>在自己的领地、店铺或庄园里摆箱子卖东西，别人来买，茶屋币自动进你的账：</p>
 <p>店里摆一台 3D 家具 <strong>🧾 茶屋收银柜台</strong>（柚子家具馆 1080 币）：顾客右键柜台会摇响迎客铃，直接打开你（和搭子）的在售专柜，人在店里 24 格内点商品就能买，不用传送。家怎么布置见 <a href="furniture.html">茶屋家具</a>。</p>
 <ol>
-  <li>先租旺铺 <code class="cmd">/playershop</code> 或庄园 <code class="cmd">/dipi</code>；</li>
+  <li>在主城外围自己的领地里（<code class="cmd">/lingdi</code>），或者租旺铺 <code class="cmd">/playershop</code>；</li>
   <li>放一个箱子或木桶，把要卖的东西放进去；</li>
   <li>准星对准箱子输入 <code>/cshop 单价</code>（或挂一块写着 <code>[商店]</code> 和单价的告示牌）。</li>
 </ol>
