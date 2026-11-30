@@ -65,7 +65,7 @@
 <tr><td><code class="cmd">/home</code> <code>[名称]</code></td><td></td><td>回家</td></tr>
 <tr><td><code>/delhome 名称</code></td><td></td><td>删除家</td></tr>
 <tr><td><code class="cmd">/back</code></td><td></td><td>回上次传送 / 死亡地点（死后聊天栏也有可点的 [↩ 回到死亡地点]；星渊秘境、小游戏世界里的位置回不去）</td></tr>
-<tr><td><code>/tpa 玩家</code></td><td></td><td>请求传送到好友身边</td></tr>
+<tr><td><code>/tpa 玩家</code></td><td></td><td>请求传送到好友身边；聊天栏里<strong>直接点别人的名字</strong>也会发出传送请求（对方同意才传送）</td></tr>
 <tr><td><code>/tpaccept</code> / <code>/tpdeny</code></td><td></td><td>同意 / 拒绝传送请求</td></tr>
 <tr><td><code class="cmd">/ziyuan</code></td><td>/资源 /zy /resource /caikuang</td><td>资源世界、下界、末地面板</td></tr>
 <tr><td><code class="cmd">/rtp</code></td><td>/suiji</td><td>随机传送到资源世界野外</td></tr>
@@ -82,7 +82,7 @@
 <tr><td><code>/lingdi public</code> · <code>/lingdi visit 名字</code></td><td></td><td>领地对外开放开 / 关 · 去别人对外开放的领地</td></tr>
 <tr><td><code>/lingdi rules</code> · <code>/lingdi flag 规则 on|off|default</code> · <code>/lingdi fly off|trust|all</code></td><td></td><td>⚑ 领地规则：PVP、怪物、火、爆炸、公开传送、飞行（只有主人能改），见 <a href="land.html#领地规则">领地规则</a></td></tr>
 <tr><td><code class="cmd">/places</code> <code>[名字]</code></td><td>/difang /gongkai /公开地点</td><td>🗺 公开地点：全服对外开放的领地、私人领地、小镇、公会，点一下免费传送</td></tr>
-<tr><td><code class="cmd">/town</code> <code>[found|list|apply|accept|deny|invite|tp|setspawn|unblock|plot|info|rename|settings|set|rewards|prefix|garrison|upgrade|leave|dissolve]</code></td><td>/xiaozhen /小镇</td><td>🏡 私人领地 / 🏘 小镇；<code>/town unblock [玩家名]</code> 解除被移出的人的公开传送限制，见 <a href="towns.html">私人领地与小镇</a></td></tr>
+<tr><td><code class="cmd">/town</code> <code>[found|list|apply|accept|deny|invite|tp|setspawn|unblock|switch|plot|info|rename|settings|set|rewards|prefix|garrison|upgrade|leave|dissolve]</code></td><td>/xiaozhen /小镇</td><td>🏡 私人领地 / 🏘 小镇；<code>/town unblock [玩家名]</code> 解除被移出的人的公开传送限制；当着好几处私人领地的领主时用 <code>/town switch [名字]</code> 换一处管，见 <a href="towns.html">私人领地与小镇</a></td></tr>
 <tr><td><code class="cmd">/bangong</code> <code>[agency|rename 名字]</code></td><td>/helper /bg /帮工</td><td>👩‍🌾 帮工名单 · 茶屋职介所 · 给帮工改名，见 <a href="helpers.html">领地帮工</a></td></tr>
 <tr><td><code>/trust 玩家</code> / <code>/untrust 玩家</code></td><td></td><td>授权 / 取消好友在领地里建造</td></tr>
 <tr><td><code>/trustlist</code> · <code>/extendclaim 格数</code> · <code>/abandonclaim</code></td><td></td><td>看信任名单 · 扩领地 · 放弃领地</td></tr>
@@ -143,13 +143,14 @@
 <tr><td><code class="cmd">/bundle</code></td><td>/献祭 /收集册 /community</td><td>社区献祭中心</td></tr>
 <tr><td><code class="cmd">/wonder</code></td><td>/奇观 /温泉 /qiguan</td><td>主城奇观共建</td></tr>
 <tr><td><code class="cmd">/wish</code> <code>[心愿]</code></td><td>/许愿 /xuyuan</td><td>流星雨期间对夜空许愿</td></tr>
+<tr><td><code class="cmd">/hongbao</code> <code>总额 份数 [祝福语]</code></td><td>/红包 /发红包 /抢红包 /redpacket /hb</td><td>🧧 发拼手气红包：总额 10–50000 币、最多 20 份，全服点 [🧧 抢红包]，10 分钟没抢完退回，见 <a href="social.html#红包与聊天小功能">红包与聊天小功能</a></td></tr>
 <tr><td><code class="cmd">/sit</code></td><td>/坐下 /zuo</td><td>原地坐下</td></tr>
 <tr><td><code class="cmd">/youxi</code> <code>[join|leave|info|stats|top]</code></td><td>/小游戏 /游园会 /xiaoyouxi /minigame /yy</td><td>🎪 茶屋游园会：报名、离开、玩法、战绩、跑酷排行（开局由管理员举办），见 <a href="games.html">茶屋游园会</a></td></tr>
 </table></div>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.20 / CozyGames 0.1.1 / CozyAbyss 0.9.13 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.12）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.32 / CozyGames 0.1.2 / CozyAbyss 0.9.13 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.14）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

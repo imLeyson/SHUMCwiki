@@ -73,8 +73,16 @@
 <ul>
   <li><strong>被邀请</strong>：领主 / 镇长 / 助理邀请你后，点聊天栏的 [✔ 接受]（或输入 <code>/town accept 镇名</code>，<code>/town deny 镇名</code> 婉拒）。</li>
   <li><strong>自己申请</strong>：<code>/town list</code> 打开 🗺 小镇目录，能看到每个小镇的镇长、人数、中心坐标、是否开放申请。<strong>左键传送过去看看，右键申请加入</strong>（或 <code>/town apply 镇名</code>）。镇长 / 助理在 ✉ 邀请 → 📬 入镇申请里同意后，你就成了居民。</li>
-  <li>一个人只能在<strong>一处</strong>当居民 / 助理 / 领主（镇长）；当<strong>访客</strong>可以同时挂好几处。</li>
+  <li>一个人只能在<strong>一处</strong>当居民 / 助理 / 领主（镇长）；当<strong>访客</strong>可以同时挂好几处。唯一的例外见下面的「一人多处私人领地」。</li>
   <li>想走：<code>/town leave</code>（有确认页）。你名下的子领地会自动收回。</li>
+</ul>
+
+<h2 id="一人多处私人领地">🏡 一人多处私人领地</h2>
+<p>每人默认能当 <strong>1 处</strong>私人领地的领主，普通玩家没有任何变化。少数拿到多处名额的玩家，可以同时当好几处<strong>私人领地</strong>的领主（只限私人领地；小镇仍是一人一处）：</p>
+<ul>
+  <li>主页 4 格总览多一行「🏡 我的私人领地 N / 上限」，点进去（或 <code>/town switch</code>）能看到每一处：<strong>左键管理、右键传送</strong>；没到上限时有「🏗 再建一处私人领地」。</li>
+  <li><code class="cmd">/town</code> 打开的是你<strong>脚下</strong>那一处；不在任何一处里时，打开刚选过的那处（没选过就是最早建的）。<code>/town switch 名字</code> 换一处，<code>upgrade / dissolve / setspawn / settings / leave</code> 后面也可以写名字。</li>
+  <li>当着私人领地领主的人，别处只能当访客；有好几处的领主不能把其中一处升级成小镇。</li>
 </ul>
 
 <h2>身份与权限</h2>
@@ -134,7 +142,7 @@
 <div class="table-wrap"><table>
 <tr><th>规则</th><th>默认</th><th>说明</th></tr>
 <tr><td>⚔ PVP</td><td>关</td><td>所有世界都开着 PVP，但私人领地 / 小镇里<strong>默认不能打</strong>，是安全区。打开后成员和访客在范围里能互相攻击，走进来的人会看到「⚔ 这里开着 PVP」的提醒。新手保护、同公会免伤照旧生效，见 <a href="pvp.html">PVP 与安全区</a></td></tr>
-<tr><td>🧟 怪物生成</td><td>开</td><td>关掉后自然刷怪、增援、巡逻队、袭击都不会在范围里生成（刷怪笼、刷怪蛋不受影响）</td></tr>
+<tr><td>🧟 怪物生成</td><td>开</td><td>关掉后自然刷怪、增援、巡逻队、袭击都不会在范围里生成，<strong>蝙蝠也不刷</strong>（刷怪笼、刷怪蛋、牛羊等动物不受影响）</td></tr>
 <tr><td>🔥 火势蔓延</td><td>关</td><td>关着时火不蔓延、不烧方块，岩浆和闪电不点火（打火石照常能用）</td></tr>
 <tr><td>💥 爆炸破坏</td><td>关</td><td>关着时爆炸不炸坏方块（苦力怕再也炸不了房子）</td></tr>
 <tr><td>🧭 公开传送</td><td><strong>开</strong></td><td>就是「对外开放」：不是成员也能 <code>/town tp</code> 过来逛（不能建造 / 开箱），并出现在 🗺 公开地点里。新建的默认开；老的私人领地 / 小镇（主人没亲手关过的）也已经统一打开。<strong>有传送点</strong>才会出现在公开地点里</td></tr>
@@ -240,7 +248,7 @@
 <h3>我的领地不够 1024 格怎么办？</h3>
 <p>用 <code class="cmd">/lingdi</code> 的 ⚡ 一键圈地、快捷扩容或「🧩 圈新地并合并」把地扩大。圈地额度新玩家初始 400 格，在线每小时 +150 格，攒一攒就够了。</p>
 <h3>我能同时在两个小镇吗？</h3>
-<p>当居民 / 助理 / 领主只能一处；当访客可以好几处。</p>
+<p>当居民 / 助理 / 领主只能一处；当访客可以好几处。拿到多处私人领地名额的人可以当好几处私人领地的领主，见 <a href="#一人多处私人领地">一人多处私人领地</a>。</p>
 <h3>子领地被收回，我的箱子会不会没？</h3>
 <p>收回只清权限和设置，不动任何方块。但收回后你就不能再开那里的箱子了，搬家前先把东西拿走。如果是你花钱买的子领地，只有镇长能收回，而且要按买价退钱给你。</p>
 <h3>开了 PVP 为什么还是打不了人？</h3>
@@ -252,7 +260,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.20 / CozyGames 0.1.1 / CozyAbyss 0.9.13 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.12）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.32 / CozyGames 0.1.2 / CozyAbyss 0.9.13 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.14）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

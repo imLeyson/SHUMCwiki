@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>社交 · 萌宠 · 许愿池 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="和朋友一起玩：搭子合居与默契值、串门点赞与家园名片、干杯、漂流瓶、骰子；衣橱、Tab 列表；萌宠；锦鲤许愿池与福气值；全服一起修的社区献祭和主城奇观">
+<meta name="description" content="和朋友一起玩：搭子合居与默契值、串门点赞与家园名片、干杯、漂流瓶、骰子；🧧 拼手气红包与聊天小功能；衣橱、Tab 列表；萌宠；锦鲤许愿池与福气值；全服一起修的社区献祭和主城奇观">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="社交 · 萌宠 · 许愿池 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="和朋友一起玩：搭子合居、串门点赞、干杯、漂流瓶、骰子；萌宠；锦鲤许愿池与福气值；全服一起修的社区献祭和主城奇观">
+<meta property="og:description" content="和朋友一起玩：搭子合居、串门点赞、干杯、漂流瓶、骰子；🧧 拼手气红包与聊天小功能；萌宠；锦鲤许愿池与福气值；全服一起修的社区献祭和主城奇观">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/social.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,7 +39,7 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/mice.png" alt=""><div><h1>社交 · 萌宠 · 许愿池</h1><p class="lead">和朋友一起玩：搭子合居、串门点赞、干杯、漂流瓶、骰子；萌宠；锦鲤许愿池与福气值；全服一起修的社区献祭和主城奇观</p></div></div>
+<div class="page-head"><img class="px" src="images/art/mice.png" alt=""><div><h1>社交 · 萌宠 · 许愿池</h1><p class="lead">和朋友一起玩：搭子合居、串门点赞、干杯、漂流瓶、骰子；🧧 拼手气红包与聊天小功能；萌宠；锦鲤许愿池与福气值；全服一起修的社区献祭和主城奇观</p></div></div>
 <h2>茶屋搭子 /partner</h2>
 <p><code class="cmd">/partner</code>（别名 <code>/搭子</code>、<code>/合居</code>）：和 2–4 位好友结成合居小队，共享家园。在一起（24 格内）就有加成：</p>
 <ul>
@@ -107,6 +107,20 @@
   <li>加入了 <a href="guilds.html">🛡 公会</a>或 <a href="towns.html">🏘 小镇</a>的人，称号前面还能显示【公会会标】或〔小镇名〕，用 <code>/guild prefix</code> 或 <code>/town prefix</code> 选择。</li>
 </ul>
 
+<h2 id="红包与聊天小功能">🧧 红包与聊天小功能</h2>
+<h3>🧧 拼手气红包 /hongbao</h3>
+<p><code class="cmd">/hongbao 总额 份数 [祝福语]</code>（别名 <code>/红包</code>、<code>/发红包</code>、<code>/抢红包</code>、<code>/hb</code>；钱包里「💸 转账」按钮<strong>右键</strong>也能发）：从你的茶屋币余额里扣总额，全服聊天栏冒出 <code>[🧧 抢红包]</code>，大家点一下就抢。</p>
+<ul>
+  <li>每份金额随机（拼手气），每份至少 1 币；每人每个红包只能抢一次，<strong>发红包的人自己不能抢</strong>；抢光后公布「👑 手气最佳」。</li>
+  <li>总额 <strong>10～50000</strong> 币，最多 <strong>20</strong> 份（份数不能超过总额）；祝福语最多 20 字，不写就是「恭喜发财，大吉大利」。</li>
+  <li><strong>10 分钟</strong>没抢完，剩下的钱自动退回你的余额（不在线也会退）。</li>
+  <li>同一个人两次发红包至少隔 60 秒，同时最多挂着 3 个没抢完的红包。</li>
+</ul>
+<h3>🧭 点名字请求传送</h3>
+<p>聊天栏里<strong>点别人的名字</strong>，就等于输入了 <code>/tpa 名字</code>：给对方发一个传送请求，对方点 <code>[✔ 接受]</code> 才会把你传过去，不会直接传送。鼠标悬停在名字上会有提示。</p>
+<h3>🎒 聊天里展示手上的东西</h3>
+<p>聊天时打 <code>[i]</code>、<code>[item]</code>、<code>[物品]</code> 或 <code>【物品】</code>，发出去会变成你<strong>主手物品</strong>的名字和数量（颜色按稀有度），别人鼠标悬停就能看到这件东西的完整说明。空手时原样发出；一条消息只换第一个；每人 5 秒一次；公会频道里不换。</p>
+
 <h2>萌宠乐园 /pet</h2>
 <p><code class="cmd">/pet</code>（别名 <code>/宠物</code>）：解锁后萌宠会一直跟着你，右键可以摸摸它，每只都有专属光环增益。</p>
 <div class="item-grid">
@@ -127,6 +141,7 @@
 <ul>
   <li><strong>不挡路</strong>：宠物不和人碰撞，不挤门、不卡楼梯；平时跟在你<strong>右后方</strong>，不挡视线。打怪时宠物挡在前面，这一下会打到它身后的怪；挖方块时它会立刻让开；箭、三叉戟会直接穿过宠物。你要开箱子、门、工作台时它挡着也会自己让开。</li>
   <li><strong>不吵</strong>：原版叫声全关，只在喂食、开菜单时给你轻叫一声；声音可以选 静音 / 少（默认）/ 正常。鹦鹉「学你说话」默认关，在菜单「声音」里右键打开。</li>
+  <li><strong>🪑 坐坐垫</strong>：让猫 / 狐狸 / 鹦鹉 / 熊猫坐下时（<kbd>Shift</kbd>+右键或菜单里点「坐下」），如果它身边 <strong>2 格内</strong>有空着的坐垫、椅子、凳子、沙发、被褥或床这类能坐的家具，它会跳到最近那一格上坐好，不掉下来也不乱跑；再让它跟随就跳下来。只坐你能摆家具的地方（自己的地、给了你建造信任的领地、自己租的庄园 / 店铺），已经有人坐着的位置不抢；宠物坐着的位置别人也坐不上。蜜蜂、兔子、悦灵、雨蛙、六角恐龙没有坐姿，不会跳。</li>
   <li><strong>菜单里能改</strong>：坐下 / 跟随、收起 / 召回（收起后光环和项圈被动暂停，下线也记得）、跟随距离 近 / 中 / 远、体型 小 / 正常、名牌显示、<strong>改名</strong>（最多 12 个字）、动作、项圈与零食。</li>
 </ul>
 <p><strong>💞 亲密度 1–10 级</strong>（每只宠物各算各的）：喂食 +10（每天前 10 次算），跟着你每分钟 +1（每天最多 90），最快约 7 天满级。</p>
@@ -199,7 +214,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.20 / CozyGames 0.1.1 / CozyAbyss 0.9.13 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.12）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.32 / CozyGames 0.1.2 / CozyAbyss 0.9.13 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.14）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
