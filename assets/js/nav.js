@@ -3,6 +3,7 @@
 window.SHUMC_NAV = [
   { href: "index.html",     title: "首页 · 快速上手", icon: "images/art/teahouse.png", desc: "进服前 10 分钟该做什么" },
   { href: "route.html",     title: "新手成长路线",    icon: "images/art/signpost.png", desc: "第一天、第一周做什么，每日每周清单，前期怎么赚钱" },
+  { href: "tutorial.html",  title: "新手教程与学徒套装", icon: "images/items/apprentice_journal.png", desc: "新手小庭院 7 站、新手引路人、🐹 鼠鼠学徒套装、📒 学徒手帐 5 个目标毕业、收进衣橱" },
   { href: "town.html",      title: "主城与新手引导",  icon: "images/art/torii.png",    desc: "茶屋镇、新手绘本、商业街与资源世界" },
   { href: "explore.html",   title: "资源世界探险",    icon: "images/art/map.png",      desc: "结构箱子按主题多藏茶屋道具、原版怪物掉落：奖池、概率与限制" },
   { href: "economy.html",   title: "经济 · 茶屋币",   icon: "images/art/purse.png",    desc: "怎么赚、怎么花、出货额度与每日委托" },
@@ -23,7 +24,7 @@ window.SHUMC_NAV = [
   { href: "pvp.html",       title: "PVP 与安全区",    icon: "images/items/galaxy_sword.png", desc: "哪里能打、安全区、新手保护、同公会免伤、星渊队友保护、打架中的限制" },
   { href: "guilds.html",    title: "公会",            icon: "images/art/guildcrest.png", desc: "建会与加入、公会经验与等级奖励、周任务、周榜、公会商店、银行仓库" },
   { href: "helpers.html",   title: "领地帮工",        icon: "images/items/ui_helper.png", desc: "农夫 / 茶娘 / 养殖员 / 渔夫：契约、日薪、熟练度、心情、收益估算" },
-  { href: "items.html",     title: "衣橱与新道具",    icon: "images/art/ringbox.png", desc: "衣橱与 🪽 背饰、茶托盾、茶筅短刃、星渊补给、生活工具、宠物项圈、社交道具" },
+  { href: "items.html",     title: "衣橱与新道具",    icon: "images/art/ringbox.png", desc: "衣橱（含 👘 套装）与 🪽 背饰、茶托盾、茶筅短刃、星渊补给、生活工具、宠物项圈、社交道具" },
   { href: "toys.html",      title: "野外玩具",        icon: "images/items/ui_shop_toys.png", desc: "咸鱼大棒、平底锅、竹蜻蜓、拾荒磁铁、纸飞机、星钩爪：在哪买、怎么玩、能用的地方" },
   { href: "furniture.html", title: "茶屋家具 · 家具馆", icon: "images/art/housekey.png", desc: "柚子家具馆分类与价格、3D 家具摆放规则、家具联动玩法、怎么免费拿家具" },
   { href: "models.html",    title: "模型展示",        icon: "images/art/crate.png",    desc: "68 件茶屋家具与 13 种星渊怪物 / 首领的 3D 模型渲染图" },

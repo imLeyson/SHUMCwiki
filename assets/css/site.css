@@ -164,6 +164,8 @@ th, td { padding: 8px 12px; text-align: left; vertical-align: top; border-bottom
 th { background: var(--paper-3); color: var(--ink); white-space: nowrap; }
 tr:nth-child(even) td { background: #fffdf6; }
 td img.px { width: 32px; height: 32px; vertical-align: middle; margin-right: 6px; }
+td.nm { min-width: 6.5em; font-weight: 700; }
+td small { color: var(--ink-3); font-size: 13px; }
 
 /* ---------- 提示框 ---------- */
 .callout {
