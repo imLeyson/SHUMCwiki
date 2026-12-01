@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>私人领地与小镇 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="带朋友一起住：私人领地与小镇的建立、成员身份、子领地出售、小镇规则与飞行、繁荣度奖励、传送点与公开地点">
+<meta name="description" content="把领地升级成和朋友一起住的私人领地或小镇：身份、子领地、规则、繁荣度、公开地点">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="私人领地与小镇 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="带朋友一起住：私人领地与小镇的建立、成员身份、子领地出售、小镇规则与飞行、繁荣度奖励、传送点与公开地点">
+<meta property="og:description" content="把领地升级成和朋友一起住的私人领地或小镇：身份、子领地、规则、繁荣度、公开地点">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/towns.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,8 +39,8 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/townhall.png" alt=""><div><h1>私人领地与小镇</h1><p class="lead">带朋友一起住：私人领地与小镇的建立、成员身份、子领地出售、小镇规则与飞行、繁荣度奖励、传送点与公开地点</p></div></div>
-<div class="callout info"><img class="px" src="images/art/townhall.png" alt=""><div><p class="c-title">一句话</p><p>把你在城外圈的一块领地，升级成能带朋友一起住的 <strong>🏡 私人领地</strong>（最多 8 位成员）或 <strong>🏘 小镇</strong>（成员不限、能开放申请）。领主 / 镇长给大家分身份和权限、划子领地（可以送也可以卖）、定小镇规则（PVP、怪物、火、爆炸、飞行），还能设传送点、对外开放让全服来逛。不收税、不收维护费。</p></div></div>
+<div class="page-head"><img class="px" src="images/art/townhall.png" alt=""><div><h1>私人领地与小镇</h1><p class="lead">把领地升级成和朋友一起住的私人领地或小镇：身份、子领地、规则、繁荣度、公开地点</p></div></div>
+<p>不收税、不收维护费。</p>
 
 <h2>私人领地和小镇有什么不同</h2>
 <div class="table-wrap"><table>
@@ -54,36 +54,28 @@
 <tr><td>子领地、规则、🕊 飞行、个性设置</td><td>✔</td><td>✔</td></tr>
 <tr><td>🌟 繁荣度与奖励</td><td>—</td><td>✔</td></tr>
 </table></div>
-<p>「格」是地面面积（1 格 = 1×1），和圈地额度是同一个单位。面积不够？先用 <code class="cmd">/lingdi</code> 的「🧩 圈新地并合并」把领地扩大，见 <a href="land.html#圈新地并合并">领地与家</a>。</p>
+<p>面积不够用 <a href="land.html#圈新地并合并">🧩 圈新地并合并</a> 扩大。</p>
 
 <h2>从零开始：建一个自己的小镇</h2>
 <ol>
-  <li><strong>圈一块够大的地</strong>：在城外自由区用金铲子或 <code class="cmd">/lingdi</code> 圈地，面积达到 1024 格（私人领地）或 4096 格（小镇）。主城保护区和资源世界里不行。</li>
-  <li><strong>站进这块地里</strong>，输入 <code class="cmd">/town</code>（别名 <code>/xiaozhen</code>、<code>/小镇</code>），或在主菜单（<kbd>Shift</kbd>+<kbd>F</kbd>）「🏘 领地与社群」那一行点 🏘 小镇。</li>
-  <li>点 <strong>🏗 建立</strong>：<strong>左键 = 私人领地，右键 = 小镇</strong>，然后在聊天栏输入名字。也可以直接输入 <code>/town found manor 名字</code> 或 <code>/town found town 名字</code>。</li>
-  <li>名字 <strong>2–12 个字</strong>，只能用汉字、字母、数字和下划线，不能和别的私人领地 / 小镇重名（不分大小写）。领地原来的信任名单会保留。</li>
-  <li><strong>传送点</strong>：建好时会<strong>自动设在你脚下</strong>（脚下站不稳就放在领地中心最高处的上一格），聊天栏会写坐标。想换地方：站在领地里能站稳的地方，主页点 📍 或输入 <code>/town setspawn</code>。成员以后随时 <code>/town tp</code> 就能回来。</li>
-  <li><strong>邀请朋友</strong>：<code>/town invite 玩家名</code>（对方必须在线，聊天栏会弹出 [✔ 接受] [✖ 拒绝]，5 分钟内有效）。默认以居民身份加入，写 <code>/town invite 玩家名 visitor</code> 就是邀请成访客。</li>
-  <li><strong>定规则</strong>：主页 ⚑ 规则里开关 PVP、怪物、火、爆炸、公开传送、飞行等（见下）。新建的私人领地 / 小镇 <strong>🧭 公开传送默认是开的</strong>，全服都能从 🗺 公开地点传送过来逛（不能建造、不能开箱）；不想公开就在 ⚑ 规则里关掉。</li>
+  <li>城外圈一块 ≥1024 格（私人领地）或 ≥4096 格（小镇）的地。</li>
+  <li>站在地里 <code class="cmd">/town</code>（<code>/小镇</code>）→ 🏗 建立：<strong>左键私人领地，右键小镇</strong>，聊天栏输名字（2–12 字，不重名）。或 <code>/town found manor|town 名字</code>。</li>
+  <li>传送点自动设在脚下；换位置用 <code>/town setspawn</code>。成员 <code>/town tp</code> 免费回来。</li>
+  <li>邀请：<code>/town invite 玩家名 [visitor]</code>（对方在线，5 分钟内接受）。</li>
+  <li>⚑ 规则里定 PVP、怪物、飞行等。🧭 公开传送默认开，不想公开就关掉。</li>
 </ol>
-<div class="callout tip"><img class="px" src="images/items/mochi_coin.png" alt=""><div><p>先建<strong>私人领地</strong>（免费）和朋友住着，等人多了、地扩到 4096 格以后，领主在 ⚙ 升级 / 解散 → ⬆ <strong>升级成小镇</strong>（<code>/town upgrade</code>，补 500 币）。私人领地的成员、子领地、设置都会保留。</p></div></div>
+<p>💡 先建免费的私人领地，地扩到 4096 格后 <code>/town upgrade</code> 补 500 币升小镇，成员和设置都保留。</p>
 <figure class="menu-shot"><a href="images/menus/tg_town_main.png"><img src="images/menus/tg_town_main.png" alt="小镇主页（/town）" loading="lazy"></a><figcaption>小镇主页（/town）菜单底图 · 名字只是示例</figcaption></figure>
 
 <h2>怎么加入别人的小镇</h2>
 <ul>
-  <li><strong>被邀请</strong>：领主 / 镇长 / 助理邀请你后，点聊天栏的 [✔ 接受]（或输入 <code>/town accept 镇名</code>，<code>/town deny 镇名</code> 婉拒）。</li>
-  <li><strong>自己申请</strong>：<code>/town list</code> 打开 🗺 小镇目录，能看到每个小镇的镇长、人数、中心坐标、是否开放申请。<strong>左键传送过去看看，右键申请加入</strong>（或 <code>/town apply 镇名</code>）。镇长 / 助理在 ✉ 邀请 → 📬 入镇申请里同意后，你就成了居民。</li>
-  <li>一个人只能在<strong>一处</strong>当居民 / 助理 / 领主（镇长）；当<strong>访客</strong>可以同时挂好几处。唯一的例外见下面的「一人多处私人领地」。</li>
-  <li>想走：<code>/town leave</code>（有确认页）。你名下的子领地会自动收回。</li>
+  <li><strong>被邀请</strong>：点 [✔ 接受]，或 <code>/town accept|deny 镇名</code>。</li>
+  <li><strong>申请</strong>：<code>/town list</code> 小镇目录，左键传送看看，右键申请（或 <code>/town apply 镇名</code>），镇长 / 助理同意后成为居民。</li>
+  <li>居民及以上只能在<strong>一处</strong>；访客可以挂多处。<code>/town leave</code> 退出（子领地自动收回）。</li>
 </ul>
 
 <h2 id="一人多处私人领地">🏡 一人多处私人领地</h2>
-<p>每人默认能当 <strong>1 处</strong>私人领地的领主，普通玩家没有任何变化。少数拿到多处名额的玩家，可以同时当好几处<strong>私人领地</strong>的领主（只限私人领地；小镇仍是一人一处）：</p>
-<ul>
-  <li>主页 4 格总览多一行「🏡 我的私人领地 N / 上限」，点进去（或 <code>/town switch</code>）能看到每一处：<strong>左键管理、右键传送</strong>；没到上限时有「🏗 再建一处私人领地」。</li>
-  <li><code class="cmd">/town</code> 打开的是你<strong>脚下</strong>那一处；不在任何一处里时，打开刚选过的那处（没选过就是最早建的）。<code>/town switch 名字</code> 换一处，<code>upgrade / dissolve / setspawn / settings / leave</code> 后面也可以写名字。</li>
-  <li>当着私人领地领主的人，别处只能当访客；有好几处的领主不能把其中一处升级成小镇。</li>
-</ul>
+<p>默认每人 1 处。拿到多处名额的玩家可当多处<strong>私人领地</strong>领主（小镇仍一人一处）：主页「🏡 我的私人领地」或 <code>/town switch [名字]</code> 切换（左键管理、右键传送）。<code class="cmd">/town</code> 打开脚下那处。这类领主别处只能当访客，也不能升小镇。</p>
 
 <h2>身份与权限</h2>
 <div class="table-wrap"><table>
@@ -93,44 +85,36 @@
 <tr><td>助理</td><td>居民能做的全部 + 管访客和居民、发邀请、处理入镇申请、划 / 分配 / 出售子领地（领主可以在个性设置里逐项关掉）</td></tr>
 <tr><td>领主 / 镇长</td><td>全部：规则、传送点、任免助理、改名、转让、升级、解散</td></tr>
 </table></div>
-<p>在 👥 <strong>成员管理</strong>里：<strong>左键升职</strong>（访客 → 居民 → 助理）、<strong>右键降职</strong>、<kbd>Shift</kbd>+右键<strong>移出</strong>，领主 <kbd>Shift</kbd>+左键可以把领地<strong>转让</strong>给这位成员（接手的人要有足够的圈地额度装下这块地）。助理不能动领主和别的助理。</p>
+<p>👥 成员管理：<strong>左键升职、右键降职</strong>、<kbd>Shift</kbd>+右键移出；领主 <kbd>Shift</kbd>+左键<strong>转让</strong>（对方要有够的圈地额度）。身份名可在个性设置里改。</p>
 <h3 id="被移出的人">🚫 被移出的人</h3>
-<ul>
-  <li>被领主 / 镇长 / 助理<strong>移出</strong>的人，就算这里开着 🧭 公开传送也<strong>传送不过来</strong>，🗺 公开地点、小镇目录、<code>/town tp</code> 的 Tab 补全里也看不到这一处（别的公开地点照常）。自己退出的不算。</li>
-  <li>TA 重新被邀请、申请通过（或随公会驻扎加入）后自动解除。</li>
-  <li><strong>解除</strong>：👥 成员管理里写着「被移出 N 人」，能管成员的人左键打开 🚫 <strong>被移出的人</strong>，点某人「解除」；也可以 <code>/town unblock 玩家名</code>（不写名字 = 打开这一页，名字不分大小写）。只有领主 / 镇长和有「任免 / 移出成员」权限的助理能解除。</li>
-  <li>解除后 TA 又能公开传送过来、又能在公开地点看到这里，但<strong>不会自动重新加入</strong>。没有时限，一直有效到解除或重新加入。名单超过 14 人时菜单只列前 14 个，其余用指令。</li>
-</ul>
-<p>「访客 / 居民 / 助理」这三个叫法可以改成你们自己的（见下面「个性设置」）。</p>
+<p>被移出的人（自己退出的不算）不能公开传送过来，也看不到这里。重新加入后自动解除；也可在成员管理 → 🚫 被移出的人点「解除」，或 <code>/town unblock 玩家名</code>。解除不会自动让 TA 重新加入。</p>
 <figure class="menu-shot"><a href="images/menus/tg_town_members.png"><img src="images/menus/tg_town_members.png" alt="成员管理" loading="lazy"></a><figcaption>👥 成员管理菜单底图</figcaption></figure>
 
 <h2>子领地：分给居民的小块地</h2>
-<p>子领地是小镇里划给某位居民的一块地，只有它的主人和主人信任的人能在里面动手（领主 / 镇长兜底也可以）。小镇的子领地数量有上限，随繁荣度等级提高（见下）。</p>
+<p>划给某位居民的一块地，只有主人和主人信任的人能动。数量上限随<a href="#小镇繁荣度">繁荣度</a>提高。</p>
 <h3>划子领地</h3>
-<ol>
-  <li>领主 / 镇长 / 助理打开主页 🧩 <strong>子领地</strong>（或 <code>/town plot</code>）。</li>
-  <li>站在要划的长方形一角，点 📌 <strong>左键 = 角点 1</strong>；走到对角，点 📌 <strong>右键 = 角点 2</strong>（也可以 <code>/town plot pos1</code> / <code>pos2</code>）。</li>
-  <li>点 ✅ <strong>创建</strong>（<code>/town plot create</code>），子领地从地底到天空全高度。领主也可以直接用金铲子的子领地模式划，菜单会自动认出来。</li>
-</ol>
+<p>🧩 子领地（<code>/town plot</code>）：在两个对角点 📌 角点 1 / 2（<code>pos1</code> / <code>pos2</code>），✅ 创建（全高度）。领主也能用金铲子的子领地模式划。</p>
 <h3>送出去还是卖出去</h3>
+<div class="table-wrap"><table>
+<tr><th>操作</th><th>说明</th></tr>
+<tr><td>左键</td><td>分配给一位居民</td></tr>
+<tr><td><kbd>Shift</kbd>+左键</td><td>标价出售（<code>/town plot sell 编号 价格</code>，0 = 取消），钱给领主</td></tr>
+<tr><td>右键</td><td>收回（清空权限设置，地回领主）</td></tr>
+<tr><td><kbd>Shift</kbd>+右键</td><td>删除子领地（建筑不动）</td></tr>
+</table></div>
 <ul>
-  <li><strong>直接分配</strong>：在子领地列表里<strong>左键</strong>一块没主人的子领地，选一位居民。</li>
-  <li><strong>标价出售</strong>：<kbd>Shift</kbd>+左键（或 <code>/town plot sell 编号 价格</code>，价格写 0 = 取消出售）。本镇居民 / 助理在子领地页左键购买，过确认页后一次性付清，<strong>钱直接给领主 / 镇长</strong>。确认页打开后价格被改了，这次不会成交，要重新打开看新价格。</li>
-  <li><strong>收回</strong>：右键（确认页）→ 主人和 TA 好友的权限、所有设置清空，地回到领主手里。<kbd>Shift</kbd>+右键 = 删除子领地（方块建筑不动）。</li>
-  <li><strong>花钱买的子领地受保护</strong>：只有领主 / 镇长能收回、删除，或把它的主人移出 / 降成访客，而且要<strong>按买价从领主自己的钱包退给现在的主人</strong>；领主钱不够就做不了。分配来的（没花钱的）子领地照旧随时可以收回。</li>
-  <li>助理不能把子领地分给自己，也不能买自己标价的子领地（防止自己标低价自己买）。</li>
-  <li>主人自己放弃子领地、或自己退出小镇，<strong>不退钱</strong>（确认页会写明）。</li>
+  <li><strong>买来的子领地</strong>：只有领主能收回 / 删除 / 移出主人，且要按买价从自己钱包退款。</li>
+  <li>助理不能分给自己、不能买自己标价的。主人自己放弃或退出不退钱。</li>
 </ul>
 <h3>我的子领地 /town plot mine</h3>
-<p>拿到子领地后，主人可以在 🧩 <strong>我的子领地</strong>里自己管：</p>
 <div class="table-wrap"><table>
 <tr><th>设置</th><th>说明</th></tr>
-<tr><td>👥 好友信任</td><td>给好友 建造（左键）/ 容器（右键）/ 访客（<kbd>Shift</kbd>+左键）权限，<kbd>Shift</kbd>+右键取消。好友<strong>不用</strong>是本镇成员，只在这一块生效</td></tr>
-<tr><td>🚪 外人开门 / 按钮、📦 外人开箱</td><td>开了以后没被信任的人也能开门 / 开箱（开箱包含开门），适合开小店</td></tr>
-<tr><td>🧟 刷怪、🔥 火势蔓延</td><td>跟随小镇 → 开 → 关，可以和小镇设置不一样</td></tr>
-<tr><td>⚔ PVP、💥 爆炸破坏、🕊 飞行</td><td><strong>只能比小镇更严</strong>（小镇关着的，这里开不了）</td></tr>
-<tr><td>💬 进入提示</td><td>别人走进这块时动作栏显示的一句话（最多 40 字），也可以 <code>/town plot greet 编号 提示</code></td></tr>
-<tr><td>🚪 放弃</td><td>把地还给领主（不退钱）</td></tr>
+<tr><td>👥 好友信任</td><td>左键建造 / 右键容器 / <kbd>Shift</kbd>+左键访客，<kbd>Shift</kbd>+右键取消；好友不必是本镇成员</td></tr>
+<tr><td>🚪 外人开门 / 按钮、📦 外人开箱</td><td>让外人也能开门 / 开箱（适合开小店）</td></tr>
+<tr><td>🧟 刷怪、🔥 火势蔓延</td><td>跟随小镇 / 开 / 关</td></tr>
+<tr><td>⚔ PVP、💥 爆炸破坏、🕊 飞行</td><td>只能比小镇更严</td></tr>
+<tr><td>💬 进入提示</td><td>最多 40 字，<code>/town plot greet 编号 提示</code></td></tr>
+<tr><td>🚪 放弃</td><td>还给领主（不退钱）</td></tr>
 </table></div>
 <div class="shots">
 <figure class="menu-shot"><a href="images/menus/tg_town_plots.png"><img src="images/menus/tg_town_plots.png" alt="子领地" loading="lazy"></a><figcaption>🧩 子领地菜单底图</figcaption></figure>
@@ -138,39 +122,32 @@
 </div>
 
 <h2 id="小镇规则">小镇规则 ⚑</h2>
-<p>领主 / 镇长在主页 ⚑ 规则里改，只在自己这块领地里生效。优先级：<strong>子领地设置 → 小镇设置 → 默认</strong>。</p>
+<p>领主 / 镇长在 ⚑ 规则里改。优先级：子领地 → 小镇 → 默认。</p>
 <div class="table-wrap"><table>
 <tr><th>规则</th><th>默认</th><th>说明</th></tr>
-<tr><td>⚔ PVP</td><td>关</td><td>所有世界都开着 PVP，但私人领地 / 小镇里<strong>默认不能打</strong>，是安全区。打开后成员和访客在范围里能互相攻击，走进来的人会看到「⚔ 这里开着 PVP」的提醒。新手保护、同公会免伤照旧生效，见 <a href="pvp.html">PVP 与安全区</a></td></tr>
-<tr><td>🧟 怪物生成</td><td>开</td><td>关掉后自然刷怪、增援、巡逻队、袭击都不会在范围里生成，<strong>蝙蝠也不刷</strong>（刷怪笼、刷怪蛋、牛羊等动物不受影响）</td></tr>
-<tr><td>🔥 火势蔓延</td><td>关</td><td>关着时火不蔓延、不烧方块，岩浆和闪电不点火（打火石照常能用）</td></tr>
-<tr><td>💥 爆炸破坏</td><td>关</td><td>关着时爆炸不炸坏方块（苦力怕再也炸不了房子）</td></tr>
-<tr><td>🧭 公开传送</td><td><strong>开</strong></td><td>就是「对外开放」：不是成员也能 <code>/town tp</code> 过来逛（不能建造 / 开箱），并出现在 🗺 公开地点里。新建的默认开；老的私人领地 / 小镇（主人没亲手关过的）也已经统一打开。<strong>有传送点</strong>才会出现在公开地点里</td></tr>
-<tr><td>📬 开放申请</td><td>关</td><td>仅小镇：开了别人才能在小镇目录里申请加入</td></tr>
-<tr><td>🕊 飞行</td><td>关闭</td><td>三档：<strong>关闭 / 仅成员 / 所有人</strong>。生存模式在范围里双击空格就能飞</td></tr>
+<tr><td>⚔ PVP</td><td>关</td><td>默认安全区；新手保护、同公会免伤照旧（<a href="pvp.html">PVP</a>）</td></tr>
+<tr><td>🧟 怪物生成</td><td>开</td><td>关掉后自然刷怪、巡逻、袭击、蝙蝠都不刷（刷怪笼、刷怪蛋、动物不受影响）</td></tr>
+<tr><td>🔥 火势蔓延</td><td>关</td><td>关着时火不蔓延烧方块</td></tr>
+<tr><td>💥 爆炸破坏</td><td>关</td><td>关着时爆炸不坏方块</td></tr>
+<tr><td>🧭 公开传送</td><td><strong>开</strong></td><td>= 对外开放：外人能 <code>/town tp</code> 来逛（不能建造开箱），有传送点才进 🗺 公开地点</td></tr>
+<tr><td>📬 开放申请</td><td>关</td><td>仅小镇：开了才能被申请加入</td></tr>
+<tr><td>🕊 飞行</td><td>关闭</td><td>关闭 / 仅成员 / 所有人</td></tr>
 </table></div>
-<h3>🕊 飞行的细节</h3>
 <ul>
-  <li>走进能飞的范围<strong>自动</strong>获得飞行；走出去、规则改了、身份变了、下线时自动收回。</li>
-  <li>收回时如果你在空中：给 <strong>5 秒缓降</strong>，并且 <strong>10 秒内免一次摔伤</strong>，不会摔死。</li>
-  <li>骑马、坐船进出也会判断。星渊里永远不能飞。</li>
+  <li><strong>飞行</strong>：进范围自动能飞，出去 / 规则变了 / 下线自动收回；空中被收回时缓降 5 秒、10 秒内免一次摔伤。星渊里不能飞。</li>
+  <li><strong>进出提示</strong>：进镇显示欢迎标题，进子领地动作栏显示主人和提示；同一处 30 秒只弹一次。</li>
 </ul>
-<h3>进出提示</h3>
-<p>走进小镇时屏幕中间显示「欢迎来到 名字」（副标题是你的身份，或领主 / 镇长的名字；镇长设了欢迎语还会显示欢迎语），离开时动作栏提示。走进子领地时动作栏写「谁的子领地 · 进入提示」，出售中的会写价格。在边界来回走不会刷屏：同一处 30 秒只弹一次标题。</p>
 <figure class="menu-shot"><a href="images/menus/tg_town_flags.png"><img src="images/menus/tg_town_flags.png" alt="小镇规则" loading="lazy"></a><figcaption>⚑ 小镇规则菜单底图</figcaption></figure>
 
 <h2>传送点、改名与对外开放</h2>
 <ul>
-  <li><strong>📍 传送点</strong>：领主 / 镇长 <code>/town setspawn</code>（或主页 📍），必须在范围里、能站稳。成员随时 <code>/town tp</code>（或主页 🚩）<strong>免费</strong>传送，没有冷却。</li>
-  <li>每次传送前都会检查落点：传送点已不在范围里、有岩浆、悬空或被方块堵住 → 不传，并清掉传送点、提醒领主重新设置。</li>
-  <li><strong>🧭 对外开放</strong>：规则页的「公开传送」开着时，谁都能 <code>/town tp 镇名</code> 或在 <a href="#公开地点-places">🗺 公开地点</a>里点过来逛，<strong>免费、没有冷却</strong>。外人只是传送过来，建造和开箱仍按身份权限。新建的私人领地 / 小镇默认开，老的也已经统一打开；不想公开在 ⚑ 规则里关掉，关过以后不会被再打开。</li>
-  <li><strong>还没传送点的</strong>：公开传送开着，但<strong>要等领主 / 镇长 <code>/town setspawn</code> 设好传送点</strong>，才会出现在 🗺 公开地点和 <code>/town tp</code> 的 Tab 里；设好后自动出现，不用再做别的。在那之前别人 <code>/town tp</code> 会提示「…还没设传送点（公开传送已打开，等传送点设好后才能传送过去）」。</li>
-  <li>被移出的人不能公开传送过来，见 <a href="#被移出的人">被移出的人</a>。</li>
-  <li><strong>✏ 改名</strong>：领主 / 镇长在 ⚙ 升级 / 解散 → ✏（或 <code>/town rename 新名字</code>），确认页确认后从<strong>你自己的钱包扣 300 茶屋币</strong>。规则和起名一样（2–12 字、不重名）；改完会通知成员。</li>
+  <li><strong>📍 传送点</strong>：<code>/town setspawn</code>；成员 <code>/town tp</code> 免费、无冷却。落点不安全时不传并清掉传送点。</li>
+  <li><strong>🧭 对外开放</strong>：公开传送开着且<strong>设了传送点</strong>，谁都能 <code>/town tp 镇名</code> 或从 <a href="#公开地点-places">🗺 公开地点</a>过来（只能逛）。</li>
+  <li><strong>✏ 改名</strong>：<code>/town rename 新名字</code>，领主自己付 <strong>300 币</strong>。</li>
 </ul>
 
 <h2>个性设置 🎨</h2>
-<p>领主 / 镇长：⚙ 升级 / 解散 → 🎨 个性设置（或 <code>/town settings</code>）。</p>
+<p><code>/town settings</code>（领主 / 镇长）：</p>
 <div class="table-wrap"><table>
 <tr><th>项目</th><th>字数</th><th>指令</th></tr>
 <tr><td>简介（目录和概况里显示）</td><td>60 字</td><td><code>/town set desc 文字</code></td></tr>
@@ -179,16 +156,9 @@
 <tr><td>改身份名（访客 / 居民 / 助理改成你们的叫法）</td><td>1–4 字</td><td><code>/town set label resident 镇民</code>（不写名字 = 恢复默认）</td></tr>
 <tr><td>助理权限开关：✉ 邀请 / 审批、👥 任免 / 移出成员、🧩 子领地管理</td><td>—</td><td>菜单里逐项开关（默认全开）</td></tr>
 </table></div>
-<p>菜单里右键对应按钮可以清空文字。所有文字会自动去掉颜色代码。</p>
-<figure class="menu-shot"><a href="images/menus/tg_town_settings.png"><img src="images/menus/tg_town_settings.png" alt="个性设置" loading="lazy"></a><figcaption>🎨 个性设置菜单底图</figcaption></figure>
 
 <h2 id="小镇繁荣度">🌟 小镇繁荣度</h2>
-<p>小镇（私人领地没有）会按人气涨繁荣度，主页概况和 ⚙ 页都能看到：</p>
-<p><strong>繁荣度 = (居民及以上人数 + 镇长) × 50 + 子领地数 × 30 + 帮工数 × 20（最多算 4 个）+ 活跃分</strong></p>
-<ul>
-  <li><strong>活跃分</strong>：居民 / 助理<strong>在自己小镇范围里在线</strong>，每 5 分钟 +1，每人每天最多 +24。</li>
-  <li><strong>帮工</strong>：镇上（含子领地里）的每位 <a href="helpers.html">👩‍🌾 领地帮工</a> +20。</li>
-</ul>
+<p>仅小镇。<strong>繁荣度 = (居民以上人数 + 镇长) × 50 + 子领地 × 30 + 帮工 × 20（最多 4 个）+ 活跃分</strong>（居民在镇里在线每 5 分钟 +1，每人每天最多 24）。</p>
 <div class="table-wrap"><table>
 <tr><th>等级</th><th>需要繁荣度</th><th>子领地上限</th><th>传送点特效</th><th>第一次到达：镇长奖励</th><th>第一次到达：每位居民奖励</th></tr>
 <tr><td>Lv1</td><td>0</td><td>3</td><td>—</td><td>—</td><td>—</td></tr>
@@ -197,25 +167,20 @@
 <tr><td>Lv4</td><td>1600</td><td>12</td><td>换成星光</td><td>700 币 + 紫晶晶洞 ×2</td><td>160 币 + 樱花晶洞 ×2</td></tr>
 <tr><td>Lv5</td><td>3000</td><td>不限</td><td>星光</td><td>1000 币 + 称号「🏮 繁荣镇长」+ 石灯笼家具</td><td>200 币 + 樱花许愿河灯 ×2</td></tr>
 </table></div>
-<p>奖励放进 🎁 <strong>待领奖励</strong>（<code>/town rewards</code>，和公会奖励是同一个箱子），离线也不会丢。每个等级的奖励只在小镇<strong>第一次</strong>到达时发。小镇专属称号不在称号图鉴里，拿到后在「我的称号」里戴。</p>
+<p>奖励进 🎁 待领奖励（<code>/town rewards</code>），每级只在第一次到达时发；称号在「我的称号」里戴。</p>
 
 <h2>名字前缀 /town prefix</h2>
-<p>当上居民以后，你可以在 Tab 列表、聊天和头顶名字的称号前面显示〔小镇名〕。<code>/town prefix</code>（和 <code>/guild prefix</code> 是同一个设置）可选：自动（有公会显示会标，没有就显示小镇名）、只显示公会会标、只显示小镇名、两个都显示（可选谁在前）、都不显示。详见 <a href="guilds.html#名字前缀">公会</a>。</p>
+<p>居民可在名字前显示〔小镇名〕，和公会会标同一个设置，见 <a href="guilds.html#名字前缀">公会 · 名字前缀</a>。</p>
 
 <h2>公会驻扎</h2>
-<p>一个 <a href="guilds.html">🛡 公会</a>可以驻扎一个小镇：镇长本人就是会长时直接生效；否则镇长会收到申请，用 <code>/town garrison accept</code> 或 <code>deny</code> 处理，以后也可以 <code>/town garrison end</code> 结束。驻扎期间公会成员<strong>自动成为本镇居民</strong>（已经在别处当居民的跳过），公会退出或撤出时只收回因驻扎得到的居民身份。有权限的公会职位还能用公会银行买镇上出售中的子领地。</p>
+<p>一个 <a href="guilds.html">公会</a>可驻扎一个小镇（会长是镇长时直接生效，否则镇长 <code>/town garrison accept|deny</code>，<code>end</code> 结束）。驻扎期间公会成员自动成为居民；有权限的公会职位可用公会银行买子领地。</p>
 
 <h2>解散</h2>
-<p>领主 / 镇长：⚙ 升级 / 解散 → 🗑 解散（确认页，<code>/town dissolve</code>）。成员权限、子领地分配和子领地设置全部清空，<strong>领地本身还是你的</strong>，建筑都不动。如果领地被放弃（<code>/abandonclaim</code>），小镇也会自动解散。</p>
+<p><code>/town dissolve</code>（确认页）：清空成员和子领地设置，<strong>领地和建筑还是你的</strong>。放弃领地时小镇自动解散。</p>
 
 <h2 id="公开地点-places">🗺 公开地点 /places</h2>
-<p>全服对外开放的地方都在一个目录里：<code class="cmd">/places</code>（别名 <code>/difang</code>、<code>/gongkai</code>、<code>/公开地点</code>），或主菜单「出行与家园」那一行的 🗺 公开地点。</p>
-<ul>
-  <li>页签：<strong>全部 / 领地 / 私人领地 / 小镇 / 公会</strong>，每页 21 个，写名字、主人（领主 / 镇长 / 会长）、类别、坐标。</li>
-  <li><strong>左键免费传送</strong>；也可以 <code>/places 名字</code> 直接过去（Tab 键只补全对外开放的）。</li>
-  <li>点的时候会重新检查：还开放吗？落点安全吗？不行就提示并刷新目录。</li>
-  <li>怎么让自己的地方出现在这里：普通领地见 <a href="land.html#领地名字与传送点">领地名字与传送点</a>；私人领地 / 小镇打开 ⚑ 规则里的 🧭 公开传送；公会见 <a href="guilds.html#公会传送点">公会传送点</a>。</li>
-</ul>
+<p><code class="cmd">/places</code>（<code>/公开地点</code>）：全服对外开放的领地、私人领地、小镇、公会，分页签列出，<strong>左键免费传送</strong>，或 <code>/places 名字</code>。</p>
+<p>怎么上榜：普通领地见 <a href="land.html#领地名字与传送点">领地名字与传送点</a>；私人领地 / 小镇开 🧭 公开传送；公会见 <a href="guilds.html#公会传送点">公会传送点</a>。</p>
 <figure class="menu-shot"><a href="images/menus/tg_warps_places.png"><img src="images/menus/tg_warps_places.png" alt="公开地点（/places）" loading="lazy"></a><figcaption>🗺 公开地点（/places）菜单底图</figcaption></figure>
 
 <h2>指令一览</h2>
@@ -245,18 +210,14 @@
 </table></div>
 
 <h2>常见问题</h2>
-<h3>我的领地不够 1024 格怎么办？</h3>
-<p>用 <code class="cmd">/lingdi</code> 的 ⚡ 一键圈地、快捷扩容或「🧩 圈新地并合并」把地扩大。圈地额度新玩家初始 400 格，在线每小时 +150 格，攒一攒就够了。</p>
-<h3>我能同时在两个小镇吗？</h3>
-<p>当居民 / 助理 / 领主只能一处；当访客可以好几处。拿到多处私人领地名额的人可以当好几处私人领地的领主，见 <a href="#一人多处私人领地">一人多处私人领地</a>。</p>
-<h3>子领地被收回，我的箱子会不会没？</h3>
-<p>收回只清权限和设置，不动任何方块。但收回后你就不能再开那里的箱子了，搬家前先把东西拿走。如果是你花钱买的子领地，只有镇长能收回，而且要按买价退钱给你。</p>
-<h3>开了 PVP 为什么还是打不了人？</h3>
-<p>对方可能还在 🔰 新手保护期（累计在线不满 60 分钟），或者和你是同一个公会；在子领地里，子领地主人也可能把 PVP 关了。见 <a href="pvp.html">PVP 与安全区</a>。</p>
-<h3>我不想让陌生人传送到我家，怎么办？</h3>
-<p>领主 / 镇长在主页 ⚑ 规则里点 🧭 公开传送关掉就行。访客传过来本来也不能建造、不能开箱。某个人你不想让 TA 来，把 TA 移出，TA 就不能公开传送过来了。</p>
-<h3>飞行到小镇边界会摔死吗？</h3>
-<p>不会。飞出范围时会缓降 5 秒，10 秒内还免一次摔伤。</p>
+<ul class="qa">
+  <li><strong>领地不够 1024 格？</strong> 一键圈地 / 扩容 / 圈新地并合并；额度每小时 +150。</li>
+  <li><strong>能同时在两个小镇吗？</strong> 居民以上只能一处，访客可多处。</li>
+  <li><strong>子领地被收回，箱子会没吗？</strong> 不动方块，但你没权限开了，先搬走。买来的只有镇长能收回且要退款。</li>
+  <li><strong>开了 PVP 还是打不了？</strong> 对方在新手保护 / 同公会，或子领地关了 PVP。</li>
+  <li><strong>不想陌生人传过来？</strong> ⚑ 规则关掉 🧭 公开传送；单个人就移出 TA。</li>
+  <li><strong>飞出边界会摔死吗？</strong> 不会，缓降 5 秒 + 10 秒内免一次摔伤。</li>
+</ul>
 </main>
 </div>
 <footer class="site-footer">

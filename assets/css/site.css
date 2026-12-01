@@ -341,3 +341,7 @@ figure.model.boss { border-color: var(--gold); box-shadow: inset 0 0 0 2px var(-
   figure.model { padding: 8px; }
   figure.model img { height: 110px; }
 }
+
+/* ---------- 问答列表 ---------- */
+ul.qa { padding-left: 1.1em; }
+ul.qa li { margin: 6px 0; }

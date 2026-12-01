@@ -67,7 +67,7 @@ python3 -m http.server 8000
 ```html
 <code class="cmd">/sell</code>                     指令
 <kbd>Shift</kbd>                                  按键
-<div class="table-wrap"><table>…</table></div>    表格（窄屏可横向滚动）
+<div class="table-wrap"><table>…</table></div>    表格（窄屏可横向滚动；列尽量 ≤4，手机好读）
 
 <div class="callout tip">                         提示框：tip / warn / info
   <img class="px" src="images/items/mochi_coin.png" alt="">
@@ -101,7 +101,7 @@ python3 -m http.server 8000
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v14），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v15），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 
@@ -119,6 +119,7 @@ python3 -m http.server 8000
 - 数值以插件代码 / 游戏内菜单为准；插件改版后请同步更新对应页面。
 - 只收玩家能用的指令，不写管理员指令和服务器运维信息。
 - 服务器名称统一写「SHUMC鼠鼠茶屋」。
+- **写法简单直白**（2026-12-02 全站精简后的统一风格）：每个功能按「一句话说是什么 → 怎么用（指令 / 入口）→ 关键数值表」写；能用表格就用表格，段落一两句；不写铺垫、套话、重复说明（别的页写过的放链接）。常见问题用 `<ul class="qa"><li><strong>问题？</strong> 答案</li></ul>`。
 
 ## 开启 GitHub Pages
 

@@ -3,7 +3,7 @@
 window.SHUMC_NAV = [
   { href: "index.html",     title: "首页 · 快速上手", icon: "images/art/teahouse.png", desc: "进服前 10 分钟该做什么" },
   { href: "route.html",     title: "新手成长路线",    icon: "images/art/signpost.png", desc: "第一天、第一周做什么，每日每周清单，前期怎么赚钱" },
-  { href: "tutorial.html",  title: "新手教程与学徒套装", icon: "images/items/apprentice_journal.png", desc: "新手小庭院 7 站、新手引路人、🐹 鼠鼠学徒套装、📒 学徒手帐 5 个目标毕业、收进衣橱" },
+  { href: "tutorial.html",  title: "新手教程与学徒套装", icon: "images/items/apprentice_journal.png", desc: "新手小庭院 7 站、新手引路人、🐹 鼠鼠学徒套装、📒 学徒手帐 7 选 5 毕业、收进衣橱" },
   { href: "town.html",      title: "主城与新手引导",  icon: "images/art/torii.png",    desc: "茶屋镇、新手绘本、商业街与资源世界" },
   { href: "explore.html",   title: "资源世界探险",    icon: "images/art/map.png",      desc: "结构箱子按主题多藏茶屋道具、原版怪物掉落：奖池、概率与限制" },
   { href: "economy.html",   title: "经济 · 茶屋币",   icon: "images/art/purse.png",    desc: "怎么赚、怎么花、出货额度与每日委托" },

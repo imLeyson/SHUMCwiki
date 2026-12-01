@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>领地与家 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="在哪安家：主城里租庄园和商铺，或者出城门在樱花山谷自由建造、圈地保护；回家、授权好友、开箱子商店">
+<meta name="description" content="租庄园 / 商铺，或出城圈地；领地规则、传送点、回家、箱子商店">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="领地与家 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="在哪安家：主城里租庄园和商铺，或者出城门在樱花山谷自由建造、圈地保护；回家、授权好友、开箱子商店">
+<meta property="og:description" content="租庄园 / 商铺，或出城圈地；领地规则、传送点、回家、箱子商店">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/land.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,21 +39,21 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">在哪安家：主城里租庄园和商铺，或者出城门在樱花山谷自由建造、圈地保护；回家、授权好友、开箱子商店</p></div></div>
+<div class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">租庄园 / 商铺，或出城圈地；领地规则、传送点、回家、箱子商店</p></div></div>
 <h2>三种安家方式</h2>
 <div class="table-wrap"><table>
 <tr><th></th><th><img class="px" src="images/art/cottage.png" alt="">环城庄园</th><th><img class="px" src="images/art/market.png" alt="">商业街旺铺</th><th><img class="px" src="images/art/map.png" alt="">城外自由区</th></tr>
 <tr><td>大小</td><td>31×31，自带一栋木屋</td><td>15×15 双层临街店，带精装店面</td><td>你圈多大就多大</td></tr>
 <tr><td>费用</td><td>30 币 / 7 天</td><td>50 币 / 7 天</td><td>免费（用领地额度）</td></tr>
-<tr><td>数量</td><td>12 块（H01–H12），每人限 1 块，<strong>名额有限、常常住满</strong></td><td>8 间（01–08），每人限 1 间</td><td>不限</td></tr>
-<tr><td>到期</td><td colspan="2">不续租就自动收回，变回待租；可以提前续租叠加天数</td><td>永久，不重置</td></tr>
+<tr><td>数量</td><td>12 块，每人 1 块，常住满</td><td>8 间，每人 1 间</td><td>不限</td></tr>
+<tr><td>到期</td><td colspan="2">不续租自动收回；可提前续租叠加</td><td>永久，不重置</td></tr>
 <tr><td>指令</td><td><code class="cmd">/dipi</code></td><td><code class="cmd">/playershop</code></td><td>金铲子 / <code class="cmd">/lingdi</code></td></tr>
-<tr><td>能建多高</td><td colspan="2"><strong>一直到世界顶 Y 511</strong>（往下：庄园到地坪下 6 格、店铺到地坪下 4 格）</td><td>Y -64 ~ 511</td></tr>
+<tr><td>能建多高</td><td colspan="2">到 Y 511（往下：庄园地坪下 6 格、店铺 4 格）</td><td>Y -64 ~ 511</td></tr>
 </table></div>
-<div class="callout tip"><img class="px" src="images/items/claim_wand.png" alt=""><div><p class="c-title">🏕 造家首选：主城外围圈地</p><p>现在大家基本都在<strong>主城世界外围</strong>造家：出东 / 西 / 南 / 北任一城门，走到离主城中心 <strong>116 格以外</strong>（出了主城保护范围），用金铲圈一块地就行，地多大都可以、不收租金、永久不重置。金铲在 <code class="cmd">/lingdi</code> 领地菜单里免费领。走出保护范围时动作栏会提示「🏕 已到主城外围 · 这里起可以用金铲圈地造家」。</p><p>环城庄园只有 12 块，住满时 <code class="cmd">/dipi</code> 会直接提示你去外围圈地。资源世界每周重置，<strong>千万别在资源世界里盖家</strong>。</p></div></div>
+<p>🏕 <strong>推荐</strong>：出任一城门走到离中心 <strong>116 格外</strong>，用金铲圈地（<code class="cmd">/lingdi</code> 免费领金铲），不收租、永久。<strong>别在资源世界盖家</strong>（每周重置）。</p>
 
 <h2>环城庄园 /dipi</h2>
-<p><code class="cmd">/dipi</code>（别名 <code>/地皮</code>、<code>/租地</code>、<code>/买地</code>）打开庄园列表：绿色是空地，左键传送到门口看房，右键直接租下。12 块庄园分布在北苑 H01–H03、南苑 H04–H06、西苑 H07–H10、东苑 H11–H12。</p>
+<p><code class="cmd">/dipi</code>（<code>/地皮</code>）打开庄园列表：左键去门口看房，右键租下。</p>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
 <tr><td><code>/dipi rent H05</code></td><td>租下指定庄园</td></tr>
@@ -64,21 +64,23 @@
 <tr><td><code>/dipi trust 好友</code> / <code>untrust</code></td><td>授权 / 取消好友在庄园里建造（搭子自动共享）</td></tr>
 <tr><td><code>/dipi unrent</code></td><td>退租</td></tr>
 </table></div>
-<div class="callout warn"><img class="px" src="images/art/cottage.png" alt=""><div><p class="c-title">换装修会清到天上</p><p>庄园和店铺不限高，能盖高楼、空中花园。但<strong>换模板 / 清空草坪</strong>（<code>/dipi template</code>）、<strong>换装修 / 清空地基</strong>（<code>/playershop style</code>）会把这块地正上方<strong>一直到世界顶</strong>的东西都清掉，高处会分几秒慢慢清空，清的时候高处暂时不能放 / 拆方块。换之前先把高处的东西收好。退租不会动你的方块。</p></div></div>
+<p>⚠ <code>/dipi template</code>、<code>/playershop style</code> 会把这块地正上方<strong>一直到世界顶</strong>都清掉，换之前先收好高处的东西。退租不动方块。</p>
 <figure class="menu-shot"><a href="images/menus/full/home_plots.png"><img src="images/menus/home_plots.png" alt="庄园租赁 H01–H12（/dipi）" loading="lazy"></a><figcaption>庄园租赁 H01–H12（/dipi） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 
 <h2>商业街旺铺 /playershop</h2>
-<p><code class="cmd">/playershop</code>（别名 <code>/玩家店铺</code>）：正南商业大街两侧 8 间 15×15 双层店铺，租下后随便改建，还能在店里开<a href="#箱子商店-cshop">箱子商店</a>。用法和庄园一样：<code>rent 01</code> / <code>renew</code> / <code>tp</code> / <code>unrent</code> / <code>trust 好友</code>，一键装修是 <code>/playershop style teashop|blacksmith|florist|empty</code>（成套 120 币，清空免费）。</p>
+<p><code class="cmd">/playershop</code>：商业大街 8 间 15×15 双层店铺，可改建、开<a href="#箱子商店-cshop">箱子商店</a>。用法同庄园（<code>rent 01</code> / <code>renew</code> / <code>tp</code> / <code>unrent</code> / <code>trust</code>），装修 <code>/playershop style teashop|blacksmith|florist|empty</code>（成套 120 币，清空免费）。</p>
 <figure class="menu-shot"><a href="images/menus/full/shop_plots.png"><img src="images/menus/shop_plots.png" alt="铺位租赁 01–08（/playershop）" loading="lazy"></a><figcaption>铺位租赁 01–08（/playershop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 
 <h2>城外自由区与圈地</h2>
-<p>走出东南西北任意城门（离主城中心 116 格以外，出了主城保护范围），整片樱花山谷都能自由生存建造，开服后永不重置。主世界可以建造的高度是 <strong>Y -64 ~ 511</strong>（比原版的 319 高出近 200 格），塔楼、空中花园都放得下。为了不被别人动你的东西，记得<strong>圈地</strong>：</p>
-<ul>
-  <li><strong>金铲子</strong>：在 <code class="cmd">/lingdi</code> 里免费领一把。手持金铲子（或杂货铺的 <img class="px" src="images/items/claim_wand.png" alt="">茶屋金铲圈地杖）分别右键两个对角方块，就能圈出一块受保护的领地，别人不能破坏或开箱。</li>
-  <li><strong>放第一个箱子</strong>：在野外放下你的第一个箱子会自动圈出 9×9。</li>
-  <li><strong>领地额度</strong>：圈地按面积扣「额度」（1 格 = 1×1 地面）。菜单显示新玩家初始 400 格，在线每小时再 +150 格；用金铲子手动圈的一块至少要 100 格。<code>/abandonclaim</code> 放弃领地时额度全额退回。手里拿根<strong>木棍</strong>右键可以查看附近领地的边界。</li>
-  <li><code class="cmd">/lingdi</code>（别名 <code>/领地</code>、<code>/圈地</code>）：领地便携管理面板。<strong>⚡ 一键圈地</strong>以脚下为中心圈 11×11 / 15×15 / 21×21 / 25×25（消耗领地额度）；<strong>快捷扩容</strong>朝你面向的方向推出 3 / 5 / 10 / 20 格；还能看「我的领地」列表、高亮边界与中心点、管理好友权限，第 2 行是 🧩 圈新地并合并 · 📍 名字 / 传送点 · 👩‍🌾 帮工。</li>
-</ul>
+<p>离中心 116 格外自由建造，永不重置，可建 <strong>Y -64 ~ 511</strong>。圈地后别人不能破坏或开箱：</p>
+<div class="table-wrap"><table>
+<tr><th>方式</th><th>说明</th></tr>
+<tr><td>金铲子 / <img class="px" src="images/items/claim_wand.png" alt="">金铲圈地杖</td><td>右键两个对角方块圈地（至少 100 格）</td></tr>
+<tr><td>放第一个箱子</td><td>野外第一个箱子自动圈 9×9</td></tr>
+<tr><td><code class="cmd">/lingdi</code> ⚡ 一键圈地</td><td>以脚下为中心 11 / 15 / 21 / 25 见方；快捷扩容 3 / 5 / 10 / 20 格</td></tr>
+<tr><td>木棍右键</td><td>查看附近领地边界</td></tr>
+</table></div>
+<p><strong>领地额度</strong>：1 格地面扣 1；新玩家 400 格，在线每小时 +150；<code>/abandonclaim</code> 全额退回。</p>
 <div class="table-wrap"><table>
 <tr><th>领地指令</th><th>作用</th></tr>
 <tr><td><code>/trust 玩家名</code></td><td>允许好友在你的领地里建造和开箱（站在领地里只管这一块，站在野外管你全部领地）</td></tr>
@@ -90,47 +92,43 @@
 <figure class="menu-shot"><a href="images/menus/full/claim_quick.png"><img src="images/menus/claim_quick.png" alt="一键圈地（/lingdi）" loading="lazy"></a><figcaption>一键圈地（/lingdi） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 
 <h2 id="圈新地并合并">🧩 圈新地并合并 /lingdi merge</h2>
-<p>想把领地扩成任意大小的长方形、或者把挨着的几块领地并成一块：<code class="cmd">/lingdi</code> 领地管理第 2 行的 <strong>🧩 圈新地并合并</strong>（或 <code>/lingdi merge</code>）。</p>
+<p>把领地扩成任意长方形，或把挨着的几块并成一块。</p>
 <ol>
-  <li>站到想圈的长方形一角，点 <strong>📌 角点 1</strong>（或 <code>/lingdi pos1</code>）；走到对角，点 <strong>📌 角点 2</strong>（<code>/lingdi pos2</code>）。</li>
-  <li>菜单顶上会写出方案：最后的范围、中心、做法（圈新地 / 合并几块）、要扣多少额度。点 <strong>👀 预览范围</strong>画出来看看。</li>
-  <li>点 <strong>✅</strong>，确认页再点 <strong>✔ 确认</strong> 才真正执行。</li>
+  <li><code class="cmd">/lingdi</code> → 🧩 圈新地并合并，在两个对角分别点 📌 角点 1 / 2（<code>/lingdi pos1</code> / <code>pos2</code>）。</li>
+  <li>看方案（范围、中心、扣多少额度），可 👀 预览。</li>
+  <li>点 ✅ 再 ✔ 确认。</li>
 </ol>
 <ul>
-  <li>选区<strong>没碰到</strong>你的领地：直接圈一块新地（每边至少 5 格、面积至少 100 格），扣整块面积的额度。</li>
-  <li>选区<strong>碰到或包住</strong>你的一块或多块领地：并成一块——保留面积最大的那块（编号不变），扩成包住「选区 + 这些领地」的长方形，其余几块的信任名单抄过去再删掉。<strong>只扣净增面积</strong>的额度。</li>
-  <li>你的私人领地 / 小镇也可以并进来，它一定是保留的那块（成员、子领地都不变），面积够了就能升级成小镇。两块私人领地 / 小镇不能互相合并。</li>
-  <li>做不了的情况（菜单里会红字说明）：碰到别人的领地或管理员领地、碰到主城保护区、额度不够、要并掉的领地里有子领地（先删掉子领地再合并）。</li>
-  <li>原来的「📏 看边界 / 扩容」照旧：右键朝面向方向扩容（同 <code>/extendclaim</code>）。</li>
+  <li>没碰到你的领地 = 圈新地（每边 ≥5、面积 ≥100）；碰到 = 合并成一块，保留最大那块，<strong>只扣净增面积</strong>。</li>
+  <li>私人领地 / 小镇可并入（它是保留的那块）；两块私人领地 / 小镇不能互并。</li>
+  <li>不行的情况：碰到别人 / 管理员领地或主城保护区、额度不够、被并的领地里有子领地。</li>
 </ul>
-
 <h3>📏 看边界与中心点</h3>
-<p>领地菜单 📏 左键（圈地、扩容、合并后也会自动显示）：画出边界光点、<strong>中心竖光柱</strong>和过中心的<strong>东西、南北两条淡粉色十字线</strong>，持续约 10 秒，只有你自己看得到。聊天里还会写「中心 x, z · 尺寸 W×L · 中心到东 / 西 / 南 / 北边各几格」，摆对称建筑很方便。「我的领地」列表每块也写着中心坐标。</p>
+<p>领地菜单 📏 左键：画出边界、中心光柱和十字线（约 10 秒，只有你看得到），聊天写中心坐标、尺寸、到四边距离。</p>
 
 <h2 id="领地名字与传送点">📍 领地名字、传送点与对外开放</h2>
-<p>普通领地也能起名、设传送点、开放给全服来逛，<strong>全部免费</strong>。在自己的领地里打开 <code class="cmd">/lingdi</code>，点第 2 行正中的 <strong>📍 名字 / 传送点</strong>（不在领地里时，可以在「🗺 我的领地」列表里 <kbd>Shift</kbd>+左键选一块）。</p>
+<p>免费。领地里 <code class="cmd">/lingdi</code> → 📍 名字 / 传送点。</p>
 <div class="table-wrap"><table>
 <tr><th>功能</th><th>指令</th><th>说明</th></tr>
-<tr><td>✏ 起名</td><td><code>/lingdi name 名字</code></td><td>2–12 个字，全服普通领地不重名；显示在领地总览、我的领地列表、公开地点，走进领地时动作栏提示「📍「名字」· 主人 的领地」。右键按钮清掉名字</td></tr>
-<tr><td>📍 设传送点</td><td><code>/lingdi setwarp</code> · <code>/lingdi delwarp</code></td><td>站在自己领地里、能站稳的地方</td></tr>
-<tr><td>🚩 传送过去</td><td><code>/lingdi warp [名字]</code></td><td>主人和被你信任的人（建造 / 容器 / 访客 / 管理任一种）都能传送；「我的领地」列表左键也会优先去传送点</td></tr>
-<tr><td>🚪 对外开放</td><td><code>/lingdi public</code></td><td>要先有名字和传送点，默认关。开了以后谁都能 <code>/lingdi visit 名字</code> 或在 <a href="towns.html#公开地点-places">🗺 公开地点</a>里点过来——<strong>只是传送过来逛</strong>，建造 / 开箱仍按信任</td></tr>
+<tr><td>✏ 起名</td><td><code>/lingdi name 名字</code></td><td>2–12 字，不重名；进领地时动作栏显示</td></tr>
+<tr><td>📍 设传送点</td><td><code>/lingdi setwarp</code> · <code>/lingdi delwarp</code></td><td>站在自己领地里</td></tr>
+<tr><td>🚩 传送过去</td><td><code>/lingdi warp [名字]</code></td><td>主人和被信任的人</td></tr>
+<tr><td>🚪 对外开放</td><td><code>/lingdi public</code></td><td>需先有名字和传送点；开了谁都能 <code>/lingdi visit 名字</code> 或从 <a href="towns.html#公开地点-places">🗺 公开地点</a>过来逛（建造开箱仍按信任）</td></tr>
 </table></div>
-<p>每次传送前都会检查落点安全；传送点已不在领地里或不安全时会被清掉并关掉对外开放，并通知你。</p>
+<p>传送点失效（不在领地里或不安全）会被清掉并关闭对外开放。</p>
 <figure class="menu-shot"><a href="images/menus/tg_warps_claim_place.png"><img src="images/menus/tg_warps_claim_place.png" alt="领地名字与传送点" loading="lazy"></a><figcaption>📍 名字 / 传送点菜单底图</figcaption></figure>
 
 <h2 id="领地规则">⚑ 领地规则（PVP、防爆、飞行…）</h2>
-<p>每一块普通领地都能自己定规则，和私人领地 / 小镇同一套。站在领地里打开 <code class="cmd">/lingdi</code>，点领地管理的 <strong>⚑ 领地规则</strong>（或 <code>/lingdi rules</code>）。<strong>谁都能看，只有领地主人能改</strong>；子领地跟着整块领地。</p>
+<p><code class="cmd">/lingdi rules</code>（或 ⚑ 领地规则）：谁都能看，只有主人能改；左键开关，右键恢复默认。</p>
 <div class="table-wrap"><table>
 <tr><th>规则</th><th>没改过时</th><th>说明</th></tr>
-<tr><td>⚔ PVP</td><td>关（领地里不能打）</td><td>野外能打，领地里默认是安全区；主人打开后走进来的人会看到「⚔ 这里开着 PVP」。见 <a href="pvp.html">PVP 与安全区</a></td></tr>
-<tr><td>🧟 怪物生成</td><td>照旧（和以前一样）</td><td>开 / 关这块领地里的自然刷怪（<strong>关掉时蝙蝠也不刷</strong>；牛羊等动物、刷怪笼、刷怪蛋不受影响）</td></tr>
-<tr><td>🔥 火势蔓延</td><td>照旧</td><td>开 / 关火在这里蔓延、烧方块</td></tr>
-<tr><td>💥 爆炸破坏</td><td>照旧</td><td>「关」= 防爆，爆炸炸不坏这里的方块。主世界本来就全局防爆，所以在主世界「开」了也炸不坏方块</td></tr>
-<tr><td>🧭 公开传送</td><td>关</td><td>就是下面的「🚪 对外开放」，同一个开关</td></tr>
-<tr><td>🕊 飞行</td><td>关闭</td><td>三档：<strong>关闭 / 仅信任的人 / 所有人</strong>。「仅信任的人」= 主人 + 被你信任的人（建造 / 容器 / 访客 / 管理任一种）。生存模式在领地里双击空格就能飞，飞出范围自动缓降、免一次摔伤</td></tr>
+<tr><td>⚔ PVP</td><td>关（领地里不能打）</td><td>见 <a href="pvp.html">PVP 与安全区</a></td></tr>
+<tr><td>🧟 怪物生成</td><td>照旧（和以前一样）</td><td>自然刷怪；关掉时蝙蝠也不刷（动物、刷怪笼、刷怪蛋不受影响）</td></tr>
+<tr><td>🔥 火势蔓延</td><td>照旧</td><td>火蔓延、烧方块</td></tr>
+<tr><td>💥 爆炸破坏</td><td>照旧</td><td>关 = 防爆（主世界本来就全局防爆）</td></tr>
+<tr><td>🧭 公开传送</td><td>关</td><td>同「🚪 对外开放」</td></tr>
+<tr><td>🕊 飞行</td><td>关闭</td><td>关闭 / 仅信任的人 / 所有人；领地里双击空格飞，飞出范围自动缓降免摔</td></tr>
 </table></div>
-<p>菜单里<strong>左键开 / 关</strong>，<strong>右键恢复默认</strong>。也可以站在领地里用指令：</p>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
 <tr><td><code>/lingdi rules</code></td><td>打开 ⚑ 领地规则页</td></tr>
@@ -138,13 +136,11 @@
 <tr><td><code>/lingdi flag public on|off</code></td><td>公开传送（对外开放）开 / 关</td></tr>
 <tr><td><code>/lingdi fly off|trust|all</code></td><td>飞行：关闭 / 仅信任的人 / 所有人</td></tr>
 </table></div>
-<p>领地总览里还会写「脚下领地飞行」现在是哪一档。</p>
 
 <h2>和朋友一起住、雇帮工</h2>
 <ul>
-  <li>领地面积到 1024 格（32×32）就能升级成 <strong>🏡 私人领地</strong>（免费，最多 8 位成员），4096 格（64×64）能建 <strong>🏘 小镇</strong>（500 币，成员不限）：分身份、划子领地、定规则、开飞行。见 <a href="towns.html">私人领地与小镇</a>。</li>
-  <li><code class="cmd">/lingdi</code> 第 2 行的 👩‍🌾 <strong>帮工</strong>：雇帮工帮你收田、采茶、照顾动物、钓鱼。见 <a href="helpers.html">领地帮工</a>。</li>
-  <li>主菜单（<kbd>Shift</kbd>+<kbd>F</kbd>）「🏘 领地与社群」那一行：🛡 领地 · 🏘 小镇 · 🛡 公会三个入口在一起。</li>
+  <li>领地 ≥1024 格可升级 🏡 私人领地（免费，8 人），≥4096 格可建 🏘 小镇（500 币，不限人）：见 <a href="towns.html">私人领地与小镇</a>。</li>
+  <li><code class="cmd">/lingdi</code> → 👩‍🌾 帮工：见 <a href="helpers.html">领地帮工</a>。</li>
 </ul>
 
 <h2>家与传送</h2>
@@ -154,20 +150,26 @@
 <tr><td><code class="cmd">/home</code> <code>[名称]</code></td><td>传送回家</td></tr>
 <tr><td><code>/delhome 名称</code></td><td>删除一个家</td></tr>
 <tr><td><code class="cmd">/spawn</code></td><td>回主城中央广场；<code>/spawn fish</code> 去茶屋东岸钓鱼</td></tr>
-<tr><td><code class="cmd">/back</code></td><td>回到上次传送或死亡的位置（星渊秘境、小游戏世界里的位置回不去）</td></tr>
-<tr><td><code>/tpa 玩家名</code></td><td>请求传送到好友身边；对方点 [✔ 接受]（<code>/tpaccept</code>）或 [✖ 拒绝]（<code>/tpdeny</code>）</td></tr>
+<tr><td><code class="cmd">/back</code></td><td>回上次传送 / 死亡位置（星渊、小游戏里的回不去）</td></tr>
+<tr><td><code>/tpa 玩家名</code></td><td>请求传送到好友身边，对方 <code>/tpaccept</code> / <code>/tpdeny</code></td></tr>
 </table></div>
-<p>杂货铺的<strong>茶屋传呼铃</strong>右键也能一键回主城。在野外设了家，你的家就会出现在 <code class="cmd">/visit</code> 邻里家园榜上，朋友可以来做客。</p>
+<p>传呼铃右键回主城。野外设了家会上 <code class="cmd">/visit</code> 邻里家园榜。</p>
 
 <h2>箱子商店 /cshop</h2>
-<p>在自己的店铺或庄园里摆箱子卖东西，别人来买，茶屋币自动进你的账：</p>
-<p>店里摆一台 3D 家具 <strong>🧾 茶屋收银柜台</strong>（柚子家具馆 1080 币）：顾客右键柜台会摇响迎客铃，直接打开你（和搭子）的在售专柜，人在店里 24 格内点商品就能买，不用传送。家怎么布置见 <a href="furniture.html">茶屋家具</a>。</p>
 <ol>
-  <li>先租旺铺 <code class="cmd">/playershop</code> 或庄园 <code class="cmd">/dipi</code>；</li>
-  <li>放一个箱子或木桶，把要卖的东西放进去；</li>
-  <li>准星对准箱子输入 <code>/cshop 单价</code>（或挂一块写着 <code>[商店]</code> 和单价的告示牌）。</li>
+  <li>租旺铺或庄园。</li>
+  <li>放箱子 / 木桶装货。</li>
+  <li>准星对着箱子 <code>/cshop 单价</code>（或挂写着 <code>[商店]</code> 和单价的告示牌）。</li>
 </ol>
-<p>只输入 <code class="cmd">/cshop</code>（别名 <code>/箱子商店</code>、<code>/玩家商店</code>）是打开<strong>全服箱子商店名录</strong>：可以按分类筛选、按价格排序，点任意商品直接传送到店门口。<code>/cshop remove</code>（或 <kbd>Shift</kbd> + 右键招牌）撤店，箱子和东西都保留；<code>/cshop help</code> 看说明。单价 1–100,000 币，每人最多同时开 16 个箱子商店；补货直接右键自己的箱子就行。顾客右键箱子或招牌打开购买面板，可以买 1 件或一次买 8 件。旺铺可以用 <code>/playershop trust 好友</code> 请帮手。</p>
+<div class="table-wrap"><table>
+<tr><th>项目</th><th>规则</th></tr>
+<tr><td>单价</td><td>1–100,000 币</td></tr>
+<tr><td>数量</td><td>每人最多 16 个</td></tr>
+<tr><td>顾客</td><td>右键箱子 / 招牌，买 1 件或 8 件</td></tr>
+<tr><td>撤店</td><td><code>/cshop remove</code> 或 <kbd>Shift</kbd> + 右键招牌（东西保留）</td></tr>
+<tr><td>名录</td><td><code class="cmd">/cshop</code>：全服店铺，按分类 / 价格，点了传送</td></tr>
+<tr><td>🧾 收银柜台</td><td>家具馆 1080 币；顾客右键在 24 格内直接买你的在售商品</td></tr>
+</table></div>
 <figure class="menu-shot"><a href="images/menus/full/market_dir.png"><img src="images/menus/market_dir.png" alt="全服箱子商店名录（/cshop）" loading="lazy"></a><figcaption>全服箱子商店名录（/cshop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 </main>
 </div>
