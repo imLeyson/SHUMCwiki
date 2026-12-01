@@ -189,6 +189,14 @@ td img.px { width: 32px; height: 32px; vertical-align: middle; margin-right: 6px
 .card img { width: 56px; height: 56px; object-fit: contain; flex: 0 0 56px; }
 .card .card-title { font-weight: 800; font-size: 17px; }
 .card .card-desc { font-size: 13px; color: var(--ink-3); line-height: 1.5; }
+/* 首页「本次更新」醒目卡片 */
+.card-grid.feature-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.card.feature { position: relative; background: var(--gold-light); border-color: var(--ink); box-shadow: 5px 5px 0 var(--sakura-deep); padding: 18px 14px 14px; }
+.card.feature:hover { box-shadow: 7px 7px 0 var(--sakura-deep); }
+.card.feature img { width: 64px; height: 64px; flex-basis: 64px; image-rendering: pixelated; }
+.card.feature .card-title { font-size: 18px; }
+.card.feature .card-desc { color: var(--ink-2); }
+.card .card-badge { position: absolute; top: -12px; left: 10px; background: var(--sakura-deep); color: var(--paper); border: 3px solid var(--ink); font-size: 12px; font-weight: 800; padding: 1px 8px; line-height: 1.5; }
 
 /* ---------- 菜单截图 ---------- */
 figure.menu-shot { margin: 18px 0; max-width: 680px; }
@@ -258,6 +266,7 @@ footer.site-footer {
   background: var(--ink-2); border-top: 4px solid var(--ink);
 }
 footer.site-footer a { color: var(--gold-light); }
+.site-footer strong { color: var(--gold-light); }
 
 /* ---------- 灯箱 ---------- */
 .lightbox { position: fixed; inset: 0; background: rgba(36,27,33,.92); display: none; z-index: 100; overflow: auto; padding: 20px; cursor: zoom-out; }
@@ -288,6 +297,8 @@ footer.site-footer a { color: var(--gold-light); }
   .brand .brand-text { display: none; }
   .card-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
   .card { flex-direction: column; text-align: center; padding: 10px; }
+  .card-grid.feature-grid { grid-template-columns: 1fr; }
+  .card.feature { flex-direction: row; text-align: left; padding: 18px 12px 12px; }
   .item-grid { grid-template-columns: 1fr 1fr; }
 }
 

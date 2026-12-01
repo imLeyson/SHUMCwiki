@@ -16,8 +16,8 @@ jobs.html           职业专精与天赋
 farming.html        农耕与牧场
 fishing.html        钓鱼、图鉴与捕虫
 tools.html          专精工具：鱼竿、捕虫网、锄头、牧场与工坊器具、矿灯、熟练度、传奇工具
-seasons.html        四季与庆典
-crafts.html         工坊 · 料理 · 锻造
+seasons.html        四季与庆典 · 休闲手感 · 连锁挖矿与连锁砍树
+crafts.html         工坊 · 料理 · 锻造 · 饰品与饰品升星（每件 ★0–★3 数值）
 recipes.html        配方与道具图鉴（工坊 17 配方、小吃、大餐、特产香料、合金、神器、家具速查）
 adventure.html      冒险公会
 social.html         社交 · 红包与聊天小功能 · 萌宠（含宠物照料、坐坐垫与亲密度）· 许愿池
@@ -100,7 +100,7 @@ python3 -m http.server 8000
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v12），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v13），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 
