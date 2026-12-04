@@ -78,7 +78,7 @@
   <li><strong>星级作物怎么放不到地上？</strong> 茶屋物品一律不能当原版方块放，<a href="farming.html#星级品质">见农耕</a>。</li>
   <li><strong>/sell 会卖我的装备吗？</strong> 不会，只扫主背包的物产，不碰盔甲栏和副手。</li>
   <li><strong>作物卖不上价？</strong> 只有自己种的作物、自己钓的鱼带星级；打怪掉的、村民换的是原版白板，价低、不能交突破、喂动物不涨好感。</li>
-  <li><strong>不在线怎么给朋友东西？</strong> 币只能 <code class="cmd">/pay</code> 给在线玩家；收东西可挂 <code>/order post</code> 悬赏，<code>/order claim</code> 领。</li>
+  <li><strong>不在线怎么给朋友东西？</strong> 币只能 <code class="cmd">/pay</code> 给在线玩家；收东西可挂 <code>/order post</code> 求购，<code>/order claim</code> 领。</li>
   <li><strong>怎么发红包？</strong> <code>/hongbao 100 5 新年快乐</code>：100 币分 5 份，10 分钟没抢完退回。</li>
   <li><strong>资源世界箱子开出茶屋道具？</strong> 资源三界结构箱子第一次打开多给 2~4 件，打怪也可能多掉（每天 ≤12 件），见 <a href="explore.html">资源世界探险</a>。</li>
   <li><strong>玩具在哪买？</strong> <code class="cmd">/shop</code>「🎈 野外玩具」页；咸鱼、钩爪在 <code class="cmd">/brew</code> 小作台做。见 <a href="toys.html">野外玩具</a>。</li>
@@ -136,7 +136,7 @@
 <tr><td><img class="px" src="images/items/guild_token.png" alt="">星辉徽章</td><td>冒险公会货币，打悬赏、讨伐、试炼得到，召唤进阶试炼、换神兵护甲。</td></tr>
 <tr><td><img class="px" src="images/items/monster_trophy.png" alt="">魔物核心</td><td>星辉精英和试炼首领掉的战利品，可以出货。</td></tr>
 <tr><td>星辉精英</td><td>夜晚野外和矿洞里随机出现的精英怪。</td></tr>
-<tr><td>秘境试炼</td><td>在野外召唤的限时 Boss 战，三个难度。</td></tr>
+<tr><td>公会试炼</td><td>冒险公会在野外召唤的限时 Boss 战，三个难度（原「秘境试炼」）。</td></tr>
 <tr><td><img class="px" src="images/art/cottage.png" alt="">庄园 / 旺铺</td><td>主城里按周租的 31×31 住宅地皮（H01–H12）和商业街 15×15 店铺（01–08）。</td></tr>
 <tr><td>领地 / 领地额度</td><td>城外用金铲子圈的保护区域；圈多大扣多少额度，在线时间越长额度越多。</td></tr>
 <tr><td>自由区</td><td>城门外永久不重置、可以自由建造的樱花山谷。</td></tr>
@@ -147,7 +147,7 @@
 <tr><td>狂欢</td><td>锦鲤许愿池投满后开启的 30 分钟全服活动。</td></tr>
 <tr><td>气氛值</td><td>四季庆典期间大家一起攒的进度，满 50% / 100% 发全服奖励。</td></tr>
 <tr><td>箱子商店</td><td>玩家自己摆的箱子摊位，<code class="cmd">/cshop</code> 开店和逛全服名录。</td></tr>
-<tr><td>委托 / 悬赏</td><td><code class="cmd">/quest</code> 是每天 8 项个人委托；<code class="cmd">/order</code> 委托板是 NPC 收购和玩家之间的悬赏。</td></tr>
+<tr><td>委托 / 求购</td><td><code class="cmd">/quest</code> 是每天 8 项个人委托；<code class="cmd">/order</code> 委托板是 NPC 收购和玩家之间的求购。</td></tr>
 </table></div>
 
 <h2>星级与品质对照</h2>
@@ -162,11 +162,15 @@
 <p>鱼价还按尺寸乘系数；牧场品、昆虫也分 1–4 星；🎃 巨型作物出货 ×3。</p>
 
 <h2>村民动物上限与禁止生电</h2>
-<p>为了全服不卡，12-03 起：</p>
+<p>为了全服不卡，12-03 起（12-04 加了村民繁殖、蜜蜂、区块分类上限、袭击冷却）：</p>
 <div class="table-wrap"><table>
 <tr><th>规则</th><th>说明</th></tr>
 <tr><td>🐮 每区块上限</td><td>一个区块（16×16）里村民 ≥ 8、动物 ≥ 24 时，不能再繁殖、治愈僵尸村民、用刷怪蛋、扔鸡蛋孵小鸡（喂的东西不扣）；<strong>已有的一只不删</strong></td></tr>
-<tr><td>🛡 刷铁机</td><td>村民不再召唤铁傀儡；南瓜 + 铁块手搭照常</td></tr>
+<tr><td>🧑‍🌾 村民繁殖</td><td>村民之间<strong>不能繁殖</strong>；治愈僵尸村民、自然村庄照常（仍受每区块 8 个）</td></tr>
+<tr><td>🐝 蜜蜂</td><td>一个区块蜜蜂（含巢里）≥ 3 只时不能再繁殖；蜂巢照常产蜜，已有的不删</td></tr>
+<tr><td>📦 区块分类上限</td><td>每区块全部生物 64 / 敌对 16 / 水生 12 / 傀儡 6，盔甲架 16、物品展示框 64、矿车 + 船 12；<strong>只拦新增，已有的不删</strong></td></tr>
+<tr><td>⚔ 袭击</td><td>同一个人 30 分钟内只能引发一次袭击，被拦时不祥之兆还给你</td></tr>
+<tr><td>🛡 刷铁机</td><td>村民不再召唤铁傀儡；南瓜 + 铁块手搭照常。自然村庄附近 32 格没有铁傀儡时会补 1 只守卫（20 分钟一次），守卫不是玩家打死的不掉铁</td></tr>
 <tr><td>🗼 刷怪塔</td><td>敌对生物不是玩家打死的（摔死、挤死、岩浆、溺水、仙人掌、铁傀儡打死……）不掉物品和经验；玩家打过 5 秒内死的、宠物咬死的、被骷髅射死的（苦力怕唱片）、白天晒死的照常掉；怪捡起的东西照常掉</td></tr>
 <tr><td>⚡ 高频红石 / 活塞</td><td>同一区块红石或活塞每秒变化太多、持续 3 秒，这个区块的红石 / 活塞暂停 5 分钟（方块不拆），附近会有提示；开门、拉杆、按钮不受影响</td></tr>
 <tr><td>不管的世界</td><td>小游戏、新手教程、星渊</td></tr>
@@ -177,7 +181,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.67 / CozyGames 0.1.4 / CozyAbyss 0.9.18 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.14）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.78 / CozyGames 0.1.4 / CozyAbyss 0.11.7 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

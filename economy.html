@@ -45,7 +45,7 @@
 <tr><th>来源</th><th>说明</th></tr>
 <tr><td><img class="px" src="images/art/crate.png" alt="">一键出货 <code class="cmd">/sell</code></td><td>最主要的收入。把背包里的星级鱼、作物、牧场品、昆虫、工坊成品、魔物核心一键卖掉</td></tr>
 <tr><td><img class="px" src="images/art/checklist.png" alt="">每日委托 <code class="cmd">/quest</code></td><td>每天 8 项，每项 80–120 币 + 补给，全部领完再开全勤礼盒</td></tr>
-<tr><td><img class="px" src="images/art/corkboard.png" alt="">委托板 <code class="cmd">/order</code></td><td>茶屋 NPC 每日收购 + 玩家互相挂的悬赏</td></tr>
+<tr><td><img class="px" src="images/art/corkboard.png" alt="">委托板 <code class="cmd">/order</code></td><td>茶屋 NPC 每日收购 + 玩家互相挂的求购</td></tr>
 <tr><td><img class="px" src="images/items/mochi_coin.png" alt="">签到 <code class="cmd">/qiandao</code></td><td>每天 50 币，每满 7 天额外 100 币</td></tr>
 <tr><td><img class="px" src="images/art/creel.png" alt="">钓鱼里程碑 / 大赛</td><td>图鉴里程碑最多一次 2000 币；钓鱼大赛前三名 200 / 120 / 80 币</td></tr>
 <tr><td><img class="px" src="images/art/wanted.png" alt="">冒险公会</td><td>讨伐悬赏、试炼 Boss 奖励大量茶屋币和徽章</td></tr>
@@ -92,10 +92,10 @@
 <tr><td>🍳 茶屋掌勺人</td><td>在 3D 宴席灶台出锅 1 道大餐</td><td>120 币 + 樱花抹茶拿铁</td></tr>
 </table></div>
 
-<h2>委托板与悬赏 /order</h2>
+<h2>委托板与求购 /order</h2>
 <ul>
   <li><strong>NPC 收购</strong>：每天几单，每人每单 1 次，给币 + 福气 + 经验；「主厨委托」收专精特产 / 工坊成品，报酬更高。</li>
-  <li><strong>玩家悬赏</strong>：主手拿样本，<code>/order post &lt;数量&gt; &lt;赏金&gt;</code>（1–64 个，赏金 ≥10 币，先扣）。每人 3 单、全板 14 单；不在线时交的货用 <code>/order claim</code> 领。</li>
+  <li><strong>玩家求购</strong>：主手拿样本，<code>/order post &lt;数量&gt; &lt;赏金&gt;</code>（1–64 个，赏金 ≥10 币，先扣）。每人 3 单、全板 14 单；不在线时交的货用 <code>/order claim</code> 领。</li>
 </ul>
 <figure class="menu-shot"><a href="images/menus/full/orders.png"><img src="images/menus/orders.png" alt="委托板（/order）" loading="lazy"></a><figcaption>委托板（/order） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 
@@ -131,13 +131,13 @@
 <p>许愿池福气值 ≥100 时主城商店 9 折；「👑 锦鲤大善人」称号永久 9 折（<a href="social.html#锦鲤许愿池-pool">锦鲤许愿池</a>）。</p>
 
 <h2>建材百货</h2>
-<p><code class="cmd">/npcshop building</code>（或商业街 → 建材百货）：<strong>556 种</strong>建材，9 类（木材含去皮原木 / 去皮木头、石材、砖块、砂岩石英、涂蜡铜饰、陶瓦混凝土、羊毛玻璃、灯具、庭院室内）。带「▸」的点进去挑颜色。</p>
+<p><code class="cmd">/npcshop building</code>（或商业街 → 建材百货）：<strong>561 种</strong>建材，9 类（木材含去皮原木 / 去皮木头、石材、砖块、砂岩石英、涂蜡铜饰、陶瓦混凝土、羊毛玻璃、灯具、庭院室内）。带「▸」的点进去挑颜色。</p>
 <div class="table-wrap"><table>
 <tr><th>操作</th><th>买多少</th></tr>
 <tr><td>左键 / 右键</td><td>1 份 / 8 份</td></tr>
 <tr><td>潜行 + 左键</td><td>买满今天剩余额度</td></tr>
 </table></div>
-<p>只卖不收，<strong>每人每天每种 24 份</strong>。例：去皮橡木原木 ×64 128 币、去皮橡木木头 ×64 176 币。福气 9 折照常。</p>
+<p>只卖不收，<strong>每人每天每种 64 份</strong>。例：去皮橡木原木 ×64 128 币、去皮橡木木头 ×64 176 币。福气 9 折照常。</p>
 <div class="table-wrap"><table>
 <tr><th>12-03 上新</th><th>一份</th><th>价格</th></tr>
 <tr><td>🏮 末地烛（灯具）</td><td>16 根</td><td>128 币</td></tr>
@@ -145,6 +145,13 @@
 <tr><td>🍃 树叶：橡木 / 云杉 / 白桦 / 丛林 / 金合欢 / 深色橡木 / 红树</td><td>64 片</td><td>96 币</td></tr>
 <tr><td>🍃 树叶：樱花 / 杜鹃 / 苍白橡木</td><td>64 片</td><td>128 币</td></tr>
 <tr><td>🍃 树叶：盛开的杜鹃</td><td>64 片</td><td>160 币</td></tr>
+</table></div>
+<div class="table-wrap"><table>
+<tr><th>12-04 上新（庭院与室内）</th><th>一份</th><th>价格</th></tr>
+<tr><td>❄ 雪（雪层，可叠 8 层）</td><td>64 个</td><td>40 币</td></tr>
+<tr><td>🧊 冰（靠近光源会化）</td><td>32 个</td><td>96 币</td></tr>
+<tr><td>🧊 浮冰（不会化）</td><td>32 个</td><td>128 币</td></tr>
+<tr><td>🧊 蓝冰（最滑，船速冰道）</td><td>16 个</td><td>160 币</td></tr>
 </table></div>
 <p>玩家放下的树叶不会凋落。</p>
 
@@ -164,7 +171,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.67 / CozyGames 0.1.4 / CozyAbyss 0.9.18 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.14）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.78 / CozyGames 0.1.4 / CozyAbyss 0.11.7 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
