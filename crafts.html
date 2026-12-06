@@ -40,8 +40,17 @@
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
 <div class="page-head"><img class="px" src="images/art/kettle.png" alt=""><div><h1>工坊 · 料理 · 锻造</h1><p class="lead">原料加工成茶饮、甜点、大餐；锻造坊给装备升星（最高 ★10）、铭刻、镶符文，饰品升星到 ★3</p></div></div>
-<h2>茶屋工坊 /brew</h2>
-<p><code class="cmd">/brew</code>（<code>/工坊</code>）：点配方自动放料，等一会儿出成品，可吃喝拿增益或出货。17 道配方详情见 <a href="recipes.html#茶屋工坊-17-道配方">配方图鉴</a>。</p>
+<h2 id="茶屋灶台">🍲 茶屋灶台 /brew（12-06 新）</h2>
+<p><code class="cmd">/brew</code>（<code>/工坊</code>，或在木桶 / 营火 / 工坊家具旁潜行右键）现在打开的是<strong>茶屋灶台</strong>：左边点一道菜 → 原料从背包自动放进中间的锅 → 点 🔥 开火 → 下面「灶上在做」慢慢做好 → 点一下收。也可以自己把原料拖进锅里，凑对了一样能开火。</p>
+<div class="table-wrap"><table>
+<tr><th>界面</th><th>说明</th></tr>
+<tr><td>顶上页签</td><td>🍲 料理 · 🍵 茶饮 · 🍓 果酱 · 🥐 烘焙 · 🍶 酒坊 · 🔮 秘方，最右是自己的 🍶 醉意（点一下关 / 开醉酒效果）</td></tr>
+<tr><td>配方按钮</td><td>写着效果、时间、出货价，逐样列原料「✔ 小麦 ×2」「✖ 糖 ×1（只有 0）」；缺季节作物会写是哪个季节的。左键一键放料，<kbd>Shift</kbd>+左键放好直接开火</td></tr>
+<tr><td>锅（6 格）+ 盛器格</td><td>真格子，可以自己拿放；盛器格只收碗 / 玻璃瓶。只认锅里的东西、不管放哪格，但每一格都得用上（多放一块泥土就不认）</td></tr>
+<tr><td>🔥 开火 · 火候</td><td>凑齐就亮；火候 = 站点 +15%、夏季包、搭子在附近等加成一览</td></tr>
+<tr><td>灶上在做（灶位数 = 下面的「槽位」）</td><td>进度条、剩余时间、品质；左键扇风（快 15 秒、可能升一星），做了不到 1/3 时 <kbd>Shift</kbd>+左键取消、原料退回</td></tr>
+</table></div>
+<p>关菜单、下线、死亡、关服时锅里的东西都会回到你手里（背包满了下线时先记着，下次上线还）。新加 <strong>28 道</strong>菜和酒（共 45 道），见 <a href="recipes.html#茶屋灶台-28-道新菜">配方图鉴 · 灶台新菜</a>；老 17 道见 <a href="recipes.html#茶屋工坊-17-道配方">配方图鉴</a>。</p>
 <div class="table-wrap"><table>
 <tr><th>项目</th><th>规则</th></tr>
 <tr><td>品质 · 出货倍率</td><td>★ 凡品 ×1 · ★★ 醇香 ×1.35 · ★★★ 珍藏 ×1.9 · 👑 大师特调 ×2.8</td></tr>
@@ -49,6 +58,7 @@
 <tr><td>精选提香</td><td>多耗 1 个催化剂，必出 ★★ 以上；制作中可扇风冲一次升星</td></tr>
 <tr><td>工坊站点</td><td>在木桶 / 营火 / <a href="furniture.html#station">工坊家具</a>旁打开 +15% 速度</td></tr>
 <tr><td>星级鱼入料</td><td>高星鱼做鱼类配方有保底升星</td></tr>
+<tr><td>🍵 酿造师</td><td>工坊 / 灶台做菜<strong>快 10%</strong>（出货价和别人一样）</td></tr>
 <tr><td>🔔 做好提醒</td><td>工坊槽位、宴席灶台、牧场加工机做好时，聊天 + 铃声提醒主人一次，写明去哪收；不在线就下次上线补一条</td></tr>
 </table></div>
 <div class="table-wrap"><table>
@@ -66,9 +76,20 @@
 <tr><td>🌙 月光芋圆奶茶</td><td>牛奶桶 + 可可豆 ×2 + 发光浆果</td><td>夜视 + 幸运 I + 速度 I</td><td>1 分 30 秒</td><td>78 币（大师 218）</td></tr>
 <tr><td>🌊 碧海海盐芝士茶</td><td>任意鱼 + 干海带 ×2 + 牛奶桶</td><td>海豚的恩惠 + 水下呼吸 + 急迫 I</td><td>1 分 35 秒</td><td>92 币（大师 258）</td></tr>
 </table></div>
+<h3 id="醉意">🍶 醉意、干杯与陈酿</h3>
+<p>灶台酿的酒会让人<strong>微醺</strong>：打嗝、红脸蛋、偶尔往旁边轻轻晃一下。<strong>不会反胃、失明、晃镜头，也不伤血。</strong></p>
+<div class="table-wrap"><table>
+<tr><th>规则</th><th>说明</th></tr>
+<tr><td>醉意</td><td>每瓶酒加 2–4 点（写在酒的说明里），每分钟降 1 点；满 10 点喝不下。重启清零</td></tr>
+<tr><td>醉的样子</td><td>4 点起红脸蛋；5 点起走路偶尔晃（前面有岩浆 / 悬崖 / 墙、潜行、飞行、游泳、骑乘、刚受伤时不晃）；7 点起聊天偶尔带「嗝~」</td></tr>
+<tr><td>🥂 干杯</td><td>5 格内两人 10 秒内都喝了酒 → 两人幸运 II 2 分钟</td></tr>
+<tr><td>😵 宿醉</td><td>醉意到过 7 点（大醉），酒醒或睡醒后虚弱 I 5 分钟；🍵 醒酒茶或牛奶一喝立刻好</td></tr>
+<tr><td>🍶 陈酿</td><td>酒做好后放在灶上不收，每 15 分钟升一星，最多 +2 星、封顶 ★★★（下线也在陈）</td></tr>
+<tr><td>不想醉</td><td>灶台顶上 🍶 按钮关掉（酒的增益照常）；星渊、小游戏、刷怪场里本来就不醉</td></tr>
+</table></div>
 <h3>👻 出窍安神茶：灵魂出窍看自家建筑</h3>
 <p>发光浆果 ×2 + 樱花树叶 ×2 + 蜂蜜瓶，1 分 30 秒。喝下后肉身留原地，你以旁观视角飞 60 / 81 / 105 / 132 秒（按品质），连按两次 <kbd>Shift</kbd> 回魂。限肉身 48 格内，不能穿墙、进别人领地、开箱、用指令；刚受伤 10 秒内、骑乘、滑翔、下落中喝不了（不消耗）。</p>
-<figure class="menu-shot"><a href="images/menus/full/workshop.png"><img src="images/menus/workshop.png" alt="茶屋工坊（/brew）" loading="lazy"></a><figcaption>茶屋工坊（/brew） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+<figure class="menu-shot"><a href="images/menus/full/workshop.png"><img src="images/menus/workshop.png" alt="茶屋工坊（/brew）" loading="lazy"></a><figcaption>老版工坊菜单（现在 /brew 是上面的灶台界面，配方和槽位规则不变） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 
 <h2>随身小吃 /kitchen</h2>
 <p><code class="cmd">/kitchen</code>（<code>/食谱</code>）：材料齐了点一下就做，也可工作台无序合成。</p>
@@ -239,7 +260,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.78 / CozyGames 0.1.4 / CozyAbyss 0.11.7 / CozyFish 1.5.10 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.88 / CozyGames 0.1.4 / CozyAbyss 0.11.17 / CozyFish 1.5.12 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
