@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>钓鱼、图鉴与捕虫 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="75 种鱼与奇物、十大钓区、诱饵连击、钓鱼大赛；24 种昆虫">
+<meta name="description" content="75 种鱼和奇物、十大钓区、诱饵与连击、钓鱼大赛；24 种昆虫与捕虫网">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="钓鱼、图鉴与捕虫 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="75 种鱼与奇物、十大钓区、诱饵连击、钓鱼大赛；24 种昆虫">
+<meta property="og:description" content="75 种鱼和奇物、十大钓区、诱饵与连击、钓鱼大赛；24 种昆虫与捕虫网">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/fishing.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,203 +39,215 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/creel.png" alt=""><div><h1>钓鱼、图鉴与捕虫</h1><p class="lead">75 种鱼与奇物、十大钓区、诱饵连击、钓鱼大赛；24 种昆虫</p></div></div>
-<h2>钓鱼怎么玩</h2>
-<p>普通钓竿在水边甩杆即可。每条鱼有<strong>尺寸</strong>和<strong>星级</strong>（★ / 银星 / 金星 / 👑 鱼王）；大部分鱼只在对应钓区出现；天气、昼夜、季节影响概率。<code class="cmd">/spawn fish</code> 传送到主城东岸栈道。想钓得更好买 <a href="tools.html#rods">专精鱼竿</a>。</p>
-
-<h3>指令</h3>
+<div class="page-head"><img class="px" src="images/art/creel.png" alt=""><div><h1>钓鱼、图鉴与捕虫</h1><p class="lead">75 种鱼和奇物、十大钓区、诱饵与连击、钓鱼大赛；24 种昆虫与捕虫网</p></div></div>
+<h2 id="怎么钓">怎么钓</h2>
+<p>普通钓竿在水边甩杆就行。每条鱼有<strong>尺寸</strong>和<strong>星级</strong>（★ / 银星 / 金星 / 👑 鱼王）。大多数鱼只在对应的钓区出；天气、白天黑夜、季节都会影响。<code class="cmd">/spawn fish</code> 直接去主城钓鱼栈道。想钓得更好买<a href="tools.html#rods">专精鱼竿</a>。</p>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>说明</th></tr>
-<tr><td><code class="cmd">/fish</code></td><td>打开分页图鉴（4 页 / 75 种）。每条鱼都写了去哪钓、水域条件、季节、时间天气、推荐诱饵，以及你现在站的位置能不能钓到</td></tr>
-<tr><td><code class="cmd">/fish zone</code></td><td>查你脚下属于哪个钓区、这里能钓到哪些鱼</td></tr>
-<tr><td><code class="cmd">/fish top</code></td><td>全服各鱼种的尺寸纪录榜</td></tr>
-<tr><td><code class="cmd">/fish museum</code></td><td>传送到主城鱼王博物馆，看 32 座纪录展柜（<code>next</code> / <code>prev</code> / <code>1</code>–<code>3</code> 切换展厅）。<strong>每天第一次去参观打卡送 25 茶屋币 + 15 经验</strong></td></tr>
-<tr><td><code class="cmd">/fish contest</code></td><td>看下一场钓鱼大赛的倒计时和实时榜首；<code>/fish contest info</code> 看规则</td></tr>
+<tr><td><code class="cmd">/fish</code></td><td>鱼类图鉴（75 种）：每条鱼写着去哪钓、什么天气、用什么饵，还告诉你现在站的地方能不能钓到</td></tr>
+<tr><td><code class="cmd">/fish zone</code></td><td>看脚下是哪个钓区、能钓到什么</td></tr>
+<tr><td><code class="cmd">/fish top</code></td><td>全服每种鱼的尺寸纪录</td></tr>
+<tr><td><code class="cmd">/fish museum</code></td><td>去鱼王博物馆，<strong>每天第一次参观送 25 币 + 15 经验</strong></td></tr>
+<tr><td><code class="cmd">/fish contest</code></td><td>下一场钓鱼大赛倒计时和榜首</td></tr>
 </table></div>
 <div class="shots">
 <figure class="menu-shot"><a href="images/menus/full/fish_book.png"><img src="images/menus/fish_book.png" alt="钓鱼图鉴（/fish）" loading="lazy"></a><figcaption>钓鱼图鉴（/fish） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
-<figure class="menu-shot"><a href="images/menus/full/fish_zones.png"><img src="images/menus/fish_zones.png" alt="十大生态钓区分布指南" loading="lazy"></a><figcaption>十大生态钓区分布指南 · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+<figure class="menu-shot"><a href="images/menus/full/fish_zones.png"><img src="images/menus/fish_zones.png" alt="十大钓区分布" loading="lazy"></a><figcaption>十大钓区分布 · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 </div>
-
-<h2>诱饵、连击与放生</h2>
-<h3>副手诱饵</h3>
-<p>副手拿着自动生效，每次上钩耗 1 个。渔具行 <code class="cmd">/npcshop tackle</code> 有卖；活虫也能当饵（见 <a href="#捕虫图鉴-bug">捕虫</a>）。</p>
+<h2 id="诱饵">诱饵、连击与放生</h2>
+<p><strong>副手拿诱饵</strong>自动生效，每次上钩用掉 1 个。渔具行 <code class="cmd">/npcshop tackle</code> 有卖；抓到的活虫也能当饵。</p>
 <div class="table-wrap"><table>
 <tr><th>诱饵</th><th>吸引</th></tr>
-<tr><td>樱花花瓣 / 樱花树叶</td><td>樱花林鱼、高山云海雪鲤 / 仙鹤羽鱼、落水鼠鼠玩偶</td></tr>
-<tr><td>荧光墨囊 / 发光浆果</td><td>深海夜鱼、全部地下溶洞 / 深暗鱼类、发光珍珠贝（+2% 尺寸）</td></tr>
-<tr><td>甜浆果 / 蜂蜜瓶</td><td>暖海、丛林观赏鱼、沙漠幻彩鱼、漂流奇物（+4% 尺寸）</td></tr>
-<tr><td>生鳕鱼 / 生鲑鱼</td><td>河流 / 沼泽 / 深海 / 极地 / 沙漠的掠食巨鱼、大闸蟹（+5% 尺寸）</td></tr>
+<tr><td>樱花花瓣 / 樱花树叶</td><td>樱花林的鱼、高山鱼</td></tr>
+<tr><td>荧光墨囊 / 发光浆果</td><td>深海夜鱼、地下溶洞的鱼（鱼更大 2%）</td></tr>
+<tr><td>甜浆果 / 蜂蜜瓶</td><td>暖海、丛林、沙漠的观赏鱼和漂流奇物（鱼更大 4%）</td></tr>
+<tr><td>生鳕鱼 / 生鲑鱼</td><td>各地的大型掠食鱼、大闸蟹（鱼更大 5%）</td></tr>
 </table></div>
-<h3>连击与放生</h3>
+<p><a href="cozylife.html#茶屋手作台">茶屋手作台</a>还能做果香团子饵、辣味肉丸饵、抹茶花瓣饵。</p>
 <ul>
-  <li>🔥 连击：连续上钩尺寸最高 +12%，每 10 连击 5 币 + 10 经验。</li>
-  <li>手持钓获对水面 <kbd>Shift</kbd> + 右键放生，得少量币和经验。</li>
-  <li>偶尔捞起漂流宝箱（币 + 小礼物）。</li>
+  <li>🔥 <strong>连击</strong>：一直上钩，尺寸最多 +12%；每 10 连击给 5 币 + 10 经验。</li>
+  <li><strong>放生</strong>：手拿钓到的鱼对着水面 Shift+右键，得一点币和经验。</li>
+  <li>偶尔能捞到<strong>漂流宝箱</strong>（币 + 小礼物）。</li>
 </ul>
-
-<h3>卖鱼价</h3>
-<p>底价 × 尺寸系数，<code class="cmd">/sell</code> 出货（受 <a href="economy.html#一键出货-sell">每日额度</a> 影响）：</p>
+<h3 id="卖鱼">卖鱼</h3>
+<p>底价 × 尺寸，<code class="cmd">/sell</code> 卖（算<a href="economy.html#出货额度">出货额度</a>）：</p>
 <div class="table-wrap"><table>
 <tr><th>星级</th><th>★</th><th>★★ 银星</th><th>★★★ 金星</th><th>👑 鱼王</th></tr>
 <tr><td>底价</td><td>6 币</td><td>14 币</td><td>32 币</td><td>90 币</td></tr>
 </table></div>
-
-<h2>图鉴里程碑</h2>
+<h2 id="图鉴奖励">图鉴奖励</h2>
 <div class="table-wrap"><table>
 <tr><th>收集</th><th>奖励</th></tr>
-<tr><td>5 / 75</td><td>150 茶屋币 + 饵钓 II 附魔书</td></tr>
-<tr><td>15 / 75</td><td>300 茶屋币 + 海之眷顾 III 附魔书 + 金苹果 ×2</td></tr>
-<tr><td>25 / 75</td><td>500 茶屋币 + 经验修补 I 附魔书 + 绿宝石 ×8</td></tr>
-<tr><td>32 / 75</td><td><img class="px" src="images/items/legendary_rod.png" alt=""><strong>传奇钓竿</strong> + 800 茶屋币（效果和切换专精见 <a href="tools.html#legendary">专精工具</a>）</td></tr>
-<tr><td>50 / 75</td><td>1000 茶屋币 + 绿宝石 ×16 + 金苹果 ×3</td></tr>
-<tr><td>75 / 75</td><td>2000 茶屋币 + 附魔金苹果 ×2 + 钻石 ×12，全服播报【四海鱼圣】</td></tr>
+<tr><td>5 种</td><td>150 币 + 饵钓 II 附魔书</td></tr>
+<tr><td>15 种</td><td>300 币 + 海之眷顾 III 附魔书 + 金苹果 ×2</td></tr>
+<tr><td>25 种</td><td>500 币 + 经验修补附魔书 + 绿宝石 ×8</td></tr>
+<tr><td>32 种</td><td><img class="px" src="images/items/legendary_rod.png" alt=""> <strong>传奇钓竿</strong> + 800 币</td></tr>
+<tr><td>50 种</td><td>1,000 币 + 绿宝石 ×16 + 金苹果 ×3</td></tr>
+<tr><td>75 种</td><td>2,000 币 + 附魔金苹果 ×2 + 钻石 ×12，全服播报【四海鱼圣】</td></tr>
 </table></div>
-
-<h2>钓鱼大赛</h2>
-<p>每天 <strong>13:00、20:30（北京时间）</strong>各一场，8 分钟，≥2 人在线才开。比最大尺寸：前三 200 / 120 / 80 币（冠军加金苹果），钓满 3 次有 40 币参与奖。</p>
+<h2 id="钓鱼大赛">钓鱼大赛</h2>
+<p>每天 <strong>13:00、20:30（北京时间）</strong>各一场，8 分钟，至少 2 人在线才开。比谁钓的鱼最大：前三名 200 / 120 / 80 币（冠军再加金苹果），钓满 3 次就有 40 币参与奖。</p>
 <figure class="menu-shot"><a href="images/menus/full/fish_top.png"><img src="images/menus/fish_top.png" alt="全服尺寸排行榜（/fish top）" loading="lazy"></a><figcaption>全服尺寸排行榜（/fish top） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
-
-<h2>十大钓区与 75 种鱼</h2>
-<p>67 种鱼 + 8 种奇物。站在钓区里，当地限定鱼更爱咬钩。金框 = <strong>传说鱼</strong>，虚线框 = <strong>奇物</strong>（全水域）。</p>
-<h3>🌊 全水域通用</h3><p class="zone-cond"><strong>水域条件：</strong>任意主世界水域 · 6 种鱼 + 8 种奇物</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_cod.png" alt="" loading="lazy"><div><div class="i-name">鲜活溪鳕</div><div class="i-sub">18–75 cm</div></div></div>
-<div class="item"><img src="images/items/fish_salmon.png" alt="" loading="lazy"><div><div class="i-name">星露红鲑</div><div class="i-sub">35–115 cm</div></div></div>
-<div class="item"><img src="images/items/fish_puffer.png" alt="" loading="lazy"><div><div class="i-name">黄金河豚</div><div class="i-sub">12–48 cm</div></div></div>
-<div class="item"><img src="images/items/fish_tropical.png" alt="" loading="lazy"><div><div class="i-name">珊瑚霓虹鱼</div><div class="i-sub">8–32 cm</div></div></div>
-<div class="item"><img src="images/items/fish_carp.png" alt="" loading="lazy"><div><div class="i-name">茶香草鲤</div><div class="i-sub">25–88 cm</div></div></div>
-<div class="item"><img src="images/items/fish_perch.png" alt="" loading="lazy"><div><div class="i-name">翡翠鲈鱼</div><div class="i-sub">20–72 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_rubber_duck.png" alt="" loading="lazy"><div><div class="i-name">漂流小黄鸭</div><div class="i-sub">奇物 · 12–28 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_soggy_boot.png" alt="" loading="lazy"><div><div class="i-name">湿漉漉的旧雨靴</div><div class="i-sub">奇物 · 24–42 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_message_bottle.png" alt="" loading="lazy"><div><div class="i-name">漂流许愿瓶</div><div class="i-sub">奇物 · 15–32 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_lost_teacup.png" alt="" loading="lazy"><div><div class="i-name">茶屋遗失的抹茶杯</div><div class="i-sub">奇物 · 10–20 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_tin_can.png" alt="" loading="lazy"><div><div class="i-name">生锈的神秘罐头</div><div class="i-sub">奇物 · 10–22 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_soggy_plush.png" alt="" loading="lazy"><div><div class="i-name">落水鼠鼠玩偶</div><div class="i-sub">奇物 · 18–36 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_pearl_clam.png" alt="" loading="lazy"><div><div class="i-name">发光珍珠贝</div><div class="i-sub">奇物 · 12–30 cm</div></div></div>
-<div class="item oddity"><img src="images/items/fish_ancient_driftwood.png" alt="" loading="lazy"><div><div class="i-name">千年老沉木</div><div class="i-sub">奇物 · 45–135 cm</div></div></div>
+<h2 id="钓区">十大钓区与 75 种鱼</h2>
+<p>67 种鱼 + 8 种奇物。在钓区里，当地的鱼更爱咬钩。「传说」最难钓，「奇物」哪里的水都能捞到。</p>
+<h3 id="🌊-全水域通用">🌊 全水域通用</h3>
+<p>在哪：任意主世界水域 · 6 种鱼 + 8 种奇物</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_cod.png" alt="" loading="lazy"><div><div class="i-name">鲜活溪鳕</div><div class="i-sub">18–75 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_salmon.png" alt="" loading="lazy"><div><div class="i-name">星露红鲑</div><div class="i-sub">35–115 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_puffer.png" alt="" loading="lazy"><div><div class="i-name">黄金河豚</div><div class="i-sub">12–48 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_tropical.png" alt="" loading="lazy"><div><div class="i-name">珊瑚霓虹鱼</div><div class="i-sub">8–32 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_carp.png" alt="" loading="lazy"><div><div class="i-name">茶香草鲤</div><div class="i-sub">25–88 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_perch.png" alt="" loading="lazy"><div><div class="i-name">翡翠鲈鱼</div><div class="i-sub">20–72 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_rubber_duck.png" alt="" loading="lazy"><div><div class="i-name">漂流小黄鸭</div><div class="i-sub">奇物 · 12–28 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_soggy_boot.png" alt="" loading="lazy"><div><div class="i-name">湿漉漉的旧雨靴</div><div class="i-sub">奇物 · 24–42 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_message_bottle.png" alt="" loading="lazy"><div><div class="i-name">漂流许愿瓶</div><div class="i-sub">奇物 · 15–32 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_lost_teacup.png" alt="" loading="lazy"><div><div class="i-name">茶屋遗失的抹茶杯</div><div class="i-sub">奇物 · 10–20 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_tin_can.png" alt="" loading="lazy"><div><div class="i-name">生锈的神秘罐头</div><div class="i-sub">奇物 · 10–22 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_soggy_plush.png" alt="" loading="lazy"><div><div class="i-name">落水鼠鼠玩偶</div><div class="i-sub">奇物 · 18–36 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_pearl_clam.png" alt="" loading="lazy"><div><div class="i-name">发光珍珠贝</div><div class="i-sub">奇物 · 12–30 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_ancient_driftwood.png" alt="" loading="lazy"><div><div class="i-name">千年老沉木</div><div class="i-sub">奇物 · 45–135 cm</div></div></div>
 </div>
-<h3>🌸 樱花林 / 茶屋主城</h3><p class="zone-cond"><strong>水域条件：</strong>樱花林群系，或主城 120 格内水域 · 6 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_koi.png" alt="" loading="lazy"><div><div class="i-name">樱花锦鲤</div><div class="i-sub">40–140 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_gold_koi.png" alt="" loading="lazy"><div><div class="i-name">黄金锦鲤王</div><div class="i-sub">传说 · 65–160 cm</div></div></div>
-<div class="item"><img src="images/items/fish_sakura_shrimp.png" alt="" loading="lazy"><div><div class="i-name">樱花水晶虾</div><div class="i-sub">6–18 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_dragon_koi.png" alt="" loading="lazy"><div><div class="i-name">烈焰龙鲤</div><div class="i-sub">传说 · 75–210 cm</div></div></div>
-<div class="item"><img src="images/items/fish_sakura_medaka.png" alt="" loading="lazy"><div><div class="i-name">樱瓣青鳉</div><div class="i-sub">3–9 cm</div></div></div>
-<div class="item"><img src="images/items/fish_tea_loach.png" alt="" loading="lazy"><div><div class="i-name">抹茶花鳅</div><div class="i-sub">12–30 cm</div></div></div>
+<h3 id="🌸-樱花林-/-茶屋主城">🌸 樱花林 / 茶屋主城</h3>
+<p>在哪：樱花林群系，或主城 120 格内水域 · 6 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_koi.png" alt="" loading="lazy"><div><div class="i-name">樱花锦鲤</div><div class="i-sub">40–140 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_gold_koi.png" alt="" loading="lazy"><div><div class="i-name">黄金锦鲤王</div><div class="i-sub">传说 · 65–160 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sakura_shrimp.png" alt="" loading="lazy"><div><div class="i-name">樱花水晶虾</div><div class="i-sub">6–18 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_dragon_koi.png" alt="" loading="lazy"><div><div class="i-name">烈焰龙鲤</div><div class="i-sub">传说 · 75–210 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sakura_medaka.png" alt="" loading="lazy"><div><div class="i-name">樱瓣青鳉</div><div class="i-sub">3–9 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_tea_loach.png" alt="" loading="lazy"><div><div class="i-name">抹茶花鳅</div><div class="i-sub">12–30 cm</div></div></div>
 </div>
-<h3>🏞 河流 / 森林溪流</h3><p class="zone-cond"><strong>水域条件：</strong>河流、平原、草甸、森林、花林、白桦林、黑森林、苍白花园 · 7 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_crab.png" alt="" loading="lazy"><div><div class="i-name">大闸绒螯蟹</div><div class="i-sub">12–34 cm</div></div></div>
-<div class="item"><img src="images/items/fish_rainbow_trout.png" alt="" loading="lazy"><div><div class="i-name">虹彩溪鳟</div><div class="i-sub">28–82 cm</div></div></div>
-<div class="item"><img src="images/items/fish_golden_crucian.png" alt="" loading="lazy"><div><div class="i-name">金背鲫鱼</div><div class="i-sub">16–46 cm</div></div></div>
-<div class="item"><img src="images/items/fish_sweet_ayu.png" alt="" loading="lazy"><div><div class="i-name">溪流香鱼</div><div class="i-sub">15–36 cm</div></div></div>
-<div class="item"><img src="images/items/fish_stream_chub.png" alt="" loading="lazy"><div><div class="i-name">银鳞溪哥</div><div class="i-sub">10–25 cm</div></div></div>
-<div class="item"><img src="images/items/fish_mandarin_fish.png" alt="" loading="lazy"><div><div class="i-name">桃花鳜鱼</div><div class="i-sub">26–74 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_sturgeon.png" alt="" loading="lazy"><div><div class="i-name">皇家中华鲟</div><div class="i-sub">传说 · 110–260 cm</div></div></div>
+<h3 id="🏞-河流-/-森林溪流">🏞 河流 / 森林溪流</h3>
+<p>在哪：河流、平原、草甸、森林、花林、白桦林、黑森林、苍白花园 · 7 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_crab.png" alt="" loading="lazy"><div><div class="i-name">大闸绒螯蟹</div><div class="i-sub">12–34 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_rainbow_trout.png" alt="" loading="lazy"><div><div class="i-name">虹彩溪鳟</div><div class="i-sub">28–82 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_golden_crucian.png" alt="" loading="lazy"><div><div class="i-name">金背鲫鱼</div><div class="i-sub">16–46 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sweet_ayu.png" alt="" loading="lazy"><div><div class="i-name">溪流香鱼</div><div class="i-sub">15–36 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_stream_chub.png" alt="" loading="lazy"><div><div class="i-name">银鳞溪哥</div><div class="i-sub">10–25 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_mandarin_fish.png" alt="" loading="lazy"><div><div class="i-name">桃花鳜鱼</div><div class="i-sub">26–74 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sturgeon.png" alt="" loading="lazy"><div><div class="i-name">皇家中华鲟</div><div class="i-sub">传说 · 110–260 cm</div></div></div>
 </div>
-<h3>🌿 沼泽 / 红树林</h3><p class="zone-cond"><strong>水域条件：</strong>沼泽、红树林沼泽 · 6 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_catfish.png" alt="" loading="lazy"><div><div class="i-name">胡须大鲶鱼</div><div class="i-sub">45–155 cm</div></div></div>
-<div class="item"><img src="images/items/fish_snakehead.png" alt="" loading="lazy"><div><div class="i-name">墨纹黑鱼</div><div class="i-sub">42–125 cm</div></div></div>
-<div class="item"><img src="images/items/fish_mud_skipper.png" alt="" loading="lazy"><div><div class="i-name">红树弹涂鱼</div><div class="i-sub">8–22 cm</div></div></div>
-<div class="item"><img src="images/items/fish_swamp_loach.png" alt="" loading="lazy"><div><div class="i-name">沼泽泥鳅</div><div class="i-sub">14–34 cm</div></div></div>
-<div class="item"><img src="images/items/fish_alligator_gar.png" alt="" loading="lazy"><div><div class="i-name">鳄雀鳝</div><div class="i-sub">95–235 cm</div></div></div>
-<div class="item"><img src="images/items/fish_lotus_frog_fish.png" alt="" loading="lazy"><div><div class="i-name">睡莲绿躄鱼</div><div class="i-sub">12–32 cm</div></div></div>
+<h3 id="🌿-沼泽-/-红树林">🌿 沼泽 / 红树林</h3>
+<p>在哪：沼泽、红树林沼泽 · 6 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_catfish.png" alt="" loading="lazy"><div><div class="i-name">胡须大鲶鱼</div><div class="i-sub">45–155 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_snakehead.png" alt="" loading="lazy"><div><div class="i-name">墨纹黑鱼</div><div class="i-sub">42–125 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_mud_skipper.png" alt="" loading="lazy"><div><div class="i-name">红树弹涂鱼</div><div class="i-sub">8–22 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_swamp_loach.png" alt="" loading="lazy"><div><div class="i-name">沼泽泥鳅</div><div class="i-sub">14–34 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_alligator_gar.png" alt="" loading="lazy"><div><div class="i-name">鳄雀鳝</div><div class="i-sub">95–235 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_lotus_frog_fish.png" alt="" loading="lazy"><div><div class="i-name">睡莲绿躄鱼</div><div class="i-sub">12–32 cm</div></div></div>
 </div>
-<h3>🌴 丛林 / 竹林</h3><p class="zone-cond"><strong>水域条件：</strong>丛林、稀疏丛林、竹林 · 6 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_piranha.png" alt="" loading="lazy"><div><div class="i-name">绯红食人鱼</div><div class="i-sub">18–42 cm</div></div></div>
-<div class="item"><img src="images/items/fish_arowana.png" alt="" loading="lazy"><div><div class="i-name">翡翠龙鱼</div><div class="i-sub">55–130 cm</div></div></div>
-<div class="item"><img src="images/items/fish_neon_tetra.png" alt="" loading="lazy"><div><div class="i-name">霓虹灯鱼</div><div class="i-sub">4–10 cm</div></div></div>
-<div class="item"><img src="images/items/fish_discus_fish.png" alt="" loading="lazy"><div><div class="i-name">七彩神仙鱼</div><div class="i-sub">14–30 cm</div></div></div>
-<div class="item"><img src="images/items/fish_bamboo_betta.png" alt="" loading="lazy"><div><div class="i-name">竹韵斗鱼</div><div class="i-sub">7–16 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_arapaima.png" alt="" loading="lazy"><div><div class="i-name">巨骨舌鱼</div><div class="i-sub">传说 · 120–280 cm</div></div></div>
+<h3 id="🌴-丛林-/-竹林">🌴 丛林 / 竹林</h3>
+<p>在哪：丛林、稀疏丛林、竹林 · 6 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_piranha.png" alt="" loading="lazy"><div><div class="i-name">绯红食人鱼</div><div class="i-sub">18–42 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_arowana.png" alt="" loading="lazy"><div><div class="i-name">翡翠龙鱼</div><div class="i-sub">55–130 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_neon_tetra.png" alt="" loading="lazy"><div><div class="i-name">霓虹灯鱼</div><div class="i-sub">4–10 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_discus_fish.png" alt="" loading="lazy"><div><div class="i-name">七彩神仙鱼</div><div class="i-sub">14–30 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_bamboo_betta.png" alt="" loading="lazy"><div><div class="i-name">竹韵斗鱼</div><div class="i-sub">7–16 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_arapaima.png" alt="" loading="lazy"><div><div class="i-name">巨骨舌鱼</div><div class="i-sub">传说 · 120–280 cm</div></div></div>
 </div>
-<h3>🏖 温暖海洋 / 珊瑚礁 / 海滩</h3><p class="zone-cond"><strong>水域条件：</strong>暖水海洋、温水海洋、海滩 · 7 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_peach_jelly.png" alt="" loading="lazy"><div><div class="i-name">蜜桃水母</div><div class="i-sub">15–55 cm</div></div></div>
-<div class="item"><img src="images/items/fish_blue_tang.png" alt="" loading="lazy"><div><div class="i-name">蓝宝石雀鲷</div><div class="i-sub">10–35 cm</div></div></div>
-<div class="item"><img src="images/items/fish_clownfish.png" alt="" loading="lazy"><div><div class="i-name">橘白小丑鱼</div><div class="i-sub">8–26 cm</div></div></div>
-<div class="item"><img src="images/items/fish_flounder.png" alt="" loading="lazy"><div><div class="i-name">沙地比目鱼</div><div class="i-sub">22–68 cm</div></div></div>
-<div class="item"><img src="images/items/fish_sea_turtle.png" alt="" loading="lazy"><div><div class="i-name">青苔小海龟</div><div class="i-sub">35–105 cm</div></div></div>
-<div class="item"><img src="images/items/fish_seahorse.png" alt="" loading="lazy"><div><div class="i-name">珊瑚金海马</div><div class="i-sub">8–22 cm</div></div></div>
-<div class="item"><img src="images/items/fish_lionfish.png" alt="" loading="lazy"><div><div class="i-name">珊瑚蓑鲉</div><div class="i-sub">20–48 cm</div></div></div>
+<h3 id="🏖-温暖海洋-/-珊瑚礁-/-海滩">🏖 温暖海洋 / 珊瑚礁 / 海滩</h3>
+<p>在哪：暖水海洋、温水海洋、海滩 · 7 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_peach_jelly.png" alt="" loading="lazy"><div><div class="i-name">蜜桃水母</div><div class="i-sub">15–55 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_blue_tang.png" alt="" loading="lazy"><div><div class="i-name">蓝宝石雀鲷</div><div class="i-sub">10–35 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_clownfish.png" alt="" loading="lazy"><div><div class="i-name">橘白小丑鱼</div><div class="i-sub">8–26 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_flounder.png" alt="" loading="lazy"><div><div class="i-name">沙地比目鱼</div><div class="i-sub">22–68 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sea_turtle.png" alt="" loading="lazy"><div><div class="i-name">青苔小海龟</div><div class="i-sub">35–105 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_seahorse.png" alt="" loading="lazy"><div><div class="i-name">珊瑚金海马</div><div class="i-sub">8–22 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_lionfish.png" alt="" loading="lazy"><div><div class="i-name">珊瑚蓑鲉</div><div class="i-sub">20–48 cm</div></div></div>
 </div>
-<h3>🌊 海洋 / 深海 / 冷水海</h3><p class="zone-cond"><strong>水域条件：</strong>海洋、深海、冷水海、石岸 · 7 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_moon_lantern.png" alt="" loading="lazy"><div><div class="i-name">月光灯笼鱼</div><div class="i-sub">25–85 cm</div></div></div>
-<div class="item"><img src="images/items/fish_eel.png" alt="" loading="lazy"><div><div class="i-name">星斑海鳗</div><div class="i-sub">55–175 cm</div></div></div>
-<div class="item"><img src="images/items/fish_manta_ray.png" alt="" loading="lazy"><div><div class="i-name">碧海魔鬼鱼</div><div class="i-sub">80–220 cm</div></div></div>
-<div class="item"><img src="images/items/fish_bluefin_tuna.png" alt="" loading="lazy"><div><div class="i-name">蓝鳍金枪鱼</div><div class="i-sub">90–240 cm</div></div></div>
-<div class="item"><img src="images/items/fish_swordfish.png" alt="" loading="lazy"><div><div class="i-name">沧海剑鱼</div><div class="i-sub">100–255 cm</div></div></div>
-<div class="item"><img src="images/items/fish_sunfish.png" alt="" loading="lazy"><div><div class="i-name">海洋翻车鱼</div><div class="i-sub">85–210 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_oarfish.png" alt="" loading="lazy"><div><div class="i-name">皇带鱼</div><div class="i-sub">传说 · 140–320 cm</div></div></div>
+<h3 id="🌊-海洋-/-深海-/-冷水海">🌊 海洋 / 深海 / 冷水海</h3>
+<p>在哪：海洋、深海、冷水海、石岸 · 7 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_moon_lantern.png" alt="" loading="lazy"><div><div class="i-name">月光灯笼鱼</div><div class="i-sub">25–85 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_eel.png" alt="" loading="lazy"><div><div class="i-name">星斑海鳗</div><div class="i-sub">55–175 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_manta_ray.png" alt="" loading="lazy"><div><div class="i-name">碧海魔鬼鱼</div><div class="i-sub">80–220 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_bluefin_tuna.png" alt="" loading="lazy"><div><div class="i-name">蓝鳍金枪鱼</div><div class="i-sub">90–240 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_swordfish.png" alt="" loading="lazy"><div><div class="i-name">沧海剑鱼</div><div class="i-sub">100–255 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sunfish.png" alt="" loading="lazy"><div><div class="i-name">海洋翻车鱼</div><div class="i-sub">85–210 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_oarfish.png" alt="" loading="lazy"><div><div class="i-name">皇带鱼</div><div class="i-sub">传说 · 140–320 cm</div></div></div>
 </div>
-<h3>❄ 雪原 / 冻海 / 针叶林</h3><p class="zone-cond"><strong>水域条件：</strong>雪原、冰刺、冻河、冻海、雪林、针叶林 · 6 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_ice_bream.png" alt="" loading="lazy"><div><div class="i-name">冰晶银雪鱼</div><div class="i-sub">30–95 cm</div></div></div>
-<div class="item"><img src="images/items/fish_frost_octopus.png" alt="" loading="lazy"><div><div class="i-name">霜晶小章鱼</div><div class="i-sub">20–65 cm</div></div></div>
-<div class="item"><img src="images/items/fish_arctic_char.png" alt="" loading="lazy"><div><div class="i-name">北极红点鲑</div><div class="i-sub">30–85 cm</div></div></div>
-<div class="item"><img src="images/items/fish_snow_crab.png" alt="" loading="lazy"><div><div class="i-name">极地帝王蟹</div><div class="i-sub">25–72 cm</div></div></div>
-<div class="item"><img src="images/items/fish_ice_pike.png" alt="" loading="lazy"><div><div class="i-name">霜鳞狗鱼</div><div class="i-sub">48–138 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_glacier_narwhal.png" alt="" loading="lazy"><div><div class="i-name">冰晶独角鱼</div><div class="i-sub">传说 · 70–185 cm</div></div></div>
+<h3 id="❄-雪原-/-冻海-/-针叶林">❄ 雪原 / 冻海 / 针叶林</h3>
+<p>在哪：雪原、冰刺、冻河、冻海、雪林、针叶林 · 6 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_ice_bream.png" alt="" loading="lazy"><div><div class="i-name">冰晶银雪鱼</div><div class="i-sub">30–95 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_frost_octopus.png" alt="" loading="lazy"><div><div class="i-name">霜晶小章鱼</div><div class="i-sub">20–65 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_arctic_char.png" alt="" loading="lazy"><div><div class="i-name">北极红点鲑</div><div class="i-sub">30–85 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_snow_crab.png" alt="" loading="lazy"><div><div class="i-name">极地帝王蟹</div><div class="i-sub">25–72 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_ice_pike.png" alt="" loading="lazy"><div><div class="i-name">霜鳞狗鱼</div><div class="i-sub">48–138 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_glacier_narwhal.png" alt="" loading="lazy"><div><div class="i-name">冰晶独角鱼</div><div class="i-sub">传说 · 70–185 cm</div></div></div>
 </div>
-<h3>🏜 沙漠绿洲 / 恶地 / 热带草原</h3><p class="zone-cond"><strong>水域条件：</strong>沙漠、恶地、热带草原的水域 · 6 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_oasis_tilapia.png" alt="" loading="lazy"><div><div class="i-name">绿洲罗非鱼</div><div class="i-sub">20–56 cm</div></div></div>
-<div class="item"><img src="images/items/fish_sand_catfish.png" alt="" loading="lazy"><div><div class="i-name">沙金胡子鱼</div><div class="i-sub">32–96 cm</div></div></div>
-<div class="item"><img src="images/items/fish_scorpion_carp.png" alt="" loading="lazy"><div><div class="i-name">恶地赤蝎鲤</div><div class="i-sub">28–80 cm</div></div></div>
-<div class="item"><img src="images/items/fish_mirage_betta.png" alt="" loading="lazy"><div><div class="i-name">蜃楼幻彩鱼</div><div class="i-sub">10–26 cm</div></div></div>
-<div class="item"><img src="images/items/fish_savanna_lung_fish.png" alt="" loading="lazy"><div><div class="i-name">草原肺鱼</div><div class="i-sub">45–130 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_sun_pharaoh_fish.png" alt="" loading="lazy"><div><div class="i-name">太阳神法老鱼</div><div class="i-sub">传说 · 50–145 cm</div></div></div>
+<h3 id="🏜-沙漠绿洲-/-恶地-/-热带草原">🏜 沙漠绿洲 / 恶地 / 热带草原</h3>
+<p>在哪：沙漠、恶地、热带草原的水域 · 6 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_oasis_tilapia.png" alt="" loading="lazy"><div><div class="i-name">绿洲罗非鱼</div><div class="i-sub">20–56 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sand_catfish.png" alt="" loading="lazy"><div><div class="i-name">沙金胡子鱼</div><div class="i-sub">32–96 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_scorpion_carp.png" alt="" loading="lazy"><div><div class="i-name">恶地赤蝎鲤</div><div class="i-sub">28–80 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_mirage_betta.png" alt="" loading="lazy"><div><div class="i-name">蜃楼幻彩鱼</div><div class="i-sub">10–26 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_savanna_lung_fish.png" alt="" loading="lazy"><div><div class="i-name">草原肺鱼</div><div class="i-sub">45–130 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sun_pharaoh_fish.png" alt="" loading="lazy"><div><div class="i-name">太阳神法老鱼</div><div class="i-sub">传说 · 50–145 cm</div></div></div>
 </div>
-<h3>🕳 地下溶洞 / 繁茂洞穴 / 深暗之域</h3><p class="zone-cond"><strong>水域条件：</strong>洞穴群系、深暗之域、蘑菇岛，或 Y≤48 且无天光的地下水 · 6 种鱼</p><div class="item-grid">
-<div class="item legend"><img src="images/items/fish_fossil.png" alt="" loading="lazy"><div><div class="i-name">远古活化石鱼</div><div class="i-sub">传说 · 70–195 cm</div></div></div>
-<div class="item"><img src="images/items/fish_glow_squid.png" alt="" loading="lazy"><div><div class="i-name">荧光星辰乌贼</div><div class="i-sub">30–90 cm</div></div></div>
-<div class="item"><img src="images/items/fish_blind_cavefish.png" alt="" loading="lazy"><div><div class="i-name">晶透洞穴盲鱼</div><div class="i-sub">8–20 cm</div></div></div>
-<div class="item"><img src="images/items/fish_amethyst_tetra.png" alt="" loading="lazy"><div><div class="i-name">紫晶洞穴鱼</div><div class="i-sub">12–32 cm</div></div></div>
-<div class="item"><img src="images/items/fish_moss_axolotl_fish.png" alt="" loading="lazy"><div><div class="i-name">繁茂苔藓蝾螈鱼</div><div class="i-sub">18–45 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_sculk_angler.png" alt="" loading="lazy"><div><div class="i-name">幽匿深暗灯鱼</div><div class="i-sub">传说 · 45–135 cm</div></div></div>
+<h3 id="🕳-地下溶洞-/-繁茂洞穴-/-深暗之域">🕳 地下溶洞 / 繁茂洞穴 / 深暗之域</h3>
+<p>在哪：洞穴群系、深暗之域、蘑菇岛，或 Y≤48 且无天光的地下水 · 6 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_fossil.png" alt="" loading="lazy"><div><div class="i-name">远古活化石鱼</div><div class="i-sub">传说 · 70–195 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_glow_squid.png" alt="" loading="lazy"><div><div class="i-name">荧光星辰乌贼</div><div class="i-sub">30–90 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_blind_cavefish.png" alt="" loading="lazy"><div><div class="i-name">晶透洞穴盲鱼</div><div class="i-sub">8–20 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_amethyst_tetra.png" alt="" loading="lazy"><div><div class="i-name">紫晶洞穴鱼</div><div class="i-sub">12–32 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_moss_axolotl_fish.png" alt="" loading="lazy"><div><div class="i-name">繁茂苔藓蝾螈鱼</div><div class="i-sub">18–45 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sculk_angler.png" alt="" loading="lazy"><div><div class="i-name">幽匿深暗灯鱼</div><div class="i-sub">传说 · 45–135 cm</div></div></div>
 </div>
-<h3>⛰ 高山云海天池</h3><p class="zone-cond"><strong>水域条件：</strong>海拔 Y≥95 的水域，或山峰 / 风袭丘陵 Y≥85 · 4 种鱼</p><div class="item-grid">
-<div class="item"><img src="images/items/fish_cloud_koi.png" alt="" loading="lazy"><div><div class="i-name">云海雪鲤</div><div class="i-sub">38–115 cm</div></div></div>
-<div class="item"><img src="images/items/fish_sky_trout.png" alt="" loading="lazy"><div><div class="i-name">凌霄虹鳟</div><div class="i-sub">32–92 cm</div></div></div>
-<div class="item"><img src="images/items/fish_alpine_salamander.png" alt="" loading="lazy"><div><div class="i-name">高山冰鲵</div><div class="i-sub">22–60 cm</div></div></div>
-<div class="item legend"><img src="images/items/fish_celestial_crane_fish.png" alt="" loading="lazy"><div><div class="i-name">仙鹤羽鱼</div><div class="i-sub">传说 · 55–165 cm</div></div></div>
+<h3 id="⛰-高山云海天池">⛰ 高山云海天池</h3>
+<p>在哪：海拔 Y≥95 的水域，或山峰 / 风袭丘陵 Y≥85 · 4 种鱼</p>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/fish_cloud_koi.png" alt="" loading="lazy"><div><div class="i-name">云海雪鲤</div><div class="i-sub">38–115 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_sky_trout.png" alt="" loading="lazy"><div><div class="i-name">凌霄虹鳟</div><div class="i-sub">32–92 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_alpine_salamander.png" alt="" loading="lazy"><div><div class="i-name">高山冰鲵</div><div class="i-sub">22–60 cm</div></div></div>
+<div class="item"><img class="px" src="images/items/fish_celestial_crane_fish.png" alt="" loading="lazy"><div><div class="i-name">仙鹤羽鱼</div><div class="i-sub">传说 · 55–165 cm</div></div></div>
 </div>
-
-<h2>捕虫图鉴 /bug</h2>
-<p><code class="cmd">/bug</code>（<code>/捕虫</code>）：拿<strong>捕虫网</strong>右键野外花草 / 树叶捕虫（同一处 25 秒一次）。24 种，按地形和昼夜出没。</p>
+<h2 id="捕虫">捕虫 /bug</h2>
+<p><code class="cmd">/bug</code>（<code class="cmd">/捕虫</code>）：拿<strong>捕虫网</strong>右键野外的花草、树叶抓虫（同一处 25 秒一次）。24 种，看地形和白天黑夜。</p>
 <ul>
-  <li>集齐 6 / 12 / 18 / 24 种有奖（第一档 150 币）；满 12 种送 3D 家具 🐾 萌宠藤编小窝。</li>
-  <li>昆虫可出货、当鱼饵、放进 3D 生态瓶展示（家具馆 ⚒ 工作台页同价）。</li>
+  <li>图鉴集齐 6 / 12 / 18 / 24 种有奖；满 12 种送家具 🐾 萌宠藤编小窝。</li>
+  <li>昆虫能卖、能当鱼饵、能放进 3D 生态瓶展示。</li>
 </ul>
-<h3>捕虫网与展柜</h3>
 <div class="item-grid">
-<div class="item"><img src="images/items/bug_net_bamboo.png" alt="" loading="lazy"><div><div class="i-name">🕸 竹编捕虫网</div><div class="i-sub">450 币 · 冷却 4.0 秒</div></div></div>
-<div class="item"><img src="images/items/bug_net_sakura.png" alt="" loading="lazy"><div><div class="i-name">🌸 樱花丝绸捕虫网</div><div class="i-sub">1800 币 · 冷却 3.2 秒 · 稀有 +16%</div></div></div>
-<div class="item"><img src="images/items/bug_net_iridium.png" alt="" loading="lazy"><div><div class="i-name">🌌 星辉铱金捕虫网</div><div class="i-sub">4800 币 · 冷却 2.5 秒 · 稀有 +32%</div></div></div>
-<div class="item"><img src="images/items/bug_terrarium.png" alt="" loading="lazy"><div><div class="i-name">🌿 3D 玻璃生态瓶</div><div class="i-sub">2200 币 · 放星级昆虫展示</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_net_bamboo.png" alt="" loading="lazy"><div><div class="i-name">🕸 竹编捕虫网</div><div class="i-sub">450 币 · 冷却 4 秒</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_net_sakura.png" alt="" loading="lazy"><div><div class="i-name">🌸 樱花丝绸捕虫网</div><div class="i-sub">1,800 币 · 冷却 3.2 秒 · 稀有 +16%</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_net_iridium.png" alt="" loading="lazy"><div><div class="i-name">🌌 星辉铱金捕虫网</div><div class="i-sub">4,800 币 · 冷却 2.5 秒 · 稀有 +32%</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_terrarium.png" alt="" loading="lazy"><div><div class="i-name">🌿 3D 玻璃生态瓶</div><div class="i-sub">2,200 币 · 放星级昆虫展示</div></div></div>
 </div>
-<p>另有 2800 币的 3D 桌面活体鱼缸，放任意星级鱼。</p>
-<h3>24 种昆虫</h3>
+<p>另有 2,800 币的 3D 桌面鱼缸，能放任意星级鱼。</p>
+<h3 id="24种昆虫">24 种昆虫</h3>
 <div class="item-grid">
-<div class="item"><img src="images/items/bug_white_butterfly.png" alt="" loading="lazy"><div><div class="i-name">🤍 菜粉蝶</div><div class="i-sub">平原草地</div></div></div>
-<div class="item"><img src="images/items/bug_yellow_moth.png" alt="" loading="lazy"><div><div class="i-name">💛 柠檬黄蝶</div><div class="i-sub">平原草地</div></div></div>
-<div class="item"><img src="images/items/bug_mantis.png" alt="" loading="lazy"><div><div class="i-name">💚 翠绿螳螂</div><div class="i-sub">平原草地</div></div></div>
-<div class="item"><img src="images/items/bug_ladybug.png" alt="" loading="lazy"><div><div class="i-name">❤ 七星瓢虫</div><div class="i-sub">平原草地</div></div></div>
-<div class="item"><img src="images/items/bug_bumblebee.png" alt="" loading="lazy"><div><div class="i-name">🐝 绒毛熊蜂</div><div class="i-sub">平原草地</div></div></div>
-<div class="item"><img src="images/items/bug_sakura_butterfly.png" alt="" loading="lazy"><div><div class="i-name">🌸 樱花凤蝶</div><div class="i-sub">樱花林</div></div></div>
-<div class="item"><img src="images/items/bug_sakura_cicada.png" alt="" loading="lazy"><div><div class="i-name">🎵 樱花鸣蝉</div><div class="i-sub">樱花林</div></div></div>
-<div class="item"><img src="images/items/bug_stag_beetle.png" alt="" loading="lazy"><div><div class="i-name">🪲 翡翠锹形虫</div><div class="i-sub">森林</div></div></div>
-<div class="item"><img src="images/items/bug_gold_beetle.png" alt="" loading="lazy"><div><div class="i-name">👑 黄金独角仙</div><div class="i-sub">森林</div></div></div>
-<div class="item"><img src="images/items/bug_firefly.png" alt="" loading="lazy"><div><div class="i-name">✨ 夏夜萤火虫</div><div class="i-sub">任意地形 · 夜晚或溶洞</div></div></div>
-<div class="item"><img src="images/items/bug_moon_moth.png" alt="" loading="lazy"><div><div class="i-name">🌙 月光长尾蛾</div><div class="i-sub">任意地形 · 夜晚或溶洞</div></div></div>
-<div class="item"><img src="images/items/bug_blue_morpho.png" alt="" loading="lazy"><div><div class="i-name">💙 蓝闪蝶</div><div class="i-sub">丛林 / 竹林</div></div></div>
-<div class="item"><img src="images/items/bug_hercules.png" alt="" loading="lazy"><div><div class="i-name">🏆 长戟大兜虫</div><div class="i-sub">丛林 / 竹林</div></div></div>
-<div class="item"><img src="images/items/bug_dragonfly.png" alt="" loading="lazy"><div><div class="i-name">💠 碧玉蜻蜓</div><div class="i-sub">沼泽 / 红树林</div></div></div>
-<div class="item"><img src="images/items/bug_neon_firefly.png" alt="" loading="lazy"><div><div class="i-name">💜 霓虹幽光萤</div><div class="i-sub">沼泽 / 红树林 · 夜晚</div></div></div>
-<div class="item"><img src="images/items/bug_scarab.png" alt="" loading="lazy"><div><div class="i-name">☀ 沙金圣甲虫</div><div class="i-sub">沙漠 / 恶地 / 热带草原</div></div></div>
-<div class="item"><img src="images/items/bug_sunset_locust.png" alt="" loading="lazy"><div><div class="i-name">🧡 夕阳红蜻蜓</div><div class="i-sub">沙漠 / 恶地 / 热带草原</div></div></div>
-<div class="item"><img src="images/items/bug_snow_moth.png" alt="" loading="lazy"><div><div class="i-name">❄ 冰晶雪蛾</div><div class="i-sub">雪原 / 冰原 / 针叶林</div></div></div>
-<div class="item"><img src="images/items/bug_aurora_butterfly.png" alt="" loading="lazy"><div><div class="i-name">🌌 极光冰蝶</div><div class="i-sub">雪原 / 冰原 / 针叶林 · 夜晚</div></div></div>
-<div class="item"><img src="images/items/bug_longhorn.png" alt="" loading="lazy"><div><div class="i-name">⛰ 云海星天牛</div><div class="i-sub">高山 / 风袭丘陵</div></div></div>
-<div class="item"><img src="images/items/bug_cave_cicada.png" alt="" loading="lazy"><div><div class="i-name">💎 荧光晶蝉</div><div class="i-sub">地下溶洞（Y&lt;58 无天光）</div></div></div>
-<div class="item"><img src="images/items/bug_amethyst_beetle.png" alt="" loading="lazy"><div><div class="i-name">🔮 紫晶圣兜</div><div class="i-sub">地下溶洞（Y&lt;58 无天光）</div></div></div>
-<div class="item"><img src="images/items/bug_tea_bug.png" alt="" loading="lazy"><div><div class="i-name">🍵 茶香小绿蝉</div><div class="i-sub">任意地形</div></div></div>
-<div class="item legend"><img src="images/items/bug_jewel_beetle.png" alt="" loading="lazy"><div><div class="i-name">🌟 虹彩吉丁虫</div><div class="i-sub">任意地形 · 全图鉴最稀有</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_white_butterfly.png" alt="" loading="lazy"><div><div class="i-name">🤍 菜粉蝶</div><div class="i-sub">平原草地</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_yellow_moth.png" alt="" loading="lazy"><div><div class="i-name">💛 柠檬黄蝶</div><div class="i-sub">平原草地</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_mantis.png" alt="" loading="lazy"><div><div class="i-name">💚 翠绿螳螂</div><div class="i-sub">平原草地</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_ladybug.png" alt="" loading="lazy"><div><div class="i-name">❤ 七星瓢虫</div><div class="i-sub">平原草地</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_bumblebee.png" alt="" loading="lazy"><div><div class="i-name">🐝 绒毛熊蜂</div><div class="i-sub">平原草地</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_sakura_butterfly.png" alt="" loading="lazy"><div><div class="i-name">🌸 樱花凤蝶</div><div class="i-sub">樱花林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_sakura_cicada.png" alt="" loading="lazy"><div><div class="i-name">🎵 樱花鸣蝉</div><div class="i-sub">樱花林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_stag_beetle.png" alt="" loading="lazy"><div><div class="i-name">🪲 翡翠锹形虫</div><div class="i-sub">森林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_gold_beetle.png" alt="" loading="lazy"><div><div class="i-name">👑 黄金独角仙</div><div class="i-sub">森林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_firefly.png" alt="" loading="lazy"><div><div class="i-name">✨ 夏夜萤火虫</div><div class="i-sub">任意地形 · 夜晚或溶洞</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_moon_moth.png" alt="" loading="lazy"><div><div class="i-name">🌙 月光长尾蛾</div><div class="i-sub">任意地形 · 夜晚或溶洞</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_blue_morpho.png" alt="" loading="lazy"><div><div class="i-name">💙 蓝闪蝶</div><div class="i-sub">丛林 / 竹林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_hercules.png" alt="" loading="lazy"><div><div class="i-name">🏆 长戟大兜虫</div><div class="i-sub">丛林 / 竹林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_dragonfly.png" alt="" loading="lazy"><div><div class="i-name">💠 碧玉蜻蜓</div><div class="i-sub">沼泽 / 红树林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_neon_firefly.png" alt="" loading="lazy"><div><div class="i-name">💜 霓虹幽光萤</div><div class="i-sub">沼泽 / 红树林 · 夜晚</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_scarab.png" alt="" loading="lazy"><div><div class="i-name">☀ 沙金圣甲虫</div><div class="i-sub">沙漠 / 恶地 / 热带草原</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_sunset_locust.png" alt="" loading="lazy"><div><div class="i-name">🧡 夕阳红蜻蜓</div><div class="i-sub">沙漠 / 恶地 / 热带草原</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_snow_moth.png" alt="" loading="lazy"><div><div class="i-name">❄ 冰晶雪蛾</div><div class="i-sub">雪原 / 冰原 / 针叶林</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_aurora_butterfly.png" alt="" loading="lazy"><div><div class="i-name">🌌 极光冰蝶</div><div class="i-sub">雪原 / 冰原 / 针叶林 · 夜晚</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_longhorn.png" alt="" loading="lazy"><div><div class="i-name">⛰ 云海星天牛</div><div class="i-sub">高山 / 风袭丘陵</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_cave_cicada.png" alt="" loading="lazy"><div><div class="i-name">💎 荧光晶蝉</div><div class="i-sub">地下溶洞（Y<58 无天光）</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_amethyst_beetle.png" alt="" loading="lazy"><div><div class="i-name">🔮 紫晶圣兜</div><div class="i-sub">地下溶洞（Y<58 无天光）</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_tea_bug.png" alt="" loading="lazy"><div><div class="i-name">🍵 茶香小绿蝉</div><div class="i-sub">任意地形</div></div></div>
+<div class="item"><img class="px" src="images/items/bug_jewel_beetle.png" alt="" loading="lazy"><div><div class="i-name">🌟 虹彩吉丁虫</div><div class="i-sub">任意地形 · 全图鉴最稀有</div></div></div>
 </div>
 <div class="shots">
 <figure class="menu-shot"><a href="images/menus/full/bug_dex.png"><img src="images/menus/bug_dex.png" alt="昆虫生态图鉴（/bug）" loading="lazy"></a><figcaption>昆虫生态图鉴（/bug） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
@@ -244,7 +256,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.88 / CozyGames 0.1.4 / CozyAbyss 0.11.17 / CozyFish 1.5.12 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

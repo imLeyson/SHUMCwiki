@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>茶屋生活 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="茶屋订单、合作订单、茶友送礼、沃土与岩盐、手作台香饵、师徒、印章小铺、盛宴评比、厨具、小饭馆、小镇公会订单与厨艺赛">
+<meta name="description" content="种的、钓的、挖的都能进锅；做出来的菜拿去交订单、送茶友、开小饭馆、比厨艺">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="茶屋生活 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="茶屋订单、合作订单、茶友送礼、沃土与岩盐、手作台香饵、师徒、印章小铺、盛宴评比、厨具、小饭馆、小镇公会订单与厨艺赛">
+<meta property="og:description" content="种的、钓的、挖的都能进锅；做出来的菜拿去交订单、送茶友、开小饭馆、比厨艺">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/cozylife.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,77 +39,61 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/items/ui_tea_orders.png" alt=""><div><h1>茶屋生活</h1><p class="lead">田里、水里、矿里产的东西进茶屋的锅；做出来的菜拿去交订单、送茶友、开小饭馆、比厨艺</p></div></div>
-<p>不用一个人包办一切：农艺师种菜、垂钓客钓鱼、探矿匠挖岩盐打厨具、酿造师掌勺，大家互相要东西。入口全在一个菜单里。</p>
-
-<div class="callout tip"><img class="px" src="images/items/ui_tea_orders.png" alt=""><div><p class="c-title">从哪开始</p><p>手账（<kbd>Shift</kbd>+<kbd>F</kbd>）第 4 行「🏘 领地与社群」最右边的 <strong>🍵 茶屋生活</strong>，里面按钮按功能排开，4 格是「茶屋生活是什么」。新人先做每天的 <a href="#茶屋订单">🍱 茶屋订单</a>，再加几个 <a href="#茶友">💌 茶友</a>。</p></div></div>
-
-<h2 id="茶屋订单">🍱 茶屋订单（每人每天 3 单）</h2>
-<p><code class="cmd">/order tea</code>（或 委托板 <code>/order</code> 的「🍱 茶屋订单」、茶屋生活菜单）。每天 3 张小订单，交齐东西就拿钱，同一天重开不会变。</p>
+<div class="page-head"><img class="px" src="images/items/ui_tea_orders.png" alt=""><div><h1>茶屋生活</h1><p class="lead">种的、钓的、挖的都能进锅；做出来的菜拿去交订单、送茶友、开小饭馆、比厨艺</p></div></div>
+<p>不用一个人什么都干：农艺师种菜、垂钓客钓鱼、探矿匠挖岩盐打厨具、酿造师掌勺，大家互相换东西。<br><strong>入口</strong>：手账（Shift+F）第 4 行最右边的 <strong>🍵 茶屋生活</strong>。新人先做每天的 <a href="#茶屋订单">🍱 茶屋订单</a>，再加几个 <a href="#茶友">💌 茶友</a>。</p>
+<h2 id="茶屋订单">🍱 茶屋订单（每天 3 单）</h2>
+<p><code class="cmd">/order tea</code>。每天 3 张小订单，交齐东西就拿钱。</p>
 <div class="table-wrap"><table>
 <tr><th>订单</th><th>要什么</th><th>报酬</th></tr>
-<tr><td>第 1 张 · 简单</td><td>2 样自己就能产的东西</td><td>币 + 5 福气 + 20 专精经验</td></tr>
-<tr><td>第 2 张 · 中等</td><td>一定有 1 份工坊 / 灶台成品</td><td>币 + 8 福气 + 40 专精经验</td></tr>
-<tr><td>第 3 张 · 跨专精</td><td>一定有一样不是你专精产的（去找人换 / 求购）</td><td>币 + 12 福气 + 60 专精经验</td></tr>
+<tr><td>第 1 张 · 简单</td><td>2 样你自己就能产的东西</td><td>币 + 5 福气 + 20 专精经验</td></tr>
+<tr><td>第 2 张 · 中等</td><td>一定有 1 份灶台成品</td><td>币 + 8 福气 + 40 专精经验</td></tr>
+<tr><td>第 3 张 · 跨专精</td><td>一定有一样不是你本行产的（找人换或求购）</td><td>币 + 12 福气 + 60 专精经验</td></tr>
 </table></div>
 <ul>
-  <li>报酬币 = 所要东西出货价 × 1.25（取整到 10），最少 80、最多 400；按钮上直接写数。</li>
-  <li>3 张全交完再送「🍱 吃饱饱礼盒」：50 币 + 1 袋 <a href="#沃土">🟫 茶屋沃土</a>。</li>
-  <li>只拿背包里正好的数量，多的不动；每张每天只能交一次。和 <code>/quest</code> 每日委托分开算，两边都能做。</li>
-  <li>订单类茶屋币每天前 3,000 全价（平时根本用不完）。</li>
+  <li>给多少币按钮上直接写着，每单 80–400 币。</li>
+  <li>3 张全交完再送「🍱 吃饱饱礼盒」：50 币 + 1 袋<a href="#沃土">茶屋沃土</a>。</li>
+  <li>只拿走正好的数量。和 <code class="cmd">/quest</code> 每日委托分开算，两边都能做。交成品不受工坊每天卖钱上限影响。</li>
 </ul>
-
 <h2 id="合作订单">🤝 合作订单（全服每天 2 张）</h2>
-<p>茶屋订单菜单第 4 格。每张 4 份（当季作物 / 鱼 / 工坊成品 / 牧场品、铁锭或岩盐），<strong>一个人最多交 2 份</strong>，所以至少要 2 个人一起凑。</p>
+<p>茶屋订单菜单第 4 格。每张要 4 份东西，<strong>一个人最多交 2 份</strong>，所以至少 2 个人一起凑。</p>
 <div class="table-wrap"><table>
 <tr><th>项目</th><th>说明</th></tr>
 <tr><td>凑齐奖励</td><td>每个交过的人：200 币 + 10 福气 + 1 枚 🤝 合作印章；交了 2 份 ×1.5；和 8❤ 茶友一起交再 ×1.1</td></tr>
-<tr><td>当天没凑齐</td><td>0 点作废，交过的东西原样退回<a href="#茶友">茶友信箱</a>，不亏</td></tr>
-<tr><td>友谊</td><td>一起完成的人之间友谊 +30（每对每天 1 次）</td></tr>
-<tr><td>门槛</td><td>游玩满 2 小时才能交</td></tr>
-<tr><td>印章称号</td><td>累计拿到 10 枚［🤝热心邻里］、50 枚［🍲茶屋好帮手］（花掉印章不影响）</td></tr>
+<tr><td>没凑齐</td><td>0 点作废，交过的东西原样退回<a href="#茶友">茶友信箱</a></td></tr>
+<tr><td>门槛</td><td>游玩满 2 小时</td></tr>
+<tr><td>称号</td><td>累计 10 枚印章［🤝热心邻里］，50 枚［🍲茶屋好帮手］</td></tr>
 </table></div>
-
-<h2 id="茶友">💌 茶友、送礼与友谊</h2>
-<p><code class="cmd">/chayou</code>（<code>/茶友</code>、<code>/friend</code>）。最多 30 个茶友。</p>
+<h2 id="茶友">💌 茶友</h2>
+<p><code class="cmd">/chayou</code>（<code class="cmd">/茶友</code>）。最多 30 个茶友。</p>
 <div class="table-wrap"><table>
 <tr><th>想做什么</th><th>怎么做</th></tr>
-<tr><td>加茶友</td><td><code class="cmd">/chayou add 名字</code>，对方点 [✔ 接受]；聊天里 <kbd>Shift</kbd> + 点别人名字会把这条指令填进输入框，回车就发</td></tr>
-<tr><td>送礼</td><td>手拿东西 <code class="cmd">/chayou gift 名字 [便签]</code>，或菜单里点茶友头像（左键送 1 个、<kbd>Shift</kbd>+左键送一组）</td></tr>
-<tr><td>领礼物</td><td><code class="cmd">/chayou mail</code>，或茶屋订单菜单 38 格「📬 茶友信箱」（最多放 54 件）</td></tr>
-<tr><td>口味</td><td><code class="cmd">/chayou taste</code> 勾最多 3 个「我喜欢」（料理 / 茶饮 / 果酱 / 烘焙 / 酒 / 鱼 / 作物 / 花 / 矿石），别人送礼前看得到</td></tr>
+<tr><td>加茶友</td><td><code class="cmd">/chayou add 名字</code>，对方点 [✔ 接受]</td></tr>
+<tr><td>送礼</td><td>手拿东西 <code class="cmd">/chayou gift 名字 [便签]</code>，或菜单里点茶友头像</td></tr>
+<tr><td>收礼</td><td><code class="cmd">/chayou mail</code> 茶友信箱（最多 54 件）</td></tr>
+<tr><td>口味</td><td><code class="cmd">/chayou taste</code> 勾最多 3 个「我喜欢」，别人送礼前能看到</td></tr>
 <tr><td>删茶友</td><td><code class="cmd">/chayou remove 名字</code></td></tr>
 </table></div>
-<p>不能送：茶屋币（用 <code>/pay</code>）、学徒装备、星渊军械 / 道具这类锁定物品、随身背包、潜影盒、收纳袋。</p>
-<h3>友谊怎么涨</h3>
-<p>每对茶友一条友谊值，每 100 = 1 ❤，最多 10 ❤，<strong>不会掉</strong>。</p>
+<p>不能送：茶屋币（用 <code class="cmd">/pay</code>）、星渊军械这类锁定物品、背包、潜影盒。<br><strong>友谊</strong>：每对茶友一条友谊值，每 100 = 1 ❤，最多 10 ❤，<strong>不会掉</strong>。</p>
 <div class="table-wrap"><table>
 <tr><th>怎么涨</th><th>加多少（每对每天）</th></tr>
-<tr><td>💌 送礼</td><td>+20；送到对方喜欢的口味 ×2；送工坊成品再 +10（1 次）</td></tr>
-<tr><td>🤝 一起完成合作订单</td><td>+30（1 次）</td></tr>
-<tr><td>🥂 一起 <code>/toast</code> 干杯</td><td>+10（3 次）</td></tr>
-<tr><td>💧 帮对方照料满 8 株作物</td><td>+8（1 次）</td></tr>
-<tr><td>🧺 帮对方托管收菜满 16 格</td><td>+8（1 次）</td></tr>
-</table></div>
-<div class="table-wrap"><table>
-<tr><th>心级</th><th>解锁</th></tr>
+<tr><td>💌 送礼</td><td>+20；送到对方喜欢的口味 ×2</td></tr>
+<tr><td>🤝 一起完成合作订单</td><td>+30</td></tr>
+<tr><td>🥂 一起干杯</td><td>+10（3 次）</td></tr>
+<tr><td>💧 帮对方浇水满 8 株 / 🧺 托管收菜满 16 格</td><td>+8 / +8</td></tr>
+<tr><td>心级</td><td>解锁</td></tr>
 <tr><td>1 ❤</td><td>送礼可以附便签（30 字）</td></tr>
-<tr><td>4 ❤</td><td><a href="#帮浇水与托管收菜">💧 帮对方浇水</a></td></tr>
-<tr><td>6 ❤</td><td><a href="#帮浇水与托管收菜">🧺 托管收菜</a></td></tr>
+<tr><td>4 ❤</td><td>💧 帮对方浇水</td></tr>
+<tr><td>6 ❤</td><td>🧺 托管收菜</td></tr>
 <tr><td>8 ❤</td><td>一起交合作订单奖励 +10%</td></tr>
 <tr><td>10 ❤</td><td>称号［🍵莫逆茶友］</td></tr>
 </table></div>
 <p>游玩不到 2 小时的号不涨友谊。</p>
-
 <h2 id="沃土">🟫 回收站出沃土</h2>
-<p>在 <code class="cmd">/trash</code> 回收站每回收 <strong>64 件可堆肥的东西</strong>（腐肉、骨头、种子、树叶、树苗、甘蔗、海带、花……；1★ 鱼 1 条算 8 件）就多给 1 袋 <img class="px" src="images/items/fert_rich.png" alt="">🟫 茶屋沃土，每人每天最多 12 袋。原来的回收币和环保分照旧。</p>
-<p>沃土右键耕地施肥，<strong>管 8 茬</strong>（另外三种肥 5 茬）：品质 +0.08、珍品率 +0.4%、15% 概率多收 1 份。商店不卖。</p>
-
-<h2 id="岩盐">🧂 茶屋岩盐</h2>
-<p>主世界拿镐挖天然石头 / 深板岩 / 凝灰岩时掉 <img class="px" src="images/items/rock_salt.png" alt="">🧂 茶屋岩盐：探矿匠 3%，其他人 0.8%，每人每天最多 192 个（自己放下再挖的石头不掉）。<strong>系统不收</strong>，用来交订单、和别人换。</p>
-
-<h2 id="手作台">🧺 茶屋手作台</h2>
-<p><code class="cmd">/chayou craft</code>（茶屋订单菜单第 3 行）。背包里有料就一键做，做出来的东西系统不收、不能 /sell。</p>
+<p>在 <code class="cmd">/trash</code> 回收站每回收 <strong>64 件能堆肥的东西</strong>（腐肉、骨头、种子、树叶、树苗、花……）多给 1 袋 <img class="px" src="images/items/fert_rich.png" alt=""> 茶屋沃土，每天最多 12 袋。<br>沃土右键耕地，<strong>管 8 茬</strong>：品质更高、15% 多收 1 份。商店不卖。</p>
+<h2 id="🧂-茶屋岩盐">🧂 茶屋岩盐</h2>
+<p>主世界用镐挖天然石头 / 深板岩 / 凝灰岩时会掉 <img class="px" src="images/items/rock_salt.png" alt=""> 茶屋岩盐：探矿匠 3%，其他人 0.8%，每天最多 192 个。<strong>系统不收</strong>，用来交订单、和别人换。</p>
+<h2 id="茶屋手作台">🧺 茶屋手作台</h2>
+<p><code class="cmd">/chayou craft</code>。背包里有料就一键做。做出来的东西系统不收、不能 <code class="cmd">/sell</code>。</p>
 <div class="table-wrap"><table>
 <tr><th>做什么</th><th>原料</th><th>效果</th></tr>
 <tr><td><img class="px" src="images/items/bait_berry.png" alt="">🍓 果香团子饵 ×8</td><td>甜浆果 ×2 + 小麦 ×2</td><td>副手钓鱼，同蜜糖饵，鱼尺寸共 +6%</td></tr>
@@ -117,90 +101,69 @@
 <tr><td><img class="px" src="images/items/bait_matcha.png" alt="">🍵 抹茶花瓣饵 ×8</td><td>宇治抹茶嫩芽 ×1 + 樱花树叶 ×4</td><td>同樱花饵，另 +3% 尺寸</td></tr>
 <tr><td><img class="px" src="images/items/ranch_feed_deluxe.png" alt="">🌾 牧场精饲料 ×4</td><td>任意星级作物 ×2 + 小麦 ×4</td><td>喂牧场动物好感 +8（算每只每天 3 次零食里）</td></tr>
 </table></div>
-
-<h2 id="满堂彩">🥂 满堂彩</h2>
-<p><code class="cmd">/toast</code> 干杯时，10 秒内 5 格里凑满 <strong>3 人以上</strong> = 满堂彩：大家幸运 II 3 分钟 + 全服一行播报（同一处 10 分钟最多一条），每两人之间照干杯规矩涨友谊。</p>
-
+<h2 id="🥂-满堂彩">🥂 满堂彩</h2>
+<p><code class="cmd">/toast</code> 干杯时，10 秒内 5 格里凑满 <strong>3 个人以上</strong> = 满堂彩：大家幸运 II 3 分钟 + 全服播报一行。</p>
 <h2 id="帮浇水与托管收菜">💧 帮浇水与 🧺 托管收菜</h2>
 <div class="table-wrap"><table>
 <tr><th>玩法</th><th>条件</th><th>怎么做</th></tr>
-<tr><td>💧 帮浇水</td><td>4 ❤ 茶友，在对方领地里</td><td>拿水桶 / 水瓶右键对方的作物 = 照料，30% 立刻长一档；每株每天 1 次，你每天最多 64 株；不给钱，涨友谊</td></tr>
-<tr><td>🧺 托管收菜</td><td>主人 <code class="cmd">/chayou trust 茶友</code> 托管给 6 ❤ 茶友（再输一次取消，最多 3 人）</td><td>被托管的人空手右键主人领地里成熟的作物：自动补种，收成（最高 ★★、没有任何加成）进<strong>主人的信箱</strong>，帮手一件都拿不到；每人每天最多 128 格</td></tr>
+<tr><td>💧 帮浇水</td><td>4❤ 茶友，在对方领地里</td><td>拿水桶 / 水瓶右键对方作物，30% 马上长一档；每天最多 64 株，不给钱，涨友谊</td></tr>
+<tr><td>🧺 托管收菜</td><td>主人 <code class="cmd">/chayou trust 茶友</code>（6❤，最多 3 人）</td><td>帮手空手右键主人田里熟了的作物，自动补种，收成进<strong>主人的信箱</strong>，帮手拿不到；每天最多 128 格</td></tr>
 </table></div>
-
-<h2 id="宠物饭">🐾 工坊成品喂宠物</h2>
-<p>手拿工坊 / 灶台成品右键自己的宠物：亲密度 +25（普通食物 +10），每只每天算 2 次，算在每天 10 次喂食里。见 <a href="social.html#宠物照料">宠物照料</a>。</p>
-
-<h2 id="师徒">🌱 师徒</h2>
-<p>游玩 ≥ 30 小时的老玩家，可以收游玩 &lt; 10 小时的茶友当徒弟：<code class="cmd">/chayou mentor 茶友名</code> 发起，徒弟 <code class="cmd">/chayou mentor accept 师父名</code>；<code class="cmd">/chayou mentor</code> 看进度。每人最多 2 个徒弟，一个人只能拜一次师。</p>
-<div class="table-wrap"><table>
-<tr><th>出师 5 步（徒弟自己做，自动记）</th><th>奖励</th></tr>
-<tr><td>① 学徒手帐毕业 ② 第一次做出工坊 / 灶台成品 ③ 交完 1 张茶屋订单 ④ 交 1 份合作订单 ⑤ 和师父 3 ❤</td><td>每步：徒弟 50 币 + 1 袋沃土，师父 +10 福气<br>出师：徒弟 300 币 + 称号［🌸茶屋新芽］，师父 1 枚引路徽章；攒 3 枚得称号［🌱茶屋引路人］</td></tr>
-</table></div>
-
-<h2 id="印章小铺">🎖 合作印章小铺</h2>
-<p><code class="cmd">/chayou shop</code>（茶屋订单菜单第 3 行）。花合作印章，不花茶屋币。</p>
-<div class="table-wrap"><table>
-<tr><th>换什么</th><th>印章</th></tr>
-<tr><td>🟫 茶屋沃土 ×4</td><td>2</td></tr>
-<tr><td>🍓 果香团子饵 ×16</td><td>2</td></tr>
-<tr><td>🌾 牧场精饲料 ×8</td><td>2</td></tr>
-<tr><td>🎖 称号［🎖印章收藏家］（一次性）</td><td>30</td></tr>
-</table></div>
-
-<h2 id="盛宴评比">🍽 季节盛宴评比</h2>
-<p>每个<a href="seasons.html">季节庆典</a>开着时自动开张：<code class="cmd">/chayou contest</code> 看展位，<code class="cmd">/chayou contest enter</code> 手拿 1 份工坊成品报名（报名费 100 币）。游玩 ≥ 2 小时的人每人投 1 票（不能投自己）。庆典结束：前 3 名称号［🍽当季主厨］+ 一件当季限定装饰家具；<strong>所有参赛者的菜原样退回信箱 + 50 福气</strong>。不发茶屋币。</p>
-
-<h2 id="锻造厨具">⚒ 锻造厨具</h2>
-<p><code class="cmd">/chayou forge</code>。放在背包任意一格，<a href="crafts.html#茶屋灶台">茶屋灶台</a>出品更好（老工坊菜单不算）；每做一锅扣 1 次耐久，用完就坏。</p>
+<h2 id="🐾-成品喂宠物">🐾 成品喂宠物</h2>
+<p>手拿灶台成品右键自己的宠物：亲密度 +25（普通食物 +10），每只每天算 2 次。见<a href="social.html#宠物照料">宠物照料</a>。</p>
+<h2 id="🌱-师徒">🌱 师徒</h2>
+<p>游玩 ≥ 30 小时的老玩家可以收游玩 < 10 小时的茶友当徒弟：<code class="cmd">/chayou mentor 茶友名</code>，徒弟 <code class="cmd">/chayou mentor accept 师父名</code>。每人最多 2 个徒弟。</p>
+<ul>
+  <li><strong>出师 5 步</strong>（徒弟自己做，自动记）：学徒手帐毕业 → 第一次做出灶台成品 → 交完 1 张茶屋订单 → 交 1 份合作订单 → 和师父 3❤。</li>
+  <li>每步：徒弟 50 币 + 1 袋沃土，师父 +10 福气。出师：徒弟 300 币 + 称号［🌸茶屋新芽］，师父 1 枚引路徽章（3 枚得称号［🌱茶屋引路人］）。</li>
+</ul>
+<h2 id="🎖-合作印章小铺">🎖 合作印章小铺</h2>
+<p><code class="cmd">/chayou shop</code>，花合作印章，不花币：沃土 ×4 / 果香团子饵 ×16 / 牧场精饲料 ×8 各 2 枚；称号［🎖印章收藏家］30 枚。</p>
+<h2 id="🍽-季节盛宴评比">🍽 季节盛宴评比</h2>
+<p><a href="seasons.html#四季庆典">四季庆典</a>期间开张：<code class="cmd">/chayou contest</code> 看展位，<code class="cmd">/chayou contest enter</code> 手拿 1 份灶台成品报名（100 币）。每人投 1 票。前 3 名得称号［🍽当季主厨］+ 一件当季装饰家具；<strong>所有参赛的菜原样退回 + 50 福气</strong>。</p>
+<h2 id="⚒-锻造厨具">⚒ 锻造厨具</h2>
+<p><code class="cmd">/chayou forge</code>。放在背包里任意一格，<a href="crafts.html#茶屋灶台">灶台</a>做菜时生效；每做一锅扣 1 次耐久。</p>
 <div class="table-wrap"><table>
 <tr><th>厨具</th><th>材料</th><th>效果</th><th>耐久</th></tr>
 <tr><td><img class="px" src="images/items/cw_wok.png" alt="">🍳 茶屋铁锅</td><td>铁锭 ×16 + 煤炭 ×8 + 600 币</td><td>🍲 料理 / 🥐 烘焙出锅：1–2★ 有 8% 升一星，3★ 有 2%</td><td>200 锅</td></tr>
 <tr><td><img class="px" src="images/items/cw_kettle.png" alt="">🫖 紫铜茶壶</td><td>铜锭 ×24 + 金锭 ×2 + 600 币</td><td>🍵 茶饮 / 🍓 果酱 / 🍶 酒，同上</td><td>200 锅</td></tr>
 <tr><td><img class="px" src="images/items/cw_knife.png" alt="">🔪 茶屋厨刀</td><td>铁锭 ×6 + 钻石 ×1 + 400 币</td><td>所有灶台配方做菜时间 −5%</td><td>200 锅</td></tr>
 </table></div>
-<p>和 🧰 工坊器具不叠升星（器具已经升过的那一锅不再算厨具）。</p>
-
-<h2 id="小饭馆">🏮 小饭馆 / 小酒馆</h2>
-<p>不用另开店：你在 <a href="land.html#箱子商店-cshop">/cshop 箱子商店</a>里卖工坊成品（料理 / 茶饮 / 果酱 / 烘焙 / 酒），就自动合成一块 📜 菜单板。</p>
+<h2 id="🏮-小饭馆-/-小酒馆">🏮 小饭馆 / 小酒馆</h2>
+<p>你在<a href="land.html#箱子商店">箱子商店</a>里卖灶台成品，就自动有一块 📜 菜单板。</p>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
 <tr><td><code class="cmd">/chayou diner [店主]</code></td><td>看菜单板，点菜 = 去那家店门口</td></tr>
-<tr><td><code class="cmd">/chayou diner list</code></td><td>人气小馆（按评分排）</td></tr>
-<tr><td><code class="cmd">/chayou diner name 店名</code> · <code class="cmd">/chayou diner type</code></td><td>店主起名（最多 8 字）· 切 🍲 小饭馆 / 🍶 小酒馆</td></tr>
-<tr><td><code class="cmd">/chayou review 店主 1-5 [短评]</code></td><td>点评：7 天内在这家真买过、累计花满 30 币才能评；同一家 7 天一次，每天最多评 5 家，短评 30 字</td></tr>
+<tr><td><code class="cmd">/chayou diner list</code></td><td>人气小馆排行</td></tr>
+<tr><td><code class="cmd">/chayou diner name 店名</code></td><td>给店起名（8 字内）</td></tr>
+<tr><td><code class="cmd">/chayou review 店主 1-5 [短评]</code></td><td>点评（7 天内在这家买过、花满 30 币才能评）</td></tr>
 </table></div>
-<p>评分按「先垫 3 条 3 星」平均，评得少的店不会一下冲顶。不出币，只是让好店更好找。</p>
-
-<h2 id="小镇公会订单">🏘🛡 小镇 / 公会订单与 🍳 厨艺赛</h2>
-<p><code class="cmd">/chayou group</code> · <code class="cmd">/chayou cookoff</code>。<a href="towns.html">小镇</a>（不算私人领地）和<a href="guilds.html">公会</a>成员一起玩。</p>
+<h2 id="🏘🛡-小镇-/-公会订单与-🍳-厨艺赛">🏘🛡 小镇 / 公会订单与 🍳 厨艺赛</h2>
+<p><code class="cmd">/chayou group</code> · <code class="cmd">/chayou cookoff</code>，<a href="towns.html">小镇</a>和<a href="guilds.html">公会</a>成员一起玩。</p>
 <div class="table-wrap"><table>
 <tr><th>玩法</th><th>规则</th><th>奖励</th></tr>
-<tr><td>🏘🛡 小镇 / 公会订单</td><td>每周一换 3 张大单，成员一起凑，交多少算多少</td><td>每次交货当场按参考价 ×0.8 给币；凑齐时每个交过的人再拿 80 币 + 小镇 1 枚合作印章 / 公会经验 200（按出力分）</td></tr>
-<tr><td>🍳 厨艺赛</td><td>每人每周端 1 道工坊成品（端出去就没了），得分 = 这道菜出货价（含星级）；一个小镇 / 公会的分 = 成员最好的 5 道相加</td><td>下周一结算：小镇前 3 名参赛者各 2 / 1 / 1 枚印章；公会前 3 名公会经验 500 / 300 / 150；不发茶屋币</td></tr>
+<tr><td>小镇 / 公会订单</td><td>每周一换 3 张大单，大家一起凑</td><td>每次交货按价 ×0.8 给币；凑齐每人再拿 80 币 + 印章 / 公会经验</td></tr>
+<tr><td>🍳 厨艺赛</td><td>每人每周端 1 道成品，按出货价算分；一个小镇 / 公会取最好的 5 道相加</td><td>下周一结算，前 3 名拿印章或公会经验</td></tr>
 </table></div>
-
-<h2>指令一览</h2>
+<h2 id="指令">指令</h2>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
-<tr><td><code class="cmd">/order tea</code></td><td>🍱 茶屋订单 + 🤝 合作订单</td></tr>
-<tr><td><code class="cmd">/chayou</code></td><td>💌 茶友菜单（add / accept / deny / remove / gift / mail / taste）</td></tr>
-<tr><td><code class="cmd">/chayou craft</code> · <code class="cmd">shop</code> · <code class="cmd">forge</code></td><td>🧺 手作台 · 🎖 印章小铺 · ⚒ 厨具</td></tr>
-<tr><td><code class="cmd">/chayou mentor</code> · <code class="cmd">trust</code></td><td>🌱 师徒 · 🧺 托管收菜</td></tr>
-<tr><td><code class="cmd">/chayou contest</code> · <code class="cmd">diner</code> · <code class="cmd">review</code></td><td>🍽 盛宴评比 · 🏮 小饭馆 · ⭐ 点评</td></tr>
-<tr><td><code class="cmd">/chayou group</code> · <code class="cmd">cookoff</code></td><td>🏘🛡 小镇 / 公会订单 · 🍳 厨艺赛</td></tr>
+<tr><td><code class="cmd">/order tea</code></td><td>茶屋订单 + 合作订单</td></tr>
+<tr><td><code class="cmd">/chayou</code></td><td>茶友菜单</td></tr>
+<tr><td><code class="cmd">/chayou craft</code> · <code>shop</code> · <code>forge</code></td><td>手作台 · 印章小铺 · 厨具</td></tr>
+<tr><td><code class="cmd">/chayou mentor</code> · <code>trust</code></td><td>师徒 · 托管收菜</td></tr>
+<tr><td><code class="cmd">/chayou contest</code> · <code>diner</code> · <code>review</code></td><td>盛宴评比 · 小饭馆 · 点评</td></tr>
+<tr><td><code class="cmd">/chayou group</code> · <code>cookoff</code></td><td>小镇 / 公会订单 · 厨艺赛</td></tr>
 </table></div>
-
-<h2>常见问题</h2>
-<ul class="qa">
-  <li><strong>在星渊 / 小游戏 / 刷怪场里能交单、送礼吗？</strong> 不能，创造 / 旁观模式也不能。回主世界再交。</li>
-  <li><strong>手作台做的香饵能卖吗？</strong> 系统不收，自己用或卖给别人。</li>
-  <li><strong>友谊会掉吗？</strong> 不会，很久不上线只是不涨。</li>
+<h2 id="常见问题">常见问题</h2>
+<ul>
+  <li><strong>星渊、小游戏、刷怪场里能交单送礼吗？</strong> 不能，回主世界再交。</li>
+  <li><strong>友谊会掉吗？</strong> 不会。</li>
 </ul>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.88 / CozyGames 0.1.4 / CozyAbyss 0.11.17 / CozyFish 1.5.12 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

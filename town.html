@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>主城与新手引导 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="茶屋镇的布局、商业街、NPC、新手绘本和资源世界">
+<meta name="description" content="茶屋镇里有什么、商业街怎么逛、NPC 在哪、新手绘本和资源世界">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="主城与新手引导 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="茶屋镇的布局、商业街、NPC、新手绘本和资源世界">
+<meta property="og:description" content="茶屋镇里有什么、商业街怎么逛、NPC 在哪、新手绘本和资源世界">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/town.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,100 +39,96 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/torii.png" alt=""><div><h1>主城与新手引导</h1><p class="lead">茶屋镇的布局、商业街、NPC、新手绘本和资源世界</p></div></div>
-<h2>茶屋镇</h2>
-<p>主城在永不重置的主世界中央。<code class="cmd">/spawn</code>（<code>/主城</code>）回中央广场。</p>
+<div class="page-head"><img class="px" src="images/art/torii.png" alt=""><div><h1>主城与新手引导</h1><p class="lead">茶屋镇里有什么、商业街怎么逛、NPC 在哪、新手绘本和资源世界</p></div></div>
+<h2 id="茶屋镇">茶屋镇</h2>
+<p>主城在主世界正中间，<code class="cmd">/spawn</code>（<code class="cmd">/主城</code>）回中央广场。</p>
 <ul>
-  <li>主城和环城规划区（中心约 ±116 格）受保护，只能在自己租的<strong>庄园</strong>、<strong>商铺</strong>里建造；也是 <a href="pvp.html">PVP 安全区</a>。</li>
-  <li>离中心 116 格外自由建造，<strong>造家请出城用金铲圈地</strong>（<a href="land.html#城外自由区与圈地">领地与家</a>）。</li>
-  <li>🦇 主世界（主城所在世界）<strong>不生成幻翼</strong>；🌧 下雨约为原版的 1/4，每场最长 10 分钟，雷暴很少。资源世界、下界、末地照原版。</li>
+  <li>主城和周围一圈（离中心约 116 格内）受保护，只能在自己租的<strong>庄园</strong>、<strong>商铺</strong>里建东西；这里也打不了架。</li>
+  <li>想自己造家：<strong>出城走到 116 格外，用金铲圈地</strong>（见<a href="land.html#圈地">领地与家</a>）。</li>
+  <li>主世界不刷幻翼，下雨比原版少很多。资源世界、下界、末地照原版。</li>
 </ul>
-<h3>四个方向有什么</h3>
+<h3 id="各个方向">各个方向</h3>
 <div class="table-wrap"><table>
-<tr><th>方位</th><th>主要地标</th><th>相关指令</th></tr>
-<tr><td><img class="px" src="images/art/signpost.png" alt="">中央广场</td><td>开阔石砖广场、报时钟塔、迎宾喷泉；北侧是委托板与箱子商店名录区</td><td><code class="cmd">/order</code> <code class="cmd">/cshop</code></td></tr>
-<tr><td><img class="px" src="images/art/market.png" alt="">正南 · 商业大街</td><td>13 格宽石砖大道。前段是团子杂货铺、柚子家具馆、桃桃花房、麻薯烘焙等旗舰店；后段两侧是 01–08 号 15×15 双层玩家旺铺</td><td><code class="cmd">/shop</code> <code class="cmd">/npcshop</code> <code class="cmd">/playershop</code></td></tr>
-<tr><td><img class="px" src="images/art/train.png" alt="">正北 · 高架车站</td><td>出货柜台、资源远征厅（热气球与星空远征门）、萌宠园；穿过去是北苑庄园和神樱神社</td><td><code class="cmd">/sell</code> <code class="cmd">/ziyuan</code> <code class="cmd">/pet</code></td></tr>
-<tr><td><img class="px" src="images/art/kettle.png" alt="">西区 · 工匠与茶屋</td><td>鼠鼠茶屋工坊、主城奇观、星露锻造坊、樱花露天温泉与许愿池、冒险公会</td><td><code class="cmd">/brew</code> <code class="cmd">/wonder</code> <code class="cmd">/forge</code> <code class="cmd">/pool</code> <code class="cmd">/adventure</code></td></tr>
-<tr><td><img class="px" src="images/art/koi.png" alt="">东区 · 茶屋东岸</td><td>过中央石桥就是鱼王博物馆、社区献祭星碑与职业公会、东岸亲水木栈道、晶洞 / 渔具 / 占卜小铺</td><td><code class="cmd">/fish museum</code> <code class="cmd">/bundle</code> <code class="cmd">/job</code> <code class="cmd">/geode</code></td></tr>
-<tr><td><img class="px" src="images/art/cottage.png" alt="">环城大道</td><td>7 格宽林荫大道连着 12 块 31×31 庄园：北苑 H01–H03、南苑 H04–H06、西苑 H07–H10、东苑 H11–H12；四门外是通往自由区的田园土路</td><td><code class="cmd">/dipi</code></td></tr>
+<tr><th>方向</th><th>有什么</th><th>指令</th></tr>
+<tr><td>中央广场</td><td>钟塔、喷泉；北边是委托板和箱子商店名录</td><td><code class="cmd">/order</code> <code class="cmd">/cshop</code></td></tr>
+<tr><td>正南 · 商业大街</td><td>杂货铺、家具馆、花店、烘焙坊等；后半段是 01–08 号玩家商铺</td><td><code class="cmd">/shop</code> <code class="cmd">/npcshop</code> <code class="cmd">/playershop</code></td></tr>
+<tr><td>正北 · 车站</td><td>出货柜台、资源远征厅、萌宠园；再往北是庄园和神社</td><td><code class="cmd">/sell</code> <code class="cmd">/ziyuan</code> <code class="cmd">/pet</code></td></tr>
+<tr><td>西区</td><td>茶屋工坊、主城奇观、锻造坊、温泉与许愿池、冒险公会</td><td><code class="cmd">/brew</code> <code class="cmd">/wonder</code> <code class="cmd">/forge</code> <code class="cmd">/pool</code> <code class="cmd">/adventure</code></td></tr>
+<tr><td>东区</td><td>鱼王博物馆、社区献祭、职业公会、钓鱼栈道、晶洞铺</td><td><code class="cmd">/fish museum</code> <code class="cmd">/bundle</code> <code class="cmd">/job</code> <code class="cmd">/geode</code></td></tr>
+<tr><td>环城大道</td><td>12 块 31×31 庄园（H01–H12），四个城门外是自由区</td><td><code class="cmd">/dipi</code></td></tr>
 </table></div>
 <p><code class="cmd">/spawn fish</code> 直接到东岸栈道钓鱼。</p>
-
-<h2>新手绘本 /guide</h2>
-<p><code class="cmd">/guide</code>（<code>/新手</code>）：11 页图文绘本，每页有按钮直达对应玩法。</p>
+<h2 id="新手绘本-/guide">新手绘本 /guide</h2>
+<p><code class="cmd">/guide</code>（<code class="cmd">/新手</code>）：11 页图文绘本，每页都有按钮直接去对应的玩法。</p>
 <ul>
-  <li>🎁 新手见面礼：30 币 + 面包 ×8 + 樱花树苗 ×2（限一次）。</li>
-  <li>📖 实体手册《玩家完全手册》，可重复领。</li>
-  <li>第一天：① 领礼 → ② 出城 116 格外用金铲圈地造家（金铲 <code class="cmd">/lingdi</code> 免费领）→ ③ <code class="cmd">/ziyuan</code> 去资源世界。</li>
+  <li>🎁 见面礼：30 币 + 面包 ×8 + 樱花树苗 ×2（只能领一次）。</li>
+  <li>📖 实体手册《玩家完全手册》，丢了可以再领。</li>
 </ul>
 <div class="shots">
 <figure class="menu-shot"><a href="images/menus/full/guide_0.png"><img src="images/menus/guide_0.png" alt="新手绘本 · 封面与目录" loading="lazy"></a><figcaption>新手绘本 · 封面与目录 · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
-<figure class="menu-shot"><a href="images/menus/full/guide_1.png"><img src="images/menus/guide_1.png" alt="新手绘本 · 01 主城方位导览" loading="lazy"></a><figcaption>新手绘本 · 01 主城方位导览 · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+<figure class="menu-shot"><a href="images/menus/full/guide_1.png"><img src="images/menus/guide_1.png" alt="新手绘本 · 主城导览" loading="lazy"></a><figcaption>新手绘本 · 主城导览 · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 </div>
-
-<h2>商业街专柜</h2>
-<p><code class="cmd">/npcshop</code>（<code>/商铺</code>）打开 🛒 商业街，所有商店都从这进：<strong>左键</strong>打开商店，<strong>右键</strong>传送到店门口。也可 <code>/npcshop tackle|florist|blacksmith|bakery|furniture|building|tools</code> 直达。帮工在 🏢 茶屋职介所（<a href="helpers.html">领地帮工</a>）。</p>
+<h2 id="商业街专柜">商业街 /npcshop</h2>
+<p><code class="cmd">/npcshop</code>（<code class="cmd">/商铺</code>）打开 🛒 商业街，所有商店都从这里进：<strong>左键</strong>打开商店，<strong>右键</strong>传送到店门口。</p>
 <div class="table-wrap"><table>
-<tr><th>店铺</th><th>店主</th><th>卖什么</th></tr>
-<tr><td><img class="px" src="images/art/creel.png" alt="">老渔夫渔具行 <code>tackle</code></td><td>姜太公</td><td>诱饵、钓鱼竿、木船、指南针（专精鱼竿在 <a href="tools.html#rods">专精工具铺</a>）</td></tr>
-<tr><td><img class="px" src="images/art/seeds.png" alt="">四季花店农庄 <code>florist</code></td><td>桃桃</td><td>樱花树苗、翠竹、小麦种子、胡萝卜、骨粉、蜂箱、花盆</td></tr>
-<tr><td><img class="px" src="images/art/anvil.png" alt="">矿石与锻造补给 <code>blacksmith</code></td><td>小锤</td><td>煤炭、铁锭、金锭、紫水晶碎片、成品星露精铁锭 / 红莲淬火石、铁砧、锻造台</td></tr>
-<tr><td><img class="px" src="images/art/giftbox.png" alt="">茶屋甜品烘焙坊 <code>bakery</code></td><td>麻薯</td><td>面包、草莓奶油蛋糕、南瓜派、曲奇、蜂蜜瓶、招牌松饼与奶昔</td></tr>
-<tr><td><img class="px" src="images/art/housekey.png" alt="">柚子家具馆 <code>furniture</code></td><td>柚子</td><td>64 件 3D 家具 + ⚒ 工作台页（<a href="furniture.html">茶屋家具</a>）</td></tr>
-<tr><td><img class="px" src="images/art/stalls.png" alt="">建材百货 <code>building</code></td><td>—</td><td>561 种建材，每天每种限购 64 份（<a href="economy.html#建材百货">建材百货</a>）</td></tr>
-<tr><td><img class="px" src="images/items/hoe_field.png" alt="">专精工具铺 <code>tools</code></td><td>—</td><td><a href="tools.html">专精工具</a>与传奇工具领取</td></tr>
-<tr><td><img class="px" src="images/art/stalls.png" alt="">茶屋杂货铺</td><td>团子</td><td><code class="cmd">/shop</code> 神器、礼盒（<a href="economy.html#茶屋杂货铺-shop">杂货铺</a>）</td></tr>
+<tr><th>店铺</th><th>卖什么</th></tr>
+<tr><td>渔具行 <code>tackle</code></td><td>诱饵、钓竿、船、指南针</td></tr>
+<tr><td>花店 <code>florist</code></td><td>树苗、竹子、小麦种子、骨粉、蜂箱、花盆</td></tr>
+<tr><td>锻造补给 <code>blacksmith</code></td><td>煤、铁、金、紫水晶、星露精铁锭、淬火石、铁砧</td></tr>
+<tr><td>烘焙坊 <code>bakery</code></td><td>面包、蛋糕、派、曲奇、蜂蜜、招牌松饼和奶昔</td></tr>
+<tr><td>柚子家具馆 <code>furniture</code></td><td>所有 3D 家具（见<a href="furniture.html">茶屋家具</a>）</td></tr>
+<tr><td>建材百货 <code>building</code></td><td>577 种建材（见<a href="economy.html#建材百货">建材百货</a>）</td></tr>
+<tr><td>专精工具铺 <code>tools</code></td><td><a href="tools.html">专精工具</a>和传奇工具</td></tr>
+<tr><td>茶屋杂货铺</td><td><code class="cmd">/shop</code> 神器、礼盒（见<a href="economy.html#杂货铺">杂货铺</a>）</td></tr>
 </table></div>
+<p>帮工在 🏢 茶屋职介所（见<a href="helpers.html">领地帮工</a>）。</p>
 <figure class="menu-shot"><a href="images/menus/full/store_directory.png"><img src="images/menus/store_directory.png" alt="商业街（/npcshop）" loading="lazy"></a><figcaption>商业街（/npcshop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
-
-<h2>主城 NPC 一览</h2>
-<p>20 位 NPC，点一下打开对应菜单（等同输指令）。</p>
+<h2 id="主城-NPC">主城 NPC</h2>
+<p>点一下 NPC 就打开对应菜单（和输指令一样）。</p>
 <div class="table-wrap"><table>
-<tr><th>NPC</th><th>在哪</th><th>点一下打开</th></tr>
-<tr><td>📋 委托板管理员 · 栗子</td><td>中央广场北侧</td><td>委托板 · NPC 收购与玩家求购 <code class="cmd">/order</code></td></tr>
-<tr><td>🏪 商会掌柜 · 铃铛</td><td>中央广场北侧</td><td>全服箱子商店名录 <code class="cmd">/cshop</code></td></tr>
-<tr><td>🔮 占卜师 · 星见</td><td>东岸栈道</td><td>今日运势签 <code class="cmd">/fortune</code></td></tr>
-<tr><td>🛍 杂货店主 · 团子</td><td>商业大街西侧</td><td>茶屋杂货铺 <code class="cmd">/shop</code></td></tr>
-<tr><td>🪑 家具匠人 · 柚子</td><td>商业大街西侧</td><td>柚子家具馆 <code class="cmd">/npcshop furniture</code></td></tr>
-<tr><td>🌸 花店老板 · 桃桃</td><td>商业大街东侧</td><td>四季花店农庄 <code class="cmd">/npcshop florist</code></td></tr>
-<tr><td>🍰 甜品烘焙师 · 麻薯</td><td>商业大街东侧</td><td>茶屋甜品烘焙坊 <code class="cmd">/npcshop bakery</code></td></tr>
-<tr><td>🐾 萌宠管理员 · 奶糖</td><td>北侧萌宠园</td><td>萌宠乐园 <code class="cmd">/pet</code></td></tr>
-<tr><td>📦 出货站长 · 仓鼠</td><td>北侧高架站厅</td><td>一键出货 <code class="cmd">/sell</code></td></tr>
-<tr><td>🍵 茶屋老板娘 · 可可</td><td>西大道 · 鼠鼠茶屋</td><td>茶屋工坊 <code class="cmd">/brew</code></td></tr>
-<tr><td>🏯 主城建筑师 · 墨白</td><td>西大道 · 奇观工地</td><td>主城奇观共建 <code class="cmd">/wonder</code></td></tr>
-<tr><td>🔨 矮人铁匠 · 巴尔</td><td>西南工匠区</td><td>星露锻造坊 <code class="cmd">/forge</code></td></tr>
-<tr><td>💍 饰品工匠 · 琥珀</td><td>西南工匠区</td><td>饰品匣 <code class="cmd">/accessory</code></td></tr>
-<tr><td>🪨 矿石商人 · 小锤</td><td>西南工匠区</td><td>矿石与锻造补给 <code class="cmd">/npcshop blacksmith</code></td></tr>
-<tr><td>⛲ 锦鲤仙子</td><td>西南温泉旁</td><td>锦鲤许愿池 <code class="cmd">/pool</code></td></tr>
-<tr><td>⚔ 公会教官 · 苍岚</td><td>西南 · 冒险公会</td><td>冒险公会 <code class="cmd">/adventure</code></td></tr>
-<tr><td>🏛 祝尼魔使者</td><td>东南滨水</td><td>社区献祭 <code class="cmd">/bundle</code></td></tr>
-<tr><td>🎓 职业导师 · 青禾</td><td>东南滨水</td><td>生活专精 <code class="cmd">/job</code></td></tr>
-<tr><td>💎 晶洞鉴宝师 · 紫苏</td><td>东岸栈道</td><td>晶洞鉴宝台 <code class="cmd">/geode</code></td></tr>
-<tr><td>🎣 老渔夫 · 姜太公</td><td>东岸栈道</td><td>老渔夫渔具行 <code class="cmd">/npcshop tackle</code></td></tr>
+<tr><th>NPC</th><th>在哪</th><th>打开</th></tr>
+<tr><td>📋 栗子</td><td>中央广场北</td><td>委托板 <code class="cmd">/order</code></td></tr>
+<tr><td>🏪 铃铛</td><td>中央广场北</td><td>箱子商店名录 <code class="cmd">/cshop</code></td></tr>
+<tr><td>🔮 星见</td><td>东岸栈道</td><td>今日运势 <code class="cmd">/fortune</code></td></tr>
+<tr><td>🛍 团子</td><td>商业大街西</td><td>杂货铺 <code class="cmd">/shop</code></td></tr>
+<tr><td>🪑 柚子</td><td>商业大街西</td><td>家具馆</td></tr>
+<tr><td>🌸 桃桃</td><td>商业大街东</td><td>花店</td></tr>
+<tr><td>🍰 麻薯</td><td>商业大街东</td><td>烘焙坊</td></tr>
+<tr><td>🐾 奶糖</td><td>北边萌宠园</td><td>萌宠 <code class="cmd">/pet</code></td></tr>
+<tr><td>📦 仓鼠</td><td>北边车站</td><td>一键出货 <code class="cmd">/sell</code></td></tr>
+<tr><td>🍵 可可</td><td>西大道茶屋</td><td>茶屋灶台 <code class="cmd">/brew</code></td></tr>
+<tr><td>🏯 墨白</td><td>西大道工地</td><td>主城奇观 <code class="cmd">/wonder</code></td></tr>
+<tr><td>🔨 巴尔</td><td>西南工匠区</td><td>锻造坊 <code class="cmd">/forge</code></td></tr>
+<tr><td>💍 琥珀</td><td>西南工匠区</td><td>饰品 <code class="cmd">/accessory</code></td></tr>
+<tr><td>🪨 小锤</td><td>西南工匠区</td><td>锻造补给</td></tr>
+<tr><td>⛲ 锦鲤仙子</td><td>西南温泉旁</td><td>许愿池 <code class="cmd">/pool</code></td></tr>
+<tr><td>⚔ 苍岚</td><td>西南冒险公会</td><td>冒险公会 <code class="cmd">/adventure</code></td></tr>
+<tr><td>🏛 祝尼魔使者</td><td>东南水边</td><td>社区献祭 <code class="cmd">/bundle</code></td></tr>
+<tr><td>🎓 青禾</td><td>东南水边</td><td>生活专精 <code class="cmd">/job</code></td></tr>
+<tr><td>💎 紫苏</td><td>东岸栈道</td><td>晶洞 <code class="cmd">/geode</code></td></tr>
+<tr><td>🎣 姜太公</td><td>东岸栈道</td><td>渔具行</td></tr>
 </table></div>
-<p class="note"><small>北 = 出生点背后，南 = 正前方商业大街。</small></p>
-
+<p>（北 = 出生点身后，南 = 正前方的商业大街。）</p>
 <h2 id="资源世界">资源世界</h2>
-<p>大规模挖矿、砍树、刷怪去资源世界。<code class="cmd">/ziyuan</code>（<code>/资源</code>、<code>/zy</code>）打开远征面板：</p>
+<p>挖矿、砍树、刷怪去资源世界。<code class="cmd">/ziyuan</code>（<code class="cmd">/资源</code>）打开远征面板：</p>
 <div class="table-wrap"><table>
 <tr><th>入口</th><th>说明</th></tr>
-<tr><td>🌲 资源世界驿站</td><td>和主世界一样的地形，随便挖</td></tr>
-<tr><td>🧭 随机野外 <code class="cmd">/rtp</code></td><td>空降到资源世界随机安全点，冷却 15 秒</td></tr>
-<tr><td>🔥 下界 / 🐉 末地前哨站</td><td>下界合金、末影龙、鞘翅</td></tr>
+<tr><td>🌲 资源世界</td><td>和主世界一样的地形，随便挖</td></tr>
+<tr><td>🧭 随机野外 <code class="cmd">/rtp</code></td><td>传到资源世界随机安全点，冷却 15 秒</td></tr>
+<tr><td>🔥 下界 / 🐉 末地</td><td>下界合金、末影龙、鞘翅</td></tr>
+<tr><td>⚔ 刷怪场</td><td>见<a href="arena.html">茶屋刷怪场</a></td></tr>
 </table></div>
 <ul>
-  <li><strong>每 7 天重置</strong>，东西会消失，别在里面盖家；面板显示倒计时。死亡不掉落。</li>
-  <li>结构箱子和怪物有额外茶屋道具，见 <a href="explore.html">资源世界探险</a>。</li>
+  <li><strong>每 7 天重置</strong>，别在里面盖家。死了不掉东西。</li>
+  <li>箱子和怪会多给茶屋道具，见<a href="explore.html">资源世界探险</a>。</li>
 </ul>
 <figure class="menu-shot"><a href="images/menus/full/resource.png"><img src="images/menus/resource.png" alt="资源世界远征列车（/ziyuan）" loading="lazy"></a><figcaption>资源世界远征列车（/ziyuan） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
-
-<h2>鱼王博物馆与主城奇观</h2>
-<p><code class="cmd">/fish museum</code>：32 座展柜展示各鱼种全服纪录（3 期展厅，<code>next</code> / <code>prev</code> / <code>1</code>–<code>3</code> 切换），每天第一次参观 <strong>25 币 + 15 经验</strong>。温泉和锦鲤水族馆要全服捐建材修好，见 <a href="social.html#主城奇观-wonder">主城奇观</a>。</p>
+<h2 id="鱼王博物馆">鱼王博物馆</h2>
+<p><code class="cmd">/fish museum</code>：32 座展柜，展示每种鱼的全服纪录，每天第一次参观给 <strong>25 币 + 15 经验</strong>。温泉和锦鲤水族馆要全服一起捐建材修好，见<a href="social.html#主城奇观">主城奇观</a>。</p>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.88 / CozyGames 0.1.4 / CozyAbyss 0.11.17 / CozyFish 1.5.12 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

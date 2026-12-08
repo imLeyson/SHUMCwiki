@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>常见问题与术语 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="常见问题、本服术语、各玩法星级对照">
+<meta name="description" content="新手常见问题、本服的叫法、各玩法星级对照、村民动物上限与禁止生电">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="常见问题与术语 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="常见问题、本服术语、各玩法星级对照">
+<meta property="og:description" content="新手常见问题、本服的叫法、各玩法星级对照、村民动物上限与禁止生电">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/faq.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,82 +39,77 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/corkboard.png" alt=""><div><h1>常见问题与术语</h1><p class="lead">常见问题、本服术语、各玩法星级对照</p></div></div>
-
-<h2>常见问题</h2>
-<h3>入门</h3>
-<ul class="qa">
-  <li><strong>菜单打不开 / 从哪开始？</strong> <kbd>Shift</kbd> + <kbd>F</kbd>、右键手账或 <code class="cmd">/menu</code>；手账丢了进服自动补。先看 <a href="index.html#前-10-分钟">前 10 分钟</a> 和 <a href="route.html">成长路线</a>。</li>
-  <li><strong>菜单和物品是原版样子？</strong> 没接受资源包：多人游戏列表里编辑服务器，「服务器资源包」改「启用」。版本用 Java 26.3。</li>
-  <li><strong>新手见面礼在哪？</strong> <code class="cmd">/guide</code> 点 🎁：30 币 + 面包 ×8 + 樱花树苗 ×2，限一次。</li>
-  <li><strong>怎么回家、回主城、找朋友？</strong> <code class="cmd">/spawn</code> · <code class="cmd">/sethome</code> / <code class="cmd">/home</code> · <code class="cmd">/back</code> · <code class="cmd">/tpa 玩家</code>（或聊天栏点他名字）· <code>/dipi home</code>。</li>
+<div class="page-head"><img class="px" src="images/art/corkboard.png" alt=""><div><h1>常见问题与术语</h1><p class="lead">新手常见问题、本服的叫法、各玩法星级对照、村民动物上限与禁止生电</p></div></div>
+<h2 id="入门">入门</h2>
+<ul>
+  <li><strong>菜单打不开 / 从哪开始？</strong> Shift + F、右键手账或 <code class="cmd">/menu</code>。手账丢了进服会自动补。先看<a href="index.html#前-10-分钟">前 10 分钟</a>和<a href="route.html">成长路线</a>。</li>
+  <li><strong>菜单和物品长得像原版？</strong> 没接受资源包：多人游戏列表里编辑服务器，「服务器资源包」改成「启用」。游戏版本用 Java 26.3。更新后第一次进服会重新下载资源包。</li>
+  <li><strong>见面礼在哪？</strong> <code class="cmd">/guide</code> 点 🎁，只能领一次。</li>
+  <li><strong>怎么回家、回主城、找朋友？</strong> <code class="cmd">/home</code> · <code class="cmd">/spawn</code> · <code class="cmd">/back</code> · <code class="cmd">/tpa 玩家</code>（或聊天栏点他名字）。有好几个家时 <code class="cmd">/home</code> 会先让你选。</li>
 </ul>
-<h3>建家与领地</h3>
-<ul class="qa">
-  <li><strong>在哪盖房子？</strong> 推荐出城走到离中心 116 格外，用金铲圈地（<code class="cmd">/lingdi</code> 免费领，永久免费）。也可租庄园（30 币 / 7 天）或旺铺（50 币 / 7 天），见 <a href="land.html">领地与家</a>。</li>
-  <li><strong>最高能盖多高？</strong> 主世界 <strong>Y -64 ~ 511</strong>；庄园、旺铺也到 Y 511。</li>
-  <li><strong>资源世界能盖房吗？</strong> 不要，每 7 天重置。<code class="cmd">/ziyuan</code> 看倒计时。</li>
-  <li><strong>主城里为什么不能挖、不能放？</strong> 主城和环城区（约 ±116 格）受保护，只能在自己租的地或被授权的地方建。</li>
-  <li><strong>怎么和朋友住一块地、分权限？</strong> 领地 ≥1024 格建免费私人领地（8 人），≥4096 格 500 币建小镇，见 <a href="towns.html">私人领地与小镇</a>。只想让朋友帮忙盖：<code>/trust 玩家名</code>。</li>
-  <li><strong>怎么让别人传送到我家？</strong> <code>/lingdi name</code> → <code>/lingdi setwarp</code> → <code>/lingdi public</code>，之后出现在 <code class="cmd">/places</code>。</li>
-  <li><strong>陌生人能传到我的私人领地 / 小镇？</strong> 🧭 公开传送默认开（只能逛，不能建造开箱）。在 ⚑ 规则里关掉，见 <a href="towns.html#小镇规则">小镇规则</a>。</li>
-  <li><strong>家具摆错怎么收？</strong> 左键或潜行右键（工坊站点只能左键）；桌上有宴席先收菜；洒水器直接挖；灶台锅空时潜行右键。见 <a href="furniture.html#怎么摆放">怎么摆放</a>。</li>
-  <li><strong>家具摆不下 / 挂不上？</strong> 每格都要空且不和其他家具重叠；挂墙右键<strong>侧面</strong>，吊顶右键<strong>底面</strong>，地毯铺实心地面。</li>
-  <li><strong>帮工下线也干活吗？</strong> 不干；挂机 10 分钟以上只干一半。</li>
+<h2 id="建家与领地">建家与领地</h2>
+<ul>
+  <li><strong>在哪盖房子？</strong> 推荐出城走到离中心 116 格外，用金铲圈地（<code class="cmd">/lingdi</code> 免费领），永久免费。也可以租庄园或商铺，见<a href="land.html">领地与家</a>。</li>
+  <li><strong>能盖多高？</strong> Y −64 ~ 511。</li>
+  <li><strong>资源世界能盖房吗？</strong> 别，每 7 天重置。</li>
+  <li><strong>主城里为什么不能挖、不能放？</strong> 主城和周围一圈受保护，只能在自己租的地里建。</li>
+  <li><strong>想和朋友一起住？</strong> 领地够 1,024 格建免费私人领地（8 人），够 4,096 格花 500 币建小镇，见<a href="towns.html">私人领地与小镇</a>。只想让朋友帮忙盖：<code class="cmd">/trust 玩家名</code>。</li>
+  <li><strong>小镇居民开不了镇上的箱子？</strong> 小镇公共区的箱子归镇长，让镇长给你权限，或者做一块<a href="towns.html#公共子领地">公共仓库</a>。</li>
+  <li><strong>家最多几个？</strong> 默认 3 个，<a href="member.html">会员</a>更多。</li>
+  <li><strong>家具点不到 / 收不回？</strong> 空手对着空气点不到家具，手里拿个东西再点。收回用左键或 Shift+右键。见<a href="furniture.html#怎么摆">怎么摆</a>。</li>
+  <li><strong>有些家具只能朝 4 个方向？</strong> 16 种常用家具是真正的方块，只能正着摆。</li>
+  <li><strong>原版的绊线陷阱不好使了？</strong> 是的，现在绊线不能当机关用。</li>
+  <li><strong>帮工下线也干活吗？</strong> 不干。</li>
 </ul>
-<h3>战斗、死亡与安全</h3>
-<ul class="qa">
-  <li id="死了怎么办"><strong>死了怎么办？</strong> 全服<strong>死亡不掉落</strong>。点聊天栏 <code>[↩ 回到死亡地点]</code> 或 <code class="cmd">/back</code> 回去。星渊和小游戏里的位置不能 /back。</li>
-  <li><strong>能 PVP 吗？</strong> 所有世界开 PVP，但出生区和领地默认安全；新手 60 分钟保护；同公会免伤；伤害 ×0.6。见 <a href="pvp.html">PVP 与安全区</a>。</li>
-  <li><strong>为什么 /home 用不了、扔不出东西？</strong> 打中或被打后 15 秒内「打架中」：不能传送和扔东西，<strong>下线会死</strong>。</li>
-  <li><strong>宠物挡路？</strong> 宠物现在不碰撞、会让开；还嫌碍事就调远距离 / 缩小，或 <code class="cmd">/pet stow</code>。</li>
-  <li><strong>小游戏会丢东西吗？</strong> 不会，进场存档、离场原样还原。见 <a href="games.html">茶屋游园会</a>。</li>
-  <li><strong>别人给的星渊皮肤武器变回原样？</strong> 皮肤认主，没解锁的人拿到会恢复原样（属性不变）。</li>
-  <li><strong>/公会 打开的不是冒险公会？</strong> <code>/公会</code> 是玩家 <a href="guilds.html">公会</a>；冒险公会用 <code class="cmd">/adventure</code>。</li>
+<h2 id="战斗与死亡">战斗与死亡</h2>
+<ul>
+  <li><strong>死了怎么办？</strong> 全服<strong>死亡不掉落</strong>。点聊天栏 <code>[↩ 回到死亡地点]</code> 或 <code class="cmd">/back</code>。</li>
+  <li><strong>能 PVP 吗？</strong> 野外能打，主城和领地默认安全；新手 60 分钟保护；同公会打不了。见 <a href="pvp.html">PVP</a>。</li>
+  <li><strong>为什么 /home 用不了、扔不出东西？</strong> 刚打过架，15 秒内不能传送、不能扔东西，<strong>这时下线会死</strong>。</li>
+  <li><strong>小游戏会丢东西吗？</strong> 不会，进场存档、离场原样还给你。</li>
+  <li><strong><code class="cmd">/公会</code> 打开的不是冒险公会？</strong> <code class="cmd">/公会</code> 是玩家<a href="guilds.html">公会</a>；冒险公会是 <code class="cmd">/adventure</code>。</li>
 </ul>
-<h3>赚钱与活动</h3>
-<ul class="qa">
-  <li><strong>同样的东西越卖越便宜？</strong> 每类每天前 10,000 币全价，之后 70%、20,000 以上 40%；同种前 64 件全价。零点重置，见 <a href="economy.html#每日额度-换着玩最划算">每日额度</a>。</li>
-  <li><strong>星级作物怎么放不到地上？</strong> 茶屋物品一律不能当原版方块放，<a href="farming.html#星级品质">见农耕</a>。</li>
-  <li><strong>/sell 会卖我的装备吗？</strong> 不会，只扫主背包的物产，不碰盔甲栏和副手。</li>
-  <li><strong>作物卖不上价？</strong> 只有自己种的作物、自己钓的鱼带星级；打怪掉的、村民换的是原版白板，价低、不能交突破、喂动物不涨好感。</li>
-  <li><strong>不在线怎么给朋友东西？</strong> 币只能 <code class="cmd">/pay</code> 给在线玩家；收东西可挂 <code>/order post</code> 求购，<code>/order claim</code> 领。</li>
-  <li><strong>怎么发红包？</strong> <code>/hongbao 100 5 新年快乐</code>：100 币分 5 份，10 分钟没抢完退回。</li>
-  <li><strong>资源世界箱子开出茶屋道具？</strong> 资源三界结构箱子第一次打开多给 2~4 件，打怪也可能多掉（每天 ≤12 件），见 <a href="explore.html">资源世界探险</a>。</li>
-  <li><strong>玩具在哪买？</strong> <code class="cmd">/shop</code>「🎈 野外玩具」页；咸鱼、钩爪在 <code class="cmd">/brew</code> 小作台做。见 <a href="toys.html">野外玩具</a>。</li>
-  <li><strong>活动什么时候有？</strong> 钓鱼大赛每天 13:00、20:30；庆典每季一场 21:00–22:00；流星雨夜里随机。都会全服播报。</li>
-  <li><strong>/wish 和 /pool 区别？</strong> <code>/wish</code> 流星雨时许愿；<code>/pool</code> 投币攒全服狂欢和福气值。</li>
+<h2 id="赚钱">赚钱</h2>
+<ul>
+  <li><strong>同样的东西越卖越便宜？</strong> 每类每天 1 万内全价，之后七成、2 万以上四成；同一种前 64 个全价。0 点重置，见<a href="economy.html#出货额度">出货额度</a>。</li>
+  <li><strong>作物 / 灶台成品卖不出去了？</strong> 作物当天到手 10 万封顶，灶台成品到手约 3.15 万封顶，多的留在背包。可以交<a href="cozylife.html#茶屋订单">茶屋订单</a>或明天再卖。</li>
+  <li><strong>/sell 会卖我的装备吗？</strong> 不会，只卖主背包里的物产。</li>
+  <li><strong>打怪掉的、村民换的作物不值钱？</strong> 只有自己种的、自己钓的才带星级。</li>
+  <li><strong>怎么发红包？</strong> <code class="cmd">/hongbao 100 5 新年快乐</code>：100 币分 5 份。给小镇 / 公会发：<code class="cmd">/hongbao</code>。</li>
+  <li><strong>活动什么时候有？</strong> 钓鱼大赛每天 13:00、20:30；疯狂星期四每周四；庆典每季一场 21:00–22:00；流星雨晚上随机。都会全服播报。</li>
 </ul>
-<h3>专精与农耕</h3>
-<ul class="qa">
-  <li><strong>主世界怎么很少下雨？</strong> 下雨约为原版 1/4。雨天加成（雨天鱼、「听雨」天赋等）想多用，去资源世界，天气照原版。</li>
-  <li><strong>选错专精能换吗？</strong> 第一次选后 24 小时内免费改 1 次；之后每次隔 7 天。进度各自保存；天赋每周免费洗 1 次。换之前都有确认页。</li>
-  <li><strong>专精经验不涨了？</strong> Lv5 / 10 / 15 / 20 要完成<a href="jobs.html#突破任务">突破任务</a>；每天前 600 经验全额，之后减半。</li>
-  <li><strong>非当季作物种不了？</strong> 耕地上方 12 格内盖玻璃屋顶 = 温室。原版作物四季可种。</li>
+<h2 id="做菜与酿酒">做菜与酿酒</h2>
+<ul>
+  <li><strong><code class="cmd">/brew</code> 打开了但不能开火？</strong> 现在<strong>只能在家具上开火</strong>：摆一块 🍶 茶屋酿造台（第一块 <code class="cmd">/brew tai</code> 免费），或用发酵木桶 / 烘焙石窑 / 铁壶炭炉。原版木桶、营火不行了。<code class="cmd">/brew</code> 只能收以前做好的东西。</li>
+  <li><strong>酿造台上做好了没人收？</strong> 右键台子收。酿造师「自动收取」天赋会帮你把自己台子上做好的收进背包（背包满了留在台上）。</li>
+  <li><strong>酿造台收不回来？</strong> 台上还有在做的菜或在陈酿的酒，等做好再收；做好的会先自动收进背包。</li>
+  <li><strong>喝酒晃得难受？</strong> 灶台顶上 🍶 按钮关掉醉意，酒的增益照常。</li>
 </ul>
-<h3>连锁挖矿与饰品</h3>
-<ul class="qa">
-  <li><strong>连锁挖矿没反应？</strong> 要按 <kbd>Shift</kbd> + 镐 / 斧，非创造模式，矿 / 原木是天然的、有权限。见 <a href="seasons.html#连锁挖矿">连锁挖矿</a>。</li>
-  <li><strong>连锁到深板岩就断？</strong> 已修好，普通和深板岩矿算同一条矿脉。</li>
-  <li><strong>会挖坏镐吗？有经验吗？</strong> 剩 1 点耐久自动停；多挖的矿照原版掉经验（磁吸采矿时直接进背包、无经验球）。</li>
-  <li><strong>饰品升星有什么用 / 花多少？</strong> 每星都变强，★1 精铁锭 + 80 币、★2 秘银锭 + 160 币、★3 紫晶核 + 280 币，必成。数值见 <a href="crafts.html#饰品升星">饰品升星</a>。</li>
-  <li><strong>升过星的饰品说明还是旧的？</strong> 在 <code class="cmd">/accessory</code> 重新戴一次。</li>
-  <li><strong>星渊里磁铁 / 磐石变弱了？</strong> 星渊里升星加成不生效（磁铁 6.5 格、磐石只免疫中毒），出来就恢复。</li>
-  <li><strong>星渊三件饰品为什么不能升星？</strong> 效果固定。</li>
-  <li><strong>幸运御守升星加什么？</strong> 专精特产掉率每星 +1.5%（戴饰品匣才算）。</li>
+<h2 id="专精与农耕">专精与农耕</h2>
+<ul>
+  <li><strong>选错专精能换吗？</strong> 第一次选完 24 小时内免费改 1 次；之后每次隔 7 天，或用 3,000 币的<a href="jobs.html#转职卡">转职卡</a>。</li>
+  <li><strong>专精经验不涨了？</strong> Lv5 / 10 / 15 / 20 要先完成<a href="jobs.html#突破">突破</a>。每天前 600 经验全额，之后减半。</li>
+  <li><strong>不当季的作物种不了？</strong> 作物正上方盖玻璃屋顶（<strong>多高都行</strong>）就是温室。</li>
+  <li><strong>晨露茶芽太多了？</strong> 能卖（8 币一个，每天 64 个）、做晨露绿茶 / 茶芽清酒、4 个换 1 份金星品质肥。</li>
+  <li><strong>巨型作物怎么少了？</strong> 每人每天最多 60 个，当天收得特别多以后会变少。</li>
 </ul>
-<h3>外观</h3>
-<ul class="qa">
-  <li><strong>「✨ 个人特效」页去哪了？</strong> 并入 <a href="items.html#衣橱">👘 衣橱</a> <code class="cmd">/yichu</code>。</li>
-  <li><strong>盔甲太丑能藏吗？</strong> <code class="cmd">/hidearmor</code> 一键隐藏，或衣橱 ⚙ 设置分格隐藏，护甲照样有效（<a href="items.html#隐藏防具外观">隐藏防具外观</a>）。</li>
-  <li><strong>背饰怎么领？能换吗？</strong> <code class="cmd">/yichu back</code> 免费二选一（每人一次，不能改）；另一副 <code class="cmd">/pool shop</code> 350 福气值。自己默认看不到，背饰页打开「🪞 自己也看得到」。</li>
+<h2 id="连锁挖矿与饰品">连锁挖矿与饰品</h2>
+<ul>
+  <li><strong>连锁挖矿没反应？</strong> 要按住 Shift + 镐 / 斧，矿 / 原木得是天然的。挖下来的东西都堆在第一块那里。</li>
+  <li><strong>饰品升星花多少？</strong> ★1 精铁锭 + 80 币、★2 秘银锭 + 160 币、★3 紫晶核 + 280 币，必定成功，见<a href="crafts.html#饰品升星">饰品升星</a>。</li>
+  <li><strong>星渊里磁铁、磐石变弱了？</strong> 星渊里饰品升星效果不算，出来就恢复。</li>
 </ul>
-
-<h2>术语表</h2>
+<h2 id="外观">外观</h2>
+<ul>
+  <li><strong>盔甲太丑能藏吗？</strong> <code class="cmd">/hidearmor</code>，护甲照样有效。</li>
+  <li><strong>背饰怎么领？</strong> <code class="cmd">/yichu back</code> 免费二选一（每人一次）；另一副 <code class="cmd">/pool shop</code> 350 福气。</li>
+  <li><strong>衣橱打开变成人偶了？</strong> 现在 <code class="cmd">/yichu</code> 是试衣间，在天上、坐着、游泳时会自动用老菜单。</li>
+</ul>
+<h2 id="术语表">术语表</h2>
 <div class="table-wrap"><table>
 <tr><th>名词</th><th>意思</th></tr>
 <tr><td><img class="px" src="images/items/mochi_coin.png" alt="">茶屋币</td><td>全服通用货币。出货、委托、签到、钓鱼都能赚，<code class="cmd">/money</code> 看余额。</td></tr>
-<tr><td><img class="px" src="images/items/pool_sakura_meter.png" alt="">福气值</td><td>不能交易的荣誉点数，靠投许愿池、签到、献祭、试炼、点赞攒，在 <code>/pool shop</code> 换永久特效和称号；≥100 时主城商店 9 折。</td></tr>
+<tr><td><img class="px" src="images/items/pool_sakura_meter.png" alt="">福气值</td><td>不能交易的荣誉点数，靠投许愿池、签到、献祭、试炼、点赞攒，在 <code class="cmd">/pool shop</code> 换永久特效和称号；≥100 时主城商店 9 折。</td></tr>
 <tr><td>星级 / 品质</td><td>鱼、作物、牧场品、昆虫、工坊成品都分 1–4 星，星越高越值钱，见下方对照表。</td></tr>
 <tr><td>👑 珍品 / 鱼王 / 大师特调</td><td>各玩法里的 4 星（最高品质）叫法不同：作物叫珍品，鱼叫鱼王，工坊叫大师特调。</td></tr>
 <tr><td>传说鱼</td><td>每个钓区里最稀有、最大的鱼，图鉴里是金框。</td></tr>
@@ -122,12 +117,13 @@
 <tr><td>出货</td><td>用 <code class="cmd">/sell</code> 把物产卖给茶屋换币。</td></tr>
 <tr><td>热卖 / 今日特需</td><td>每天有一样东西出货涨价（多数翻倍，鲜鱼日 ×1.5）。</td></tr>
 <tr><td>每日额度 / 饱和</td><td>每类玩法、每种物产每天的全价出货上限，超出后打折，零点重置。</td></tr>
-<tr><td><img class="px" src="images/art/strawhat.png" alt="">专精（主修）</td><td>四门生活职业：农艺师、垂钓客、酿造师、探矿匠。只有主修的那门涨经验、生效。</td></tr>
+<tr><td>专精（主修）</td><td>四门生活职业：农艺师、垂钓客、酿造师、探矿匠。只有主修的那门涨经验、生效。</td></tr>
 <tr><td>突破</td><td>专精到 Lv5 / 10 / 15 / 20 时要完成的任务，完成才能继续升级。</td></tr>
 <tr><td>天赋点 / 大师天赋 / 怪趣天赋</td><td>每升 1 级得 1 个天赋点；Lv20 突破后三选一一个大师天赋；怪趣天赋是纯好玩的小效果。</td></tr>
 <tr><td>专精特产</td><td>晨露茶芽、鲜润鱼露、茶具星砂，只有对应主修会掉，用来做饰品和委托。</td></tr>
 <tr><td>当季香料</td><td>采摘成熟作物时随机掉的四季香料，做隐藏秘方用。</td></tr>
-<tr><td>温室</td><td>耕地正上方 12 格内有玻璃屋顶，非当季作物也能种。</td></tr>
+<tr><td>酿造台</td><td>🍶 茶屋酿造台家具，自带 3 个灶位；现在做菜、酿酒只能在酿造台或工坊家具上开火。</td></tr>
+<tr><td>温室</td><td>作物正上方有玻璃屋顶（多高都行），不当季的作物也能种。</td></tr>
 <tr><td>好感（心）</td><td>牧场动物对你的亲密度，越高产物星级越高。</td></tr>
 <tr><td>牧场执照</td><td>牧场等级（Lv0–3），升级后涨好感更快、加工更快。</td></tr>
 <tr><td><img class="px" src="images/items/star_iron_ingot.png" alt="">合金</td><td>锻造坊精炼出的四种材料：星露精铁锭、樱花秘银锭、星辉紫晶核、红莲淬火石。</td></tr>
@@ -137,11 +133,11 @@
 <tr><td><img class="px" src="images/items/monster_trophy.png" alt="">魔物核心</td><td>星辉精英和试炼首领掉的战利品，可以出货。</td></tr>
 <tr><td>星辉精英</td><td>夜晚野外和矿洞里随机出现的精英怪。</td></tr>
 <tr><td>公会试炼</td><td>冒险公会在野外召唤的限时 Boss 战，三个难度（原「秘境试炼」）。</td></tr>
-<tr><td><img class="px" src="images/art/cottage.png" alt="">庄园 / 旺铺</td><td>主城里按周租的 31×31 住宅地皮（H01–H12）和商业街 15×15 店铺（01–08）。</td></tr>
+<tr><td>庄园 / 旺铺</td><td>主城里按周租的 31×31 住宅地皮（H01–H12）和商业街 15×15 店铺（01–08）。</td></tr>
 <tr><td>领地 / 领地额度</td><td>城外用金铲子圈的保护区域；圈多大扣多少额度，在线时间越长额度越多。</td></tr>
 <tr><td>自由区</td><td>城门外永久不重置、可以自由建造的樱花山谷。</td></tr>
 <tr><td>资源世界</td><td>每 7 天重置的采集世界（含下界、末地），死亡不掉落。</td></tr>
-<tr><td><img class="px" src="images/art/mice.png" alt="">搭子</td><td>用 <code class="cmd">/partner</code> 结成的 2–4 人合居小队，共享家园，在一起有加成。</td></tr>
+<tr><td>搭子</td><td>用 <code class="cmd">/partner</code> 结成的 2–4 人合居小队，共享家园，在一起有加成。</td></tr>
 <tr><td>收集包 / 献祭</td><td>全服一起交物资修的 6 个收集包，修好后全服永久多一项特权。</td></tr>
 <tr><td>主城奇观</td><td>全服一起捐建材修的温泉和水族馆，竣工后主城有永久光环。</td></tr>
 <tr><td>狂欢</td><td>锦鲤许愿池投满后开启的 30 分钟全服活动。</td></tr>
@@ -149,20 +145,18 @@
 <tr><td>箱子商店</td><td>玩家自己摆的箱子摊位，<code class="cmd">/cshop</code> 开店和逛全服名录。</td></tr>
 <tr><td>委托 / 求购</td><td><code class="cmd">/quest</code> 是每天 8 项个人委托；<code class="cmd">/order</code> 委托板是 NPC 收购和玩家之间的求购。</td></tr>
 </table></div>
-
-<h2>星级与品质对照</h2>
+<h2 id="星级对照">星级对照</h2>
 <div class="table-wrap"><table>
 <tr><th>玩法</th><th>1 星</th><th>2 星</th><th>3 星</th><th>4 星（最高）</th></tr>
 <tr><td><img class="px" src="images/items/crop_strawberry.png" alt="">农耕作物</td><td>★ 普通 ×1.0</td><td>★★ 银星 ×1.25</td><td>★★★ 金星 ×1.55</td><td>👑 珍品 ×2.0</td></tr>
 <tr><td><img class="px" src="images/items/fish_koi.png" alt="">鱼</td><td>★ 普通（底价 6 币）</td><td>★★ 银星（14 币）</td><td>★★★ 金星（32 币）</td><td>👑 鱼王（90 币）</td></tr>
 <tr><td><img class="px" src="images/items/sakura_oolong.png" alt="">工坊成品</td><td>★ 凡品 ×1.0</td><td>★★ 醇香 ×1.35</td><td>★★★ 珍藏 ×1.9</td><td>👑 大师特调 ×2.8</td></tr>
-<tr><td><img class="px" src="images/items/feast_royal_banquet.png" alt="">宴席大餐</td><td colspan="2">普通</td><td>秘制（食材平均 2.5★）</td><td>御膳（食材平均 3.5★）</td></tr>
-<tr><td><img class="px" src="images/items/galaxy_sword.png" alt="">锻造装备</td><td colspan="4">★0 → ★5（饰品最高 ★3）必定成功，每星武器攻击 +1、护甲 +0.8；武器 / 弓弩 / 护甲 / 盾还能「星辉觉醒」到 ★10（成功率 80% → 30%，失败不掉星、有保底），见 <a href="crafts.html#星辉觉醒">锻造坊</a></td></tr>
+<tr><td><img class="px" src="images/items/feast_royal_banquet.png" alt="">宴席大餐</td><td>普通</td><td>秘制（食材平均 2.5★）</td><td>御膳（食材平均 3.5★）</td><td>—</td></tr>
+<tr><td><img class="px" src="images/items/galaxy_sword.png" alt="">锻造装备</td><td>★0–★5 必定成功</td><td>每星攻击 +1、护甲 +0.8</td><td>★6–★10 星辉觉醒（失败不掉星）</td><td>饰品最高 ★3</td></tr>
 </table></div>
-<p>鱼价还按尺寸乘系数；牧场品、昆虫也分 1–4 星；🎃 巨型作物出货 ×3。</p>
-
-<h2>村民动物上限与禁止生电</h2>
-<p>为了全服不卡，12-03 起（12-04 加了村民繁殖、蜜蜂、区块分类上限、袭击冷却）：</p>
+<p>鱼价还要乘尺寸；牧场品、昆虫也分 1–4 星；🌕 巨型作物卖价 ×3。</p>
+<h2 id="村民动物上限与禁止生电">村民动物上限与禁止生电</h2>
+<p>为了全服不卡：</p>
 <div class="table-wrap"><table>
 <tr><th>规则</th><th>说明</th></tr>
 <tr><td>🐮 每区块上限</td><td>一个区块（16×16）里村民 ≥ 8、动物 ≥ 24 时，不能再繁殖、治愈僵尸村民、用刷怪蛋、扔鸡蛋孵小鸡（喂的东西不扣）；<strong>已有的一只不删</strong></td></tr>
@@ -173,16 +167,15 @@
 <tr><td>🛡 刷铁机</td><td>村民不再召唤铁傀儡；南瓜 + 铁块手搭照常。自然村庄附近 32 格没有铁傀儡时会补 1 只守卫（20 分钟一次），守卫不是玩家打死的不掉铁</td></tr>
 <tr><td>🗼 刷怪塔</td><td>敌对生物不是玩家打死的（摔死、挤死、岩浆、溺水、仙人掌、铁傀儡打死……）不掉物品和经验；玩家打过 5 秒内死的、宠物咬死的、被骷髅射死的（苦力怕唱片）、白天晒死的照常掉；怪捡起的东西照常掉</td></tr>
 <tr><td>⚡ 高频红石 / 活塞</td><td>只抓<strong>疯狂开关的时钟</strong>：一格红石每秒开↔关 ≥ 6 次、或同一个活塞每秒 ≥ 5 次，持续 3 秒，就只把那几格暂停 5 分钟（方块不拆），旁边的门、灯、农场照常；整区块变化特别夸张时才整区块暂停</td></tr>
-<tr><td>✅ 普通机器能用（12-06 起）</td><td>侦测器甘蔗机、竹子机、海带机、西瓜南瓜机、仙人掌机、漏斗熔炉、物品分类机、活塞门、慢速中继器时钟都照常工作；刷怪塔、刷铁机照旧不行（想刷怪去 <a href="arena.html">刷怪场</a>）</td></tr>
+<tr><td>✅ 普通机器能用</td><td>侦测器甘蔗机、竹子机、海带机、西瓜南瓜机、仙人掌机、漏斗熔炉、物品分类机、活塞门、慢速中继器时钟都照常工作；刷怪塔、刷铁机照旧不行（想刷怪去<a href="arena.html">刷怪场</a>）</td></tr>
 <tr><td>不管的世界</td><td>小游戏、新手教程、星渊</td></tr>
 </table></div>
-
-<h2>还有问题？</h2>
-<p>用右上角搜索（按 <kbd>/</kbd>），或游戏里 <code class="cmd">/guide</code>。</p>
+<h2 id="还有问题？">还有问题？</h2>
+<p>按 / 键搜索，或在 QQ 群 666974391 问。</p>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.88 / CozyGames 0.1.4 / CozyAbyss 0.11.17 / CozyFish 1.5.12 / CozySeasons 1.0.4 / CozySpawn 1.1.15）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
