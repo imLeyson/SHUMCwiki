@@ -32,20 +32,23 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/cheers.png" alt=""><div><h1>游戏内语音</h1><p class="lead">装一个语音 mod 就能在游戏里说话：附近的人能听见，也能建小队频道。不装也能正常玩</p></div></div>
+<header class="page-head"><img class="px" src="images/art/cheers.png" alt=""><div><h1>游戏内语音</h1><p class="lead">这页讲怎么在游戏里说话；装好语音 mod 后，你能和身边的人或小队直接聊天。</p></div></header>
+<section class="sec">
 <h2 id="两种频道">两种频道</h2>
 <div class="table-wrap"><table>
 <tr><th>频道</th><th>谁能听见</th></tr>
 <tr><td>附近语音</td><td>身边的人。越远声音越小，<strong>48 格</strong>外听不到</td></tr>
 <tr><td>小队频道</td><td>同一小队的人，隔多远都能听见</td></tr>
 </table></div>
+</section>
+<section class="sec">
 <h2 id="装什么">装什么</h2>
 <p>客户端 mod <strong>Simple Voice Chat（简单的语音聊天）</strong>，游戏版本选 <strong>26.3</strong>（文件名以 <code>+26.3</code> 结尾），mod 选最新版。</p>
 <div class="table-wrap"><table>
@@ -54,14 +57,18 @@
 <tr><td>NeoForge</td><td><code>voicechat-neoforge-…+26.3</code></td></tr>
 </table></div>
 <p>去 Modrinth（modrinth.com/plugin/simple-voice-chat）或 CurseForge 搜同名项目下载，别用来路不明的网盘。</p>
+</section>
+<section class="sec">
 <h2 id="用-PCL2-/-HMCL-安装">用 PCL2 / HMCL 安装</h2>
-<ol>
+<ol class="steps">
   <li>下载 → Minecraft → 选 <strong>26.3</strong>，勾 <strong>Fabric</strong>（带 Fabric API）→ 安装。</li>
   <li>选中这个版本 → 版本设置 → Mod 管理（HMCL：模组管理 → 下载）。</li>
   <li>搜「Simple Voice Chat」，装 26.3 / Fabric 版。</li>
   <li>进服按 <strong>V</strong>，能打开语音界面就成功了。</li>
 </ol>
 <p>用自己的整合包：把 jar 放进 <code>mods</code> 文件夹。第一次启动问要不要让 Java 用麦克风，点允许（Mac：系统设置 → 隐私与安全性 → 麦克风）。</p>
+</section>
+<section class="sec">
 <h2 id="按键">按键</h2>
 <div class="table-wrap"><table>
 <tr><th>按键</th><th>作用</th></tr>
@@ -72,16 +79,19 @@
 <tr><td><strong>N</strong></td><td>关掉整个语音</td></tr>
 </table></div>
 <p>改键：选项 → 控制 → 按键绑定 → Voice Chat。</p>
+</section>
+<section class="sec">
 <h2 id="第一次设置">第一次设置</h2>
 <p>按 V → 齿轮：选好麦克风；推荐「按住说话」。用自由麦的话，把「激活阈值」调到不说话时音量条不亮。点「测试麦克风」听听效果。</p>
 <ul>
   <li><strong>不想听某人</strong>：V → 音量调节 → 把他的滑条拖到 0，只对你有效。</li>
   <li><strong>被骚扰</strong>：截图，私聊管理员。</li>
 </ul>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

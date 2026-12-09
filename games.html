@@ -32,23 +32,28 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/items/ui_game_prophunt.png" alt=""><div><h1>茶屋游园会</h1><p class="lead">管理员开的小游戏：家具躲猫猫、碎茶盘、樱花跑酷，按名次发茶屋币和福气</p></div></div>
+<header class="page-head"><img class="px" src="images/items/ui_game_prophunt.png" alt=""><div><h1>茶屋游园会</h1><p class="lead">这页讲管理员开的小游戏；你能知道怎么报名、怎么玩、按名次拿什么奖励。</p></div></header>
+<section class="sec sec-top">
 <div class="callout info"><p>想和朋友随时开一局？看<a href="tabletop.html">茶屋桌游</a>：斗地主、UNO、狼人杀，自己摆桌子就能玩。</p></div>
+</section>
+<section class="sec">
 <h2 id="怎么参加">怎么参加</h2>
-<ol>
+<ol class="steps">
   <li>管理员开场时聊天栏会出现 <code>[🎮 加入]</code>，点它或输 <code class="cmd">/youxi join</code>（同时只有一场）。</li>
   <li>进<strong>候场茶亭</strong>等人，开始后 10 秒倒计时进场。</li>
   <li>结束自动还原背包和位置、发奖。中途想走：<code class="cmd">/youxi leave</code>。</li>
 </ol>
 <p>进场前背包会整份存起来，离场原样还给你（下线、重启也一样）。飞行、睡觉、在星渊里、死了没复活时不能报名。</p>
 <figure class="menu-shot"><a href="images/models/games/arena_lobby.webp"><img src="images/models/games/arena_lobby.webp" alt="候场茶亭" loading="lazy"></a><figcaption>候场茶亭</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="三个小游戏">三个小游戏</h2>
 <h3 id="🪑-家具躲猫猫">🪑 家具躲猫猫</h3>
 <p>2–16 人，一般 2 轮，每轮约 3.5 分钟。<strong>躲的人</strong>变成家具藏起来；<strong>找的人</strong>（约四分之一）拿茶筅去敲。</p>
@@ -67,6 +72,8 @@
 <h3 id="🌸-樱花跑酷">🌸 樱花跑酷</h3>
 <p>1–24 人，最多 5 分钟，5 段赛道。掉下去回最近的检查点（计时不停）。按用时排名；没到终点按检查点排，<strong>一个检查点都没过不算名次</strong>。<code class="cmd">/youxi top</code> 看全服前 10。</p>
 <figure class="menu-shot wide"><a href="images/models/games/arena_parkour.webp"><img src="images/models/games/arena_parkour.webp" alt="樱花跑酷赛道" loading="lazy"></a><figcaption>樱花跑酷赛道</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="奖励">奖励</h2>
 <div class="table-wrap"><table>
 <tr><th>名次</th><th>茶屋币</th><th>福气</th></tr>
@@ -80,8 +87,12 @@
   <li>不到 2 人排名次算练习局，不发奖。<strong>每人每天前 8 局有奖</strong>。</li>
   <li>中途离开算弃权，没奖。3 人以上的局拿第 1 解锁称号 🏮 <strong>游园魁首</strong>。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="场内规矩">场内规矩</h2>
 <p>不掉血、不饿；不能丢 / 捡东西、放 / 拆方块；只能用 <code class="cmd">/youxi</code> 和私聊指令。</p>
+</section>
+<section class="sec">
 <h2 id="指令">指令</h2>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
@@ -91,10 +102,11 @@
 <tr><td><code class="cmd">/youxi stats</code> / <code>top</code></td><td>我的战绩 / 跑酷前 10</td></tr>
 </table></div>
 <p>想玩就在 QQ 群喊管理员开一场。</p>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

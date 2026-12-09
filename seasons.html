@@ -32,14 +32,15 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/wreath.png" alt=""><div><h1>四季与庆典</h1><p class="lead">每 3 天换季、每季一场庆典、流星雨许愿、每周四疯狂星期四，还有默认就有的省力手感和连锁挖矿</p></div></div>
+<header class="page-head"><img class="px" src="images/art/wreath.png" alt=""><div><h1>四季与庆典</h1><p class="lead">这页讲换季、庆典和每周四的活动，还有默认就有的省力手感；你能知道什么时候有什么可玩。</p></div></header>
+<section class="sec">
 <h2 id="四季轮转">四季</h2>
 <p>全服每 <strong>3 天</strong>换一次季：春 → 夏 → 秋 → 冬。<code class="cmd">/season</code>（<code class="cmd">/季节</code>）看现在是什么季节、还剩多久。</p>
 <div class="item-grid">
@@ -50,6 +51,8 @@
 </div>
 <p>季节还决定哪些<a href="farming.html#特色作物">特色作物</a>能在露天种。</p>
 <figure class="menu-shot"><a href="images/menus/full/seasons.png"><img src="images/menus/seasons.png" alt="四季物语手账（/season）" loading="lazy"></a><figcaption>四季物语手账（/season） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="四季庆典">四季庆典 /festival</h2>
 <p>每季一场：这一季第一个有人在线的晚上 <strong>21:00–22:00（北京时间）</strong>开始，持续 20 分钟。钓鱼、捕虫、收菜、做菜、放河灯都能涨<strong>气氛值</strong>：到 50% 全服发币和幸运，到 100% 发神料和精铁。</p>
 <div class="table-wrap"><table>
@@ -61,6 +64,8 @@
 <tr><td>✨ 永久粒子光环</td><td>6,800 / 8,800 / 10,800 / 16,800 币</td><td>樱花 / 落叶 / 雪花 / 银河，永久，可隐藏</td></tr>
 </table></div>
 <figure class="menu-shot"><a href="images/menus/full/festival.png"><img src="images/menus/festival.png" alt="四季庆典与奢华馆（/festival）" loading="lazy"></a><figcaption>四季庆典与奢华馆（/festival） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="疯狂星期四">🍗 疯狂星期四 /kfc</h2>
 <p><strong>只在每周四</strong>（北京时间）开。<code class="cmd">/kfc</code> 打开菜单。</p>
 <div class="table-wrap"><table>
@@ -78,8 +83,12 @@
 <div class="item"><img class="px" src="images/items/kfc_drumstick_throw.png" alt="" loading="lazy"><div><div class="i-name">鸡腿弹</div><div class="i-sub">80 币 16 发</div></div></div>
 </div>
 <figure class="menu-shot"><a href="images/models/wardrobe/kfc_bucket_hat_worn.webp"><img src="images/models/wardrobe/kfc_bucket_hat_worn.webp" alt="🪣 疯四全家桶头饰（拼单满档送，模型渲染图）" loading="lazy"></a><figcaption>🪣 疯四全家桶头饰（拼单满档送，模型渲染图）</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="茶屋流星雨">🌠 流星雨 /wish</h2>
 <p>晚上偶尔出现（几小时一场，每场 3 分钟，全服播报）。这时输 <code class="cmd">/wish 心愿</code> 或点播报里的 [🌠 点我许愿]：得 3 分钟幸运 + 1 分钟回血 + 20 币，心愿会全服广播。每场每人一次。（和<a href="social.html#锦鲤许愿池">锦鲤许愿池</a>不是一回事。）</p>
+</section>
+<section class="sec">
 <h2 id="休闲手感">休闲手感</h2>
 <p>不用开，默认就有：</p>
 <div class="table-wrap"><table>
@@ -91,6 +100,8 @@
 <tr><td>🧱 自动补货</td><td>手上最后一块方块放完，自动从背包补同种</td></tr>
 <tr><td>🗃 一键整理</td><td>箱子、木桶、潜影盒、茶屋背包里 Shift + 左键<strong>空格子</strong></td></tr>
 </table></div>
+</section>
+<section class="sec">
 <h2 id="连锁挖矿">⛏ 连锁挖矿与连锁砍树</h2>
 <p><strong>按住 Shift 用镐挖矿 / 用斧砍原木</strong>，连着的同种方块一起下来。</p>
 <div class="table-wrap"><table>
@@ -106,10 +117,11 @@
   <li><strong>耐久</strong>：每多一块扣 1；只剩 1 点时自动停，不会挖坏。</li>
   <li><strong>不连锁</strong>：没按 Shift、创造模式、玩家自己放的矿 / 原木、别人领地里没权限的方块。</li>
 </ul>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

@@ -32,15 +32,18 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/townhall.png" alt=""><div><h1>私人领地与小镇</h1><p class="lead">带朋友一起住：建镇、身份权限、副镇长与职位、子领地和公共仓库、规则与飞行、繁荣度、红包、公开地点</p></div></div>
+<header class="page-head"><img class="px" src="images/art/townhall.png" alt=""><div><h1>私人领地与小镇</h1><p class="lead">这页讲和朋友一起建小镇；你能邀请居民、分权限、划子领地，让小镇越来越繁荣。</p></div></header>
+<section class="sec sec-top">
 <p>把自己的领地升级成可以和朋友一起住的地方。不收税、不收维护费。</p>
+</section>
+<section class="sec">
 <h2 id="私人领地还是小镇">私人领地还是小镇</h2>
 <div class="table-wrap"><table>
 <tr><th></th><th>🏡 私人领地</th><th>🏘 小镇</th></tr>
@@ -53,8 +56,10 @@
 <tr><td>繁荣度、副镇长、职位、权限分层</td><td>—</td><td>✔</td></tr>
 </table></div>
 <p>面积不够？用<a href="land.html#圈新地并合并">合并</a>扩大。</p>
+</section>
+<section class="sec">
 <h2 id="建一个">建一个</h2>
-<ol>
+<ol class="steps">
   <li>城外圈一块够大的地。</li>
   <li>站在地里 <code class="cmd">/town</code>（<code class="cmd">/小镇</code>）→ 🏗 建立：<strong>左键私人领地，右键小镇</strong>，在聊天栏输名字（2–12 字）。</li>
   <li>传送点自动设在脚下；成员 <code class="cmd">/town tp</code> 免费回来。换位置 <code class="cmd">/town setspawn</code>。</li>
@@ -62,6 +67,8 @@
 </ol>
 <div class="callout tip"><p>先建免费的私人领地，地扩到 4,096 格后 <code class="cmd">/town upgrade</code> 补 500 币升小镇，成员和设置都保留。</p></div>
 <figure class="menu-shot"><a href="images/menus/tg_town_main.png"><img src="images/menus/tg_town_main.png" alt="小镇主页（/town）· 名字只是示例" loading="lazy"></a><figcaption>小镇主页（/town）· 名字只是示例</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="加入别人的">加入别人的</h2>
 <ul>
   <li><strong>被邀请</strong>：点聊天栏 [✔ 接受]。</li>
@@ -69,6 +76,8 @@
   <li>当居民只能在<strong>一个</strong>地方；访客可以挂好几个。<code class="cmd">/town leave</code> 退出。</li>
   <li>私人领地的领主也能加入一个小镇当居民，自己的私人领地照旧归自己。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="身份">身份</h2>
 <div class="table-wrap"><table>
 <tr><th>身份</th><th>能做什么</th></tr>
@@ -99,6 +108,8 @@
   <li>村民交易、末影箱、自己的宠物和马、帮工、箱子商店都照常能用。</li>
   <li>老小镇有 7 天过渡期（到 2026-12-11），老居民暂时保留以前的权限。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="子领地">子领地</h2>
 <p>在镇里划给某个居民的一小块地，只有主人和主人信任的人能动。数量上限看<a href="#繁荣度">繁荣度</a>。</p>
 <ul>
@@ -121,6 +132,8 @@
 <tr><td>✨ 一键设成公共仓库</td><td>居民能开箱、外人不行，关掉爆炸 / 刷怪 / 火，进入时提示「📦 公共仓库」</td></tr>
 </table></div>
 <p>把这块分给某个人时，这些公共设置会自动清掉。</p>
+</section>
+<section class="sec">
 <h2 id="小镇规则">⚑ 规则</h2>
 <p>镇长 / 领主改，子领地可以比小镇更严。</p>
 <div class="table-wrap"><table>
@@ -134,22 +147,28 @@
 <tr><td>🕊 飞行</td><td>关</td><td>关 / 只给成员 / 所有人。飞出范围会慢慢落地不摔</td></tr>
 </table></div>
 <figure class="menu-shot"><a href="images/menus/tg_town_flags.png"><img src="images/menus/tg_town_flags.png" alt="⚑ 小镇规则" loading="lazy"></a><figcaption>⚑ 小镇规则</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="个性设置">个性设置</h2>
 <p><code class="cmd">/town settings</code>：简介（60 字）、公告（80 字）、进镇欢迎语（30 字）、把「居民」「访客」改成你们的叫法、开关助理的各项权限。改名 <code class="cmd">/town rename 新名字</code> 要 <strong>300 币</strong>。</p>
+</section>
+<section class="sec">
 <h2 id="繁荣度">🌟 繁荣度</h2>
 <p>小镇才有。<strong>繁荣度 = (居民以上人数 + 镇长) × 50 + 子领地 × 30 + 帮工 × 20（最多 4 个）+ 活跃分</strong>（居民在镇里在线，每 5 分钟 +1，每人每天最多 24）。</p>
-<div class="table-wrap"><table>
-<tr><th>等级</th><th>繁荣度</th><th>子领地上限</th><th>第一次到：镇长得</th><th>第一次到：每个居民得</th></tr>
-<tr><td>Lv1</td><td>0</td><td>3</td><td>—</td><td>—</td></tr>
-<tr><td>Lv2</td><td>300</td><td>5</td><td>300 币 + 樱花晶洞 ×2</td><td>80 币 + 抹茶拿铁</td></tr>
-<tr><td>Lv3</td><td>800</td><td>8</td><td>500 币 + 金星品质肥 ×4</td><td>120 币 + 称号「🌟 小镇之星」</td></tr>
-<tr><td>Lv4</td><td>1,600</td><td>12</td><td>700 币 + 紫晶晶洞 ×2</td><td>160 币 + 樱花晶洞 ×2</td></tr>
-<tr><td>Lv5</td><td>3,000</td><td>不限</td><td>1,000 币 + 称号「🏮 繁荣镇长」+ 石灯笼</td><td>200 币 + 许愿河灯 ×2</td></tr>
-</table></div>
+<div class="table-wrap stack-wrap"><table class="stack">
+<thead><tr><th>等级</th><th>繁荣度</th><th>子领地上限</th><th>第一次到：镇长得</th><th>第一次到：每个居民得</th></tr></thead><tbody>
+<tr><td data-label="等级">Lv1</td><td data-label="繁荣度">0</td><td data-label="子领地上限">3</td><td data-label="第一次到：镇长得">—</td><td data-label="第一次到：每个居民得">—</td></tr>
+<tr><td data-label="等级">Lv2</td><td data-label="繁荣度">300</td><td data-label="子领地上限">5</td><td data-label="第一次到：镇长得">300 币 + 樱花晶洞 ×2</td><td data-label="第一次到：每个居民得">80 币 + 抹茶拿铁</td></tr>
+<tr><td data-label="等级">Lv3</td><td data-label="繁荣度">800</td><td data-label="子领地上限">8</td><td data-label="第一次到：镇长得">500 币 + 金星品质肥 ×4</td><td data-label="第一次到：每个居民得">120 币 + 称号「🌟 小镇之星」</td></tr>
+<tr><td data-label="等级">Lv4</td><td data-label="繁荣度">1,600</td><td data-label="子领地上限">12</td><td data-label="第一次到：镇长得">700 币 + 紫晶晶洞 ×2</td><td data-label="第一次到：每个居民得">160 币 + 樱花晶洞 ×2</td></tr>
+<tr><td data-label="等级">Lv5</td><td data-label="繁荣度">3,000</td><td data-label="子领地上限">不限</td><td data-label="第一次到：镇长得">1,000 币 + 称号「🏮 繁荣镇长」+ 石灯笼</td><td data-label="第一次到：每个居民得">200 币 + 许愿河灯 ×2</td></tr>
+</tbody></table></div>
 <p>奖励在 <code class="cmd">/town rewards</code> 领。Lv2 起传送点周围会飘光。</p>
+</section>
+<section class="sec">
 <h2 id="红包"><img class="px" src="images/items/ui_red_packet.png" alt=""> 小镇 / 公会红包</h2>
 <p><code class="cmd">/hongbao</code>（<code class="cmd">/红包</code>），或在小镇「👥 成员管理」<strong>右键</strong>：</p>
-<ol>
+<ol class="steps">
   <li>选发给哪里：你的小镇、私人领地或<a href="guilds.html">公会</a>。</li>
   <li>填总额（从你的茶屋币扣）、个数（不超过成员数，最多 100 个）。</li>
   <li>选 🎲 拼手气 或 ⚖ 平分，写一句祝福（20 字内），✅ 发出。</li>
@@ -160,15 +179,21 @@
   <li><strong>24 小时没抢完的退回给你</strong>；小镇 / 公会解散了马上退。</li>
   <li><code class="cmd">/hongbao log</code> 看自己发过和抢过的。每人同时最多挂 5 个没抢完的红包，最少发 10 币。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="其他">其他</h2>
 <ul>
-  <li><strong>名字前缀</strong>：居民可以在名字前显示〔小镇名〕，见<a href="guilds.html#名字前缀">公会 · 名字前缀</a>。</li>
+  <li><strong>名字前缀</strong>：居民可以在聊天里名字前显示「小镇名」（和公会会标二选一），见<a href="guilds.html#名字前缀">公会 · 名字前缀</a>。</li>
   <li><strong>公会驻扎</strong>：一个公会可以驻扎在一个小镇，公会成员自动成为居民。</li>
   <li><strong>解散</strong>：<code class="cmd">/town dissolve</code>，成员和子领地清空，<strong>地和建筑还是你的</strong>。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="公开地点">🗺 公开地点 /places</h2>
 <p><code class="cmd">/places</code>（<code class="cmd">/公开地点</code>）：全服对外开放的领地、私人领地、小镇、公会，<strong>左键免费传送</strong>。<br>想上榜：普通领地见<a href="land.html#领地名字与传送点">领地名字与传送点</a>；私人领地 / 小镇打开 🧭 公开传送并设传送点；公会见<a href="guilds.html#公会传送点">公会传送点</a>。</p>
 <figure class="menu-shot"><a href="images/menus/tg_warps_places.png"><img src="images/menus/tg_warps_places.png" alt="🗺 公开地点（/places）" loading="lazy"></a><figcaption>🗺 公开地点（/places）</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="常用指令">常用指令</h2>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
@@ -184,6 +209,8 @@
 <tr><td><code class="cmd">/hongbao</code></td><td>发红包</td></tr>
 <tr><td><code class="cmd">/town leave</code> · <code class="cmd">/town dissolve</code></td><td>退出 · 解散</td></tr>
 </table></div>
+</section>
+<section class="sec">
 <h2 id="常见问题">常见问题</h2>
 <ul>
   <li><strong>能同时在两个小镇吗？</strong> 居民以上只能一个，访客可以多个。</li>
@@ -191,10 +218,11 @@
   <li><strong>子领地被收回，箱子会没吗？</strong> 方块不动，但你没权限开了，先搬走。</li>
   <li><strong>不想陌生人传过来？</strong> ⚑ 规则里关掉 🧭 公开传送。</li>
 </ul>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

@@ -31,18 +31,24 @@
     });
   }
 
-  /* ---- 侧边栏 ---- */
+  /* ---- 侧边栏（按「想做什么」分组） ---- */
   var side = document.getElementById("sidebar");
   if (side) {
-    side.appendChild(el("div", { "class": "nav-title" }, "目 录 · WIKI"));
-    var ul = el("ul");
+    var lastGroup = null, ul = null;
     NAV.forEach(function (p) {
+      if (p.group !== lastGroup) {
+        lastGroup = p.group;
+        side.appendChild(el("div", { "class": "nav-title" }, esc(p.group || "目录")));
+        ul = el("ul");
+        side.appendChild(ul);
+      }
       var li = el("li");
       var a = el("a", { href: p.href, "class": "nav-link", title: p.desc || "" },
         '<img class="px" src="' + p.icon + '" alt="">' + '<span>' + esc(p.title) + "</span>");
       li.appendChild(a);
       if (p.href === here) {
         li.className = "current";
+        a.setAttribute("aria-current", "page");
         if (main) {
           var toc = el("ul", { "class": "toc" });
           main.querySelectorAll("h2").forEach(function (h) {
@@ -55,8 +61,12 @@
       }
       ul.appendChild(li);
     });
-    side.appendChild(ul);
     side.addEventListener("click", function (e) { if (e.target.closest("a")) document.body.classList.remove("nav-open"); });
+    var shade = el("div", { "class": "nav-shade" });
+    document.body.appendChild(shade);
+    shade.addEventListener("click", function () { document.body.classList.remove("nav-open"); });
+    var cur = side.querySelector("li.current");
+    if (cur && cur.scrollIntoView) { try { side.scrollTop = Math.max(0, cur.offsetTop - 80); } catch (e) {} }
   }
   var toggle = document.querySelector(".menu-toggle");
   if (toggle) toggle.addEventListener("click", function () { document.body.classList.toggle("nav-open"); });
@@ -93,7 +103,7 @@
 
   function buildIndex() {
     if (loading) return loading;
-    var cacheKey = "shumc-search-v20";
+    var cacheKey = "shumc-search-v21";
     try {
       var cached = sessionStorage.getItem(cacheKey);
       if (cached) { index = JSON.parse(cached); return (loading = Promise.resolve(index)); }

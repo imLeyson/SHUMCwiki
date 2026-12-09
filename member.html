@@ -32,15 +32,18 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/items/ui_mui_sponsor.png" alt=""><div><h1>茶屋会员</h1><p class="lead">茶友 / 掌柜两档会员：自定义称号、名字颜色、聊天气泡样式、尾迹、更多的家；怎么开通、到期会怎样</p></div></div>
+<header class="page-head"><img class="px" src="images/items/ui_mui_sponsor.png" alt=""><div><h1>茶屋会员</h1><p class="lead">这页讲茶友和掌柜两档会员；你能看清每档有什么、怎么开通、到期会怎样。</p></div></header>
+<section class="sec sec-top">
 <p>会员只给<strong>好看和方便</strong>：不卖茶屋币、不卖物品、不卖药水和加速，也不影响玩法平衡。<br><strong>入口</strong>：手账主菜单最后一行最右边的 🎀 茶屋会员，或 <code class="cmd">/huiyuan</code>（<code class="cmd">/会员</code>）。</p>
+</section>
+<section class="sec">
 <h2 id="两档有什么">两档有什么</h2>
 <div class="table-wrap"><table>
 <tr><th></th><th>🍵 茶友</th><th>🏮 掌柜</th></tr>
@@ -61,14 +64,18 @@
 <figure class="menu-shot"><a href="images/menus/member_home.png"><img src="images/menus/member_home.png" alt="会员中心（掌柜示例）" loading="lazy"></a><figcaption>会员中心（掌柜示例）</figcaption></figure>
 <figure class="menu-shot"><a href="images/menus/member_look.png"><img src="images/menus/member_look.png" alt="我的外观：气泡、花边、尾迹（掌柜示例）" loading="lazy"></a><figcaption>我的外观：气泡、花边、尾迹（掌柜示例）</figcaption></figure>
 </div>
+</section>
+<section class="sec">
 <h2 id="开通">怎么开通 /zanzhu</h2>
-<ol>
+<ol class="steps">
   <li><code class="cmd">/zanzhu</code>（或会员菜单「💝 赞助开通」），选 茶友 / 掌柜 和 月 / 季 / 年。</li>
   <li>你手上会亮出站长的收款码（60 秒后自动收起，手上原来的东西会放回去）。</li>
   <li>付款时<strong>备注写：你的游戏 ID + 买的是什么</strong>（例如「Steve 掌柜月卡」）。</li>
   <li>等站长核对后手动开通，开通了游戏里会通知你（不在线就下次上线说）。</li>
 </ol>
 <div class="callout warn"><p>游戏里不会自动扣钱、也不会自动开通。只认站长本人核对，别相信其他人代开。</p></div>
+</section>
+<section class="sec">
 <h2 id="自定义称号">自定义称号</h2>
 <p>会员菜单「🏷 自定义称号」→ 聊天框输 <code class="cmd">/huiyuan title 文字</code>。</p>
 <ul>
@@ -76,6 +83,8 @@
   <li>提交后要<strong>等站长审核</strong>，通过才扣次数，驳回不扣。</li>
   <li>通过后自动戴上，在 <code class="cmd">/title</code> 里也能换下来。改颜色不用审核。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="聊天气泡开关">聊天气泡开关</h2>
 <p>所有人都有普通白色气泡；会员能换样式。不管是不是会员都能关：</p>
 <div class="table-wrap"><table>
@@ -84,6 +93,8 @@
 <tr><td><code class="cmd">/huiyuan qipao mine off</code> / <code>on</code></td><td>自己不冒 / 冒气泡</td></tr>
 </table></div>
 <p>自己第一人称看不到自己的气泡，菜单里「👀 预览」可以看效果。</p>
+</section>
+<section class="sec">
 <h2 id="续费、升级和到期">续费、升级和到期</h2>
 <ul>
   <li><strong>续费叠加</strong>天数。茶友升掌柜：剩下的茶友天数按价钱折成掌柜天数加上去。</li>
@@ -91,10 +102,11 @@
   <li><strong>到期后</strong>：称号、名字颜色、气泡样式、花边、尾迹先不显示（都帮你存着，续费马上恢复）；免费帽饰自动摘下。</li>
   <li><strong>多出来的家不会删</strong>，但超过 3 个的会锁住（回不去、也不能新建），续费或删到 3 个以内就恢复。</li>
 </ul>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

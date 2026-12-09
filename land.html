@@ -32,25 +32,28 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">租庄园或商铺，或者出城免费圈地；领地规则、传送点、回家、箱子商店</p></div></div>
+<header class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">这页讲在哪安家：租庄园或商铺，或者出城免费圈地；你能把家圈好、设好传送点、开箱子商店。</p></div></header>
+<section class="sec">
 <h2 id="三种安家方式">三种安家方式</h2>
-<div class="table-wrap"><table>
-<tr><th></th><th><img class="px" src="images/art/cottage.png" alt=""> 环城庄园</th><th><img class="px" src="images/art/market.png" alt=""> 商业街商铺</th><th><img class="px" src="images/art/map.png" alt=""> 城外自己圈地</th></tr>
-<tr><td>大小</td><td>31×31，带一栋木屋</td><td>15×15 两层临街店</td><td>想圈多大圈多大</td></tr>
-<tr><td>花费</td><td>30 币 / 7 天</td><td>50 币 / 7 天</td><td>免费（用领地额度）</td></tr>
-<tr><td>数量</td><td>12 块，每人 1 块</td><td>8 间，每人 1 间</td><td>不限</td></tr>
-<tr><td>到期</td><td>不续就收回，可以提前续</td><td>同左</td><td>永久</td></tr>
-<tr><td>指令</td><td><code class="cmd">/dipi</code></td><td><code class="cmd">/playershop</code></td><td>金铲子 / <code class="cmd">/lingdi</code></td></tr>
-<tr><td>能建多高</td><td>到 Y 511</td><td>到 Y 511</td><td>Y −64 ~ 511</td></tr>
-</table></div>
+<div class="table-wrap stack-wrap"><table class="stack">
+<thead><tr><th></th><th><img class="px" src="images/art/cottage.png" alt=""> 环城庄园</th><th><img class="px" src="images/art/market.png" alt=""> 商业街商铺</th><th><img class="px" src="images/art/map.png" alt=""> 城外自己圈地</th></tr></thead><tbody>
+<tr><td data-label="">大小</td><td data-label="环城庄园">31×31，带一栋木屋</td><td data-label="商业街商铺">15×15 两层临街店</td><td data-label="城外自己圈地">想圈多大圈多大</td></tr>
+<tr><td data-label="">花费</td><td data-label="环城庄园">30 币 / 7 天</td><td data-label="商业街商铺">50 币 / 7 天</td><td data-label="城外自己圈地">免费（用领地额度）</td></tr>
+<tr><td data-label="">数量</td><td data-label="环城庄园">12 块，每人 1 块</td><td data-label="商业街商铺">8 间，每人 1 间</td><td data-label="城外自己圈地">不限</td></tr>
+<tr><td data-label="">到期</td><td data-label="环城庄园">不续就收回，可以提前续</td><td data-label="商业街商铺">同左</td><td data-label="城外自己圈地">永久</td></tr>
+<tr><td data-label="">指令</td><td data-label="环城庄园"><code class="cmd">/dipi</code></td><td data-label="商业街商铺"><code class="cmd">/playershop</code></td><td data-label="城外自己圈地">金铲子 / <code class="cmd">/lingdi</code></td></tr>
+<tr><td data-label="">能建多高</td><td data-label="环城庄园">到 Y 511</td><td data-label="商业街商铺">到 Y 511</td><td data-label="城外自己圈地">Y −64 ~ 511</td></tr>
+</tbody></table></div>
 <div class="callout tip"><p><strong>推荐</strong>：从任意城门出去，走到离中心 <strong>116 格外</strong>，用金铲圈地（<code class="cmd">/lingdi</code> 免费领金铲）。不收钱、永久。<strong>别在资源世界盖家</strong>，每周会重置。</p></div>
+</section>
+<section class="sec">
 <h2 id="环城庄园-/dipi">环城庄园 /dipi</h2>
 <p><code class="cmd">/dipi</code>（<code class="cmd">/地皮</code>）打开庄园列表：左键去门口看看，右键租下。</p>
 <div class="table-wrap"><table>
@@ -64,9 +67,13 @@
 </table></div>
 <div class="callout warn"><p>换装修会把这块地上方<strong>一直到天顶</strong>都清空，先把高处的东西收好。退租不动方块。</p></div>
 <figure class="menu-shot"><a href="images/menus/full/home_plots.png"><img src="images/menus/home_plots.png" alt="庄园租赁 H01–H12（/dipi）" loading="lazy"></a><figcaption>庄园租赁 H01–H12（/dipi） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="商业街商铺-/playershop">商业街商铺 /playershop</h2>
 <p>商业大街上 8 间两层店铺，可以改建、开<a href="#箱子商店">箱子商店</a>。用法和庄园一样（<code>rent 01</code> / <code>renew</code> / <code>tp</code> / <code>unrent</code> / <code>trust</code>）；装修 <code class="cmd">/playershop style teashop|blacksmith|florist|empty</code>。</p>
 <figure class="menu-shot"><a href="images/menus/full/shop_plots.png"><img src="images/menus/shop_plots.png" alt="铺位租赁 01–08（/playershop）" loading="lazy"></a><figcaption>铺位租赁 01–08（/playershop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="圈地">城外圈地</h2>
 <p>离中心 116 格外随便建，永不重置。圈了地别人就不能拆你的东西、开你的箱子。</p>
 <div class="table-wrap"><table>
@@ -87,7 +94,7 @@
 </table></div>
 <figure class="menu-shot"><a href="images/menus/full/claim_quick.png"><img src="images/menus/claim_quick.png" alt="一键圈地（/lingdi）" loading="lazy"></a><figcaption>一键圈地（/lingdi） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 <h3 id="圈新地并合并">🧩 合并 / 圈成长方形 /lingdi merge</h3>
-<ol>
+<ol class="steps">
   <li><code class="cmd">/lingdi</code> → 🧩 圈新地并合并，分别站到两个对角点 📌 角点 1 / 2。</li>
   <li>看方案（范围、扣多少额度），可以先 👀 预览。</li>
   <li>点 ✅ 再点 ✔ 确认。</li>
@@ -97,6 +104,8 @@
   <li>碰到别人的领地、主城保护区，或额度不够，就合不了。</li>
   <li>📏 领地菜单里左键 📏 能画出边界和中心点（约 10 秒，只有你看得到）。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="领地名字与传送点">📍 领地名字与传送点</h2>
 <p>免费。站在领地里 <code class="cmd">/lingdi</code> → 📍。</p>
 <div class="table-wrap"><table>
@@ -106,6 +115,8 @@
 <tr><td>🚩 传过去</td><td><code class="cmd">/lingdi warp [名字]</code></td><td>主人和有权限的人</td></tr>
 <tr><td>🚪 对外开放</td><td><code class="cmd">/lingdi public</code></td><td>先起名、设传送点。开了以后谁都能 <code class="cmd">/lingdi visit 名字</code> 或从<a href="towns.html#公开地点">公开地点</a>过来逛（建造开箱照旧要权限）</td></tr>
 </table></div>
+</section>
+<section class="sec">
 <h2 id="领地规则">⚑ 领地规则</h2>
 <p><code class="cmd">/lingdi rules</code>：谁都能看，只有主人能改。左键开关，右键恢复默认。</p>
 <div class="table-wrap"><table>
@@ -118,11 +129,15 @@
 <tr><td>🕊 飞行</td><td>关</td><td>关 / 只给有权限的人 / 所有人。领地里双击空格飞，飞出范围会慢慢落地不摔</td></tr>
 </table></div>
 <p>指令：<code class="cmd">/lingdi flag pvp|mobs|fire|explosions on|off|default</code>、<code class="cmd">/lingdi fly off|trust|all</code>。</p>
+</section>
+<section class="sec">
 <h2 id="和朋友一起住">和朋友一起住</h2>
 <ul>
   <li>领地够 1,024 格可以免费升 🏡 私人领地（8 人）；够 4,096 格花 500 币建 🏘 小镇（不限人）。见<a href="towns.html">私人领地与小镇</a>。</li>
   <li>雇人帮你种地：见<a href="helpers.html">领地帮工</a>。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="家与传送">家与传送</h2>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
@@ -134,8 +149,10 @@
 <tr><td><code class="cmd">/tpa 玩家名</code></td><td>请求传到好友身边，对方 <code class="cmd">/tpaccept</code> 同意</td></tr>
 </table></div>
 <p>手账里的「🏠 回家」也一样，家多了会先让你选。会员到期后，超出 3 个的家会锁住（🔒），续费或删到 3 个以内就恢复。</p>
+</section>
+<section class="sec">
 <h2 id="箱子商店">箱子商店 /cshop</h2>
-<ol>
+<ol class="steps">
   <li>租商铺或庄园。</li>
   <li>放箱子 / 木桶装货。</li>
   <li>准星对着箱子输 <code class="cmd">/cshop 单价</code>（或挂一个第一行写 <code>[商店]</code>、第二行写单价的告示牌）。</li>
@@ -152,10 +169,11 @@
 <tr><td>🧾 收银柜台</td><td>家具馆 1,080 币，顾客在 24 格内右键就能买你的商品</td></tr>
 </table></div>
 <figure class="menu-shot"><a href="images/menus/full/market_dir.png"><img src="images/menus/market_dir.png" alt="全服箱子商店名录（/cshop）" loading="lazy"></a><figcaption>全服箱子商店名录（/cshop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

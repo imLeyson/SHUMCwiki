@@ -32,14 +32,15 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/art/corkboard.png" alt=""><div><h1>常见问题与术语</h1><p class="lead">新手常见问题、本服的叫法、各玩法星级对照、村民动物上限与禁止生电</p></div></div>
+<header class="page-head"><img class="px" src="images/art/corkboard.png" alt=""><div><h1>常见问题与术语</h1><p class="lead">这页回答新人最常问的问题、解释本服的叫法；遇到看不懂的词或卡住了先来这里找。</p></div></header>
+<section class="sec">
 <h2 id="入门">入门</h2>
 <ul>
   <li><strong>菜单打不开 / 从哪开始？</strong> Shift + F、右键手账或 <code class="cmd">/menu</code>。手账丢了进服会自动补。先看<a href="index.html#前-10-分钟">前 10 分钟</a>和<a href="route.html">成长路线</a>。</li>
@@ -47,6 +48,8 @@
   <li><strong>见面礼在哪？</strong> <code class="cmd">/guide</code> 点 🎁，只能领一次。</li>
   <li><strong>怎么回家、回主城、找朋友？</strong> <code class="cmd">/home</code> · <code class="cmd">/spawn</code> · <code class="cmd">/back</code> · <code class="cmd">/tpa 玩家</code>（或聊天栏点他名字）。有好几个家时 <code class="cmd">/home</code> 会先让你选。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="建家与领地">建家与领地</h2>
 <ul>
   <li><strong>在哪盖房子？</strong> 推荐出城走到离中心 116 格外，用金铲圈地（<code class="cmd">/lingdi</code> 免费领），永久免费。也可以租庄园或商铺，见<a href="land.html">领地与家</a>。</li>
@@ -61,6 +64,8 @@
   <li><strong>原版的绊线陷阱不好使了？</strong> 是的，现在绊线不能当机关用。</li>
   <li><strong>帮工下线也干活吗？</strong> 不干。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="战斗与死亡">战斗与死亡</h2>
 <ul>
   <li><strong>死了怎么办？</strong> 全服<strong>死亡不掉落</strong>。点聊天栏 <code>[↩ 回到死亡地点]</code> 或 <code class="cmd">/back</code>。</li>
@@ -69,6 +74,8 @@
   <li><strong>小游戏会丢东西吗？</strong> 不会，进场存档、离场原样还给你。</li>
   <li><strong><code class="cmd">/公会</code> 打开的不是冒险公会？</strong> <code class="cmd">/公会</code> 是玩家<a href="guilds.html">公会</a>；冒险公会是 <code class="cmd">/adventure</code>。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="赚钱">赚钱</h2>
 <ul>
   <li><strong>同样的东西越卖越便宜？</strong> 每类每天 1 万内全价，之后七成、2 万以上四成；同一种前 64 个全价。0 点重置，见<a href="economy.html#出货额度">出货额度</a>。</li>
@@ -78,6 +85,8 @@
   <li><strong>怎么发红包？</strong> <code class="cmd">/hongbao 100 5 新年快乐</code>：100 币分 5 份。给小镇 / 公会发：<code class="cmd">/hongbao</code>。</li>
   <li><strong>活动什么时候有？</strong> 钓鱼大赛每天 13:00、20:30；疯狂星期四每周四；庆典每季一场 21:00–22:00；流星雨晚上随机。都会全服播报。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="做菜与酿酒">做菜与酿酒</h2>
 <ul>
   <li><strong><code class="cmd">/brew</code> 打开了但不能开火？</strong> 现在<strong>只能在家具上开火</strong>：摆一块 🍶 茶屋酿造台（第一块 <code class="cmd">/brew tai</code> 免费），或用发酵木桶 / 烘焙石窑 / 铁壶炭炉。原版木桶、营火不行了。<code class="cmd">/brew</code> 只能收以前做好的东西。</li>
@@ -85,6 +94,8 @@
   <li><strong>酿造台收不回来？</strong> 台上还有在做的菜或在陈酿的酒，等做好再收；做好的会先自动收进背包。</li>
   <li><strong>喝酒晃得难受？</strong> 灶台顶上 🍶 按钮关掉醉意，酒的增益照常。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="专精与农耕">专精与农耕</h2>
 <ul>
   <li><strong>选错专精能换吗？</strong> 第一次选完 24 小时内免费改 1 次；之后每次隔 7 天，或用 3,000 币的<a href="jobs.html#转职卡">转职卡</a>。</li>
@@ -93,18 +104,33 @@
   <li><strong>晨露茶芽太多了？</strong> 能卖（8 币一个，每天 64 个）、做晨露绿茶 / 茶芽清酒、4 个换 1 份金星品质肥。</li>
   <li><strong>巨型作物怎么少了？</strong> 每人每天最多 60 个，当天收得特别多以后会变少。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="连锁挖矿与饰品">连锁挖矿与饰品</h2>
 <ul>
   <li><strong>连锁挖矿没反应？</strong> 要按住 Shift + 镐 / 斧，矿 / 原木得是天然的。挖下来的东西都堆在第一块那里。</li>
   <li><strong>饰品升星花多少？</strong> ★1 精铁锭 + 80 币、★2 秘银锭 + 160 币、★3 紫晶核 + 280 币，必定成功，见<a href="crafts.html#饰品升星">饰品升星</a>。</li>
   <li><strong>星渊里磁铁、磐石变弱了？</strong> 星渊里饰品升星效果不算，出来就恢复。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="外观">外观</h2>
 <ul>
   <li><strong>盔甲太丑能藏吗？</strong> <code class="cmd">/hidearmor</code>，护甲照样有效。</li>
   <li><strong>背饰怎么领？</strong> <code class="cmd">/yichu back</code> 免费二选一（每人一次）；另一副 <code class="cmd">/pool shop</code> 350 福气。</li>
-  <li><strong>衣橱打开变成人偶了？</strong> 现在 <code class="cmd">/yichu</code> 是试衣间，在天上、坐着、游泳时会自动用老菜单。</li>
+  <li><strong>衣橱打开变成人偶了？</strong> 现在 <code class="cmd">/yichu</code> 就是试衣间，所有装扮都在这里。在天上、坐着、游泳时打不开，落地站好、对着空地再开。</li>
+  <li><strong>光环 / 拖尾去哪开？</strong> <code class="cmd">/yichu</code> 衣橱的 ✨ 特效页。</li>
+  <li><strong>武器皮肤怎么用？</strong> <code class="cmd">/yichu</code> 衣橱 ⚔ 武器页装备一次，之后拿什么武器都显示。</li>
 </ul>
+</section>
+<section class="sec">
+<h2 id="乐器">乐器</h2>
+<ul>
+  <li><strong>乐器在哪买？</strong> <code class="cmd">/yueqi</code> 或杂货铺「🎈 野外玩具」→ 🎵 乐器行：🎸 木吉他 3,000 币、🪕 小竖琴 5,000 币。</li>
+  <li><strong>怎么弹？</strong> 拿着右键开始，数字键 1–9 弹，Shift + 右键收起，见<a href="toys.html#乐器">野外玩具 · 乐器</a>。</li>
+</ul>
+</section>
+<section class="sec">
 <h2 id="术语表">术语表</h2>
 <div class="table-wrap"><table>
 <tr><th>名词</th><th>意思</th></tr>
@@ -145,16 +171,20 @@
 <tr><td>箱子商店</td><td>玩家自己摆的箱子摊位，<code class="cmd">/cshop</code> 开店和逛全服名录。</td></tr>
 <tr><td>委托 / 求购</td><td><code class="cmd">/quest</code> 是每天 8 项个人委托；<code class="cmd">/order</code> 委托板是 NPC 收购和玩家之间的求购。</td></tr>
 </table></div>
+</section>
+<section class="sec">
 <h2 id="星级对照">星级对照</h2>
-<div class="table-wrap"><table>
-<tr><th>玩法</th><th>1 星</th><th>2 星</th><th>3 星</th><th>4 星（最高）</th></tr>
-<tr><td><img class="px" src="images/items/crop_strawberry.png" alt="">农耕作物</td><td>★ 普通 ×1.0</td><td>★★ 银星 ×1.25</td><td>★★★ 金星 ×1.55</td><td>👑 珍品 ×2.0</td></tr>
-<tr><td><img class="px" src="images/items/fish_koi.png" alt="">鱼</td><td>★ 普通（底价 6 币）</td><td>★★ 银星（14 币）</td><td>★★★ 金星（32 币）</td><td>👑 鱼王（90 币）</td></tr>
-<tr><td><img class="px" src="images/items/sakura_oolong.png" alt="">工坊成品</td><td>★ 凡品 ×1.0</td><td>★★ 醇香 ×1.35</td><td>★★★ 珍藏 ×1.9</td><td>👑 大师特调 ×2.8</td></tr>
-<tr><td><img class="px" src="images/items/feast_royal_banquet.png" alt="">宴席大餐</td><td>普通</td><td>秘制（食材平均 2.5★）</td><td>御膳（食材平均 3.5★）</td><td>—</td></tr>
-<tr><td><img class="px" src="images/items/galaxy_sword.png" alt="">锻造装备</td><td>★0–★5 必定成功</td><td>每星攻击 +1、护甲 +0.8</td><td>★6–★10 星辉觉醒（失败不掉星）</td><td>饰品最高 ★3</td></tr>
-</table></div>
+<div class="table-wrap stack-wrap"><table class="stack">
+<thead><tr><th>玩法</th><th>1 星</th><th>2 星</th><th>3 星</th><th>4 星（最高）</th></tr></thead><tbody>
+<tr><td data-label="玩法"><img class="px" src="images/items/crop_strawberry.png" alt="">农耕作物</td><td data-label="1 星">★ 普通 ×1.0</td><td data-label="2 星">★★ 银星 ×1.25</td><td data-label="3 星">★★★ 金星 ×1.55</td><td data-label="4 星（最高）">👑 珍品 ×2.0</td></tr>
+<tr><td data-label="玩法"><img class="px" src="images/items/fish_koi.png" alt="">鱼</td><td data-label="1 星">★ 普通（底价 6 币）</td><td data-label="2 星">★★ 银星（14 币）</td><td data-label="3 星">★★★ 金星（32 币）</td><td data-label="4 星（最高）">👑 鱼王（90 币）</td></tr>
+<tr><td data-label="玩法"><img class="px" src="images/items/sakura_oolong.png" alt="">工坊成品</td><td data-label="1 星">★ 凡品 ×1.0</td><td data-label="2 星">★★ 醇香 ×1.35</td><td data-label="3 星">★★★ 珍藏 ×1.9</td><td data-label="4 星（最高）">👑 大师特调 ×2.8</td></tr>
+<tr><td data-label="玩法"><img class="px" src="images/items/feast_royal_banquet.png" alt="">宴席大餐</td><td data-label="1 星">普通</td><td data-label="2 星">秘制（食材平均 2.5★）</td><td data-label="3 星">御膳（食材平均 3.5★）</td><td data-label="4 星（最高）">—</td></tr>
+<tr><td data-label="玩法"><img class="px" src="images/items/galaxy_sword.png" alt="">锻造装备</td><td data-label="1 星">★0–★5 必定成功</td><td data-label="2 星">每星攻击 +1、护甲 +0.8</td><td data-label="3 星">★6–★10 星辉觉醒（失败不掉星）</td><td data-label="4 星（最高）">饰品最高 ★3</td></tr>
+</tbody></table></div>
 <p>鱼价还要乘尺寸；牧场品、昆虫也分 1–4 星；🌕 巨型作物卖价 ×3。</p>
+</section>
+<section class="sec">
 <h2 id="村民动物上限与禁止生电">村民动物上限与禁止生电</h2>
 <p>为了全服不卡：</p>
 <div class="table-wrap"><table>
@@ -170,12 +200,15 @@
 <tr><td>✅ 普通机器能用</td><td>侦测器甘蔗机、竹子机、海带机、西瓜南瓜机、仙人掌机、漏斗熔炉、物品分类机、活塞门、慢速中继器时钟都照常工作；刷怪塔、刷铁机照旧不行（想刷怪去<a href="arena.html">刷怪场</a>）</td></tr>
 <tr><td>不管的世界</td><td>小游戏、新手教程、星渊</td></tr>
 </table></div>
+</section>
+<section class="sec">
 <h2 id="还有问题？">还有问题？</h2>
 <p>按 / 键搜索，或在 QQ 群 666974391 问。</p>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

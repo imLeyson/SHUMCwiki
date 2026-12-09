@@ -32,19 +32,22 @@
   </a>
   <div class="search-wrap">
     <img class="search-icon px" src="images/art/journal.png" alt="">
-    <input id="search" type="search" placeholder="搜索玩法、指令、物品…（按 / 聚焦）" autocomplete="off" aria-label="站内搜索">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
     <div id="search-results" class="search-results" role="listbox"></div>
   </div>
 </header>
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<div class="page-head"><img class="px" src="images/items/ui_game_prophunt.png" alt=""><div><h1>茶屋桌游</h1><p class="lead">摆一张桌子就能和朋友玩：斗地主（可押茶屋币）、UNO、狼人杀圆桌（6–12 人面对面）</p></div></div>
+<header class="page-head"><img class="px" src="images/items/wolf/wolf.png" alt=""><div><h1>茶屋桌游</h1><p class="lead">这页讲斗地主、UNO 和狼人杀圆桌；摆一张桌子，你就能和朋友坐下开一局。</p></div></header>
+<section class="sec sec-top">
 <p>三种桌游都是<a href="furniture.html#家具联动玩法">家具</a>，在家具馆「🐭 鼠鼠茶屋」页买，摆在自己领地里，朋友过来坐下就能开。<strong>坐着的时候看着东西点一下就是操作</strong>，不用开菜单。</p>
 <figure class="menu-shot wide"><a href="images/models/furniture/werewolf_scene.webp"><img src="images/models/furniture/werewolf_scene.webp" alt="🐺 狼人杀圆桌，12 人围坐（模型渲染图）" loading="lazy"></a><figcaption>🐺 狼人杀圆桌，12 人围坐（模型渲染图）</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="斗地主">🃏 斗地主</h2>
 <p><strong>🃏 茶屋斗地主牌桌</strong>：1,200 币，1×1，3 个座位。</p>
-<ol>
+<ol class="steps">
   <li>右键牌桌坐下，三人坐齐开局。第一个坐下的是<strong>房主</strong>，可以选底分。</li>
   <li>标准 54 张：叫地主 / 抢地主，所有牌型都有，炸弹、王炸、春天、反春都翻倍。</li>
   <li>叫地主 15 秒、每手 30 秒；连续超时 2 次或中途走人就变「托管」（电脑帮你出，不主动炸）。</li>
@@ -61,29 +64,38 @@
 <tr><td>防小号</td><td>同一个网络的人不能坐同一张押币桌</td></tr>
 </table></div>
 <p>关服、崩服时冻结的币会原数退回。</p>
+</section>
+<section class="sec">
 <h2 id="UNO">🟥 UNO</h2>
 <p><strong>🟥 茶屋 UNO 牌桌</strong>：900 币，2×1，2–6 人，<strong>只娱乐不押币</strong>。</p>
 <ul>
   <li>108 张：跳过、反转、+2、变色、+4（先选颜色）。摸了牌能出就能马上出。</li>
-  <li>剩 1 张要喊 UNO，没喊被别人「抓」到罚摸 2 张。超时自动摸 1 张。</li>
+  <li>出到只剩 1 张时<strong>自动喊 UNO</strong>（全桌都看得到），不用自己按。超时自动摸 1 张。</li>
+  <li>等人时房主按 <strong>F</strong> 就能开局。</li>
   <li>一局结束 8 秒后回到等人。</li>
 </ul>
 <figure class="menu-shot"><a href="images/models/furniture/cards_tables.webp"><img src="images/models/furniture/cards_tables.webp" alt="斗地主牌桌（左）和 UNO 牌桌（右）" loading="lazy"></a><figcaption>斗地主牌桌（左）和 UNO 牌桌（右）</figcaption></figure>
+</section>
+<section class="sec">
 <h2 id="打牌操作">打牌怎么操作（第一人称）</h2>
-<p>坐下后，你的手牌会排在眼前（<strong>只有你自己看得到</strong>），桌子中间显示上一手 / 弃牌堆，每个人头顶写着剩几张、在想什么。</p>
+<p>坐下后，你的手牌会排在眼前（<strong>只有你自己看得到</strong>），桌子中间显示上一手 / 弃牌堆。<strong>谁剩几张、轮到谁、还剩几秒都在屏幕上方的 Boss 栏</strong>，桌子上不再飘一堆字（路过围观的人只看到一行「斗地主进行中」这类小字）。</p>
 <div class="table-wrap"><table>
 <tr><th>想做什么</th><th>怎么做</th></tr>
 <tr><td>选牌 / 出一张</td><td>看着那张牌点一下（左右键都行）</td></tr>
-<tr><td>叫地主、不要、出牌、UNO!、抓人</td><td>看着手牌上方的小按钮点一下</td></tr>
+<tr><td>叫地主、抢地主、不要、出牌</td><td>看着手牌上方的按钮点一下（按钮比以前大，稍微瞄偏一点也点得到）</td></tr>
 <tr><td>UNO 摸牌</td><td>看着桌上的摸牌堆点一下</td></tr>
 <tr><td>不想瞄准</td><td><strong>滚轮</strong>挪光标，没看着东西时点一下 = 操作光标那张；<strong>F</strong> = 斗地主出牌 / 叫地主，UNO 摸牌</td></tr>
+<tr><td>不知道出什么</td><td>斗地主没选牌就点「出牌」或按 F：先帮你选好一手能出的，<strong>再按一次才出</strong></td></tr>
 <tr><td>起身</td><td>Shift</td></tr>
 </table></div>
-<p>能出的牌会亮、出不了的变暗。轮到你时屏幕上方变绿并倒计时。</p>
+<p>能出的牌会亮、出不了的变暗。轮到你时屏幕上方变绿并倒计时；压不过上家时只剩一个「要不起」按钮。</p>
 <ul>
+  <li>牌桌摆在<strong>禁止 PVP 的地方也能正常出牌</strong>；坐着的人互相点到也不会受伤。</li>
   <li>还是想用菜单：<code class="cmd">/cards</code> 打开手牌菜单；<code class="cmd">/cards view menu</code> 以后坐下直接弹菜单，<code class="cmd">/cards view fp</code> 换回来；<code class="cmd">/cards help</code> 再看说明。</li>
   <li><code class="cmd">/cards leave</code> 起身。有人坐着时牌桌收不回。</li>
 </ul>
+</section>
+<section class="sec">
 <h2 id="狼人杀">🐺 狼人杀圆桌</h2>
 <p><strong>🐺 茶屋狼人杀圆桌</strong>：1,600 币，2×2，<strong>6–12 人</strong>围着坐、面对面玩，不押币。</p>
 <div class="item-grid">
@@ -98,18 +110,19 @@
 <div class="table-wrap"><table>
 <tr><th>操作</th><th>效果</th></tr>
 <tr><td>右键圆桌 / 看着空座位点一下</td><td>坐下（面朝桌心）</td></tr>
-<tr><td>房主看着桌心人数牌 右键 / 左键</td><td>人数 +1 / −1（6–12）</td></tr>
-<tr><td>房主点「🧪 女巫 / 🏹 猎人 / 🛡 守卫」</td><td>开关这张牌</td></tr>
-<tr><td>房主点「▶ 开局」</td><td>坐满就开；坐了 6 人以上也能按现有人数开</td></tr>
-<tr><td>桌主点「📢 招募」</td><td>每 60 秒全服公告「还差几人 [点击加入]」</td></tr>
+<tr><td>点桌心「⚙ 房间」（或 <code class="cmd">/lrs menu</code>）</td><td>打开<strong>房间菜单</strong>，所有设置都在这里点</td></tr>
+<tr><td>房间菜单里点人数</td><td>左键 +1 / 右键 −1（6–12 人）</td></tr>
+<tr><td>房间菜单里点「🧪 女巫 / 🏹 猎人 / 🛡 守卫」</td><td>开关这张牌</td></tr>
+<tr><td>房间菜单里点「▶ 开局」</td><td>坐满就开；坐了 6 人以上也能按现有人数开</td></tr>
+<tr><td>房间菜单里点「📢 招募」</td><td>每 60 秒全服公告「还差几人 [点击加入]」</td></tr>
 <tr><td>Shift</td><td>没开局时起身</td></tr>
 </table></div>
-<div class="table-wrap"><table>
-<tr><th>人数</th><th>6–7 人</th><th>8–9 人</th><th>10–11 人</th><th>12 人</th></tr>
-<tr><td>默认板子</td><td>2 狼 + 预言家 + 女巫（7 人加猎人）+ 村民</td><td>3 狼 + 预女猎 + 村民</td><td>3 狼 + 预女猎守 + 村民</td><td>4 狼 + 预女猎守 + 4 村民</td></tr>
-</table></div>
+<div class="table-wrap stack-wrap"><table class="stack">
+<thead><tr><th>人数</th><th>6–7 人</th><th>8–9 人</th><th>10–11 人</th><th>12 人</th></tr></thead><tbody>
+<tr><td data-label="人数">默认板子</td><td data-label="6–7 人">2 狼 + 预言家 + 女巫（7 人加猎人）+ 村民</td><td data-label="8–9 人">3 狼 + 预女猎 + 村民</td><td data-label="10–11 人">3 狼 + 预女猎守 + 村民</td><td data-label="12 人">4 狼 + 预女猎守 + 4 村民</td></tr>
+</tbody></table></div>
 <h3 id="一局怎么走">一局怎么走</h3>
-<ol>
+<ol class="steps">
   <li><strong>发身份</strong>：桌边有一张只有你看得到的身份牌；狼人会知道队友是谁。</li>
   <li><strong>天黑</strong>：屏幕变成深夜，不用行动的人闭眼。狼人、预言家、守卫<strong>看着要选的人点一下</strong>。</li>
   <li><strong>女巫</strong>：知道今晚谁倒下，右键那个人 = 救，左键别人 = 毒。</li>
@@ -118,7 +131,7 @@
   <li><strong>投票</strong>：看着要投出去的人点一下（点自己 = 弃票），头顶实时显示票数。平票的人上 PK 台再投一次，再平就是平安日。</li>
   <li><strong>结束</strong>：狼全出局 = 好人赢；神职全出局或村民全出局，或狼 ≥ 好人 = 狼赢。最后亮牌，12 秒后回大厅。</li>
 </ol>
-<p>屏幕上方会显示现在是什么阶段、还剩几秒、还活几个人；剩 5 秒会提醒。</p>
+<p>屏幕上方会显示现在是什么阶段、还剩几秒、还活几个人；剩 5 秒会提醒。每个人头顶只写<strong>几号</strong>和状态，不写名字。</p>
 <h3 id="规矩">规矩</h3>
 <ul>
   <li>夜里活人不能说话，狼人只能和狼队友说；出局的人说话活人看不到。对局中不能私聊。</li>
@@ -131,16 +144,17 @@
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>作用</th></tr>
 <tr><td><code class="cmd">/lrs</code>（<code class="cmd">/狼人杀</code>）</td><td>对局中看自己身份和局势；不在桌边时看玩法说明</td></tr>
-<tr><td><code class="cmd">/lrs menu</code></td><td>用聊天按钮选人（备用）</td></tr>
+<tr><td><code class="cmd">/lrs menu</code></td><td>没开局时打开房间菜单；对局中用聊天按钮选人（备用）</td></tr>
 <tr><td><code class="cmd">/lrs go 桌号</code></td><td>去正在招募的桌子（公告里点一下就行）</td></tr>
 <tr><td><code class="cmd">/lrs ad off</code> / <code>on</code></td><td>不看 / 恢复招募公告</td></tr>
 <tr><td><code class="cmd">/lrs leave</code></td><td>离桌</td></tr>
 <tr><td><code class="cmd">/lrs help</code></td><td>新手说明</td></tr>
 </table></div>
+</section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.104 / CozyAbyss 0.11.19 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
