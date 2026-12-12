@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>经济 · 茶屋币 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="茶屋币怎么赚、怎么花；出货额度和每天的上限；杂货铺、建材百货（含 🌊 海洋）、称号">
+<meta name="description" content="茶屋币怎么赚、怎么花；出货额度和每天的上限；杂货铺、建材百货（含 🌊 海洋、花、朱砂硫磺）、商店货标记、称号分类翻页">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="经济 · 茶屋币 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="茶屋币怎么赚、怎么花；出货额度和每天的上限；杂货铺、建材百货（含 🌊 海洋）、称号">
+<meta property="og:description" content="茶屋币怎么赚、怎么花；出货额度和每天的上限；杂货铺、建材百货（含 🌊 海洋、花、朱砂硫磺）、商店货标记、称号分类翻页">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/economy.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -49,7 +49,7 @@
 <tr><td><code class="cmd">/quest</code> 每日委托</td><td>每天 8 项，每项 80–120 币 + 补给，全领完再开全勤礼盒</td></tr>
 <tr><td>🍱 <a href="cozylife.html#茶屋订单">茶屋订单</a></td><td><code class="cmd">/order tea</code>，每天 3 单交东西拿钱</td></tr>
 <tr><td><code class="cmd">/order</code> 委托板</td><td>NPC 每天收购 + 玩家互相挂的求购</td></tr>
-<tr><td><img class="px" src="images/items/mochi_coin.png" alt=""> <code class="cmd">/qiandao</code> 签到</td><td>每天 50 币，每满 7 天再给 100 币</td></tr>
+<tr><td><img class="px" src="images/items/mochi_coin.png" alt=""> <code class="cmd">/qiandao</code> 签到</td><td>每天 50 币，每满 7 天再给 100 币；<a href="signin.html">每月签到日历</a>累计 3 / 7 / 14 / 21 / 28 天另发大礼</td></tr>
 <tr><td>钓鱼、冒险、晶洞</td><td>图鉴里程碑、钓鱼大赛、<a href="adventure.html">冒险公会</a>悬赏、晶洞敲出 15–140 币</td></tr>
 <tr><td>开店</td><td>用 <code class="cmd">/cshop</code> 开<a href="land.html#箱子商店">箱子商店</a>卖给别人</td></tr>
 </table></div>
@@ -60,6 +60,7 @@
 <ul>
   <li><strong>今日热卖</strong>：每天一样东西涨价（鲜鱼日星级鱼 ×1.5，或某种原版作物翻倍），上线会提示。</li>
   <li>「💰 财运大吉」+12%，秋季庆典期间 +10%。专精、天赋等个人加成合计最多 +35%。</li>
+  <li>📊 卖完多一行「今天：…」：农产还能全价卖多少币；鱼、牧场、虫、工坊成品各已卖多少、再卖多少开始 7 折。照着它换着卖最划算。</li>
 </ul>
 <h3 id="出货额度">出货额度：换着卖最划算</h3>
 <p>鱼、作物、牧场、昆虫、冒险<strong>各自</strong>算额度，一类卖多了会打折：</p>
@@ -91,6 +92,21 @@
   <li>第 6 行按钮：⤵ 把背包里的物产全放进来 · 📋 预估 · 💰 出货（按 <code class="cmd">/sell</code> 的规则卖，钱给箱主）。</li>
   <li>箱子上方的字<strong>只有箱主看得到</strong>：现在能卖多少钱、今天作物离 6.5 万 / 10 万还差多少。</li>
   <li>只有箱主能开。箱里有东西时收不回来，先清空。</li>
+</ul>
+</section>
+<section class="sec">
+<h2 id="商店货">🏪 商店货标记</h2>
+<p>从系统商店买的这几样东西，说明里多一行灰字「🏪 商店货 · 订单板 / 出货 / 茶屋订单不收」：</p>
+<div class="table-wrap"><table>
+<tr><th>哪里买的</th><th>带标记的东西</th></tr>
+<tr><td>铁匠铺 / 渔具行 / 花店 / 烘焙坊</td><td>铁锭、煤炭、甜浆果、生鳕鱼、胡萝卜、蜂蜜瓶</td></tr>
+<tr><td>建材百货</td><td>铁块</td></tr>
+</table></div>
+<ul>
+  <li><strong>不收</strong>：委托板上的茶屋 NPC 收购、<code class="cmd">/sell</code> 和出货箱、茶屋订单 / 合作订单 / 小镇公会订单的原版材料、公会周任务。防止「商店买进、系统卖出」倒卖。</li>
+  <li><strong>照常能用</strong>：合成、锻造、灶台做菜、种地、喂宠物、钓鱼当饵、交<a href="social.html#社区献祭">收集包</a>、玩家之间的委托和摆摊。</li>
+  <li>用带标记的材料合成出来的东西也带标记（铁锭和铁粒互换、铁块拆锭都洗不掉）；带标记的锭 / 煤 / 蜂蜜压不成块。</li>
+  <li>自己挖的、种的、钓的，还有这次更新前买的，都没有标记，照常收。商店货和没标记的同种东西不叠在一格。</li>
 </ul>
 </section>
 <section class="sec">
@@ -161,7 +177,7 @@
 </section>
 <section class="sec">
 <h2 id="建材百货">建材百货</h2>
-<p><code class="cmd">/npcshop building</code>（或商业街 → 建材百货）：<strong>615 种</strong>建材，分 🌳 木材、🪨 石材、🧱 砖块、🏛 砂岩与石英、🟠 铜饰、🎨 彩色与玻璃（陶瓦、混凝土、羊毛、玻璃、染料）、🏮 灯具、🌿 庭院与室内、🌊 海洋 9 类。带「▸」的点进去挑颜色。</p>
+<p><code class="cmd">/npcshop building</code>（或商业街 → 建材百货）：<strong>600 多种</strong>建材，分 🌳 木材、🪨 石材、🧱 砖块、🏛 砂岩与石英、🟠 铜饰、🎨 彩色与玻璃（陶瓦、混凝土、羊毛、玻璃、染料）、🏮 灯具、🌿 庭院与室内、🌊 海洋 9 类。带「▸」的点进去挑颜色。</p>
 <ul>
   <li>左键买 1 份，右键 8 份，Shift+左键买满今天的额度。只卖不收，<strong>每人每天每种 64 份</strong>。</li>
   <li>例：去皮橡木原木 ×64 = 128 币。</li>
@@ -175,6 +191,19 @@
 <tr><td>🏮 末地烛</td><td>16 根</td><td>128 币</td></tr>
 <tr><td>❄ 雪层 / 🧊 冰 / 浮冰 / 蓝冰</td><td>64 / 32 / 32 / 16 个</td><td>40 / 96 / 128 / 160 币</td></tr>
 </table></div>
+<h3 id="新上架建材">🆕 12-12 新上架</h3>
+<div class="table-wrap"><table>
+<tr><th>商品（在哪一页）</th><th>一份</th><th>价格</th></tr>
+<tr><td>🌸 花（🌿 庭院与室内 → 花 ▸）：蒲公英、虞美人、兰花、郁金香 4 色、矢车菊、铃兰、粉红色花簇、野花簇等 14 种小花</td><td>16 株</td><td>48 币</td></tr>
+<tr><td>🌸 稀有花：火把花、瓶子草、张开 / 闭合的眼眸花、仙人掌花</td><td>8 株</td><td>96 币</td></tr>
+<tr><td>🌸 两格高的花：向日葵、丁香、玫瑰丛、牡丹</td><td>8 株</td><td>64 币</td></tr>
+<tr><td>⬜ 铁块（🟠 铜饰页）</td><td>4 块</td><td>480 币（每人每天最多 2 份）；铁锭去铁匠铺买</td></tr>
+<tr><td>🟥 朱砂 / 🟨 硫磺（🪨 石材页，各 13 种）：本体 · 磨制 · 砖</td><td>64 个</td><td>96 · 160 · 176 币（台阶减半、楼梯 ×1.5、墙同价）</td></tr>
+<tr><td>🟥 雕纹朱砂 / 🟨 雕纹硫磺</td><td>64 个</td><td>200 币</td></tr>
+<tr><td>🛗 <a href="building.html#电梯">茶屋电梯</a>（🌿 庭院与室内 → 🪜 梯子 · 电梯 · 建筑棒 ▸，16 色）</td><td>2 块</td><td>160 币</td></tr>
+<tr><td>🪄 <a href="building.html#建筑棒">茶屋建筑棒</a>（同上）</td><td>1 根</td><td>1,200 币（每天最多买 1 根）</td></tr>
+</table></div>
+<p>凋零玫瑰不卖。朱砂 / 硫磺是原版新石材，只卖不收。</p>
 <p>玩家放的树叶不会凋落。</p>
 <h3 id="海洋建材">🌊 海洋</h3>
 <p>建材百货第一行最后一格，或直接 <code class="cmd">/npcshop ocean</code>。海晶石一族也挪到了这里（价格没变）。</p>
@@ -195,7 +224,12 @@
 </section>
 <section class="sec">
 <h2 id="称号">称号 /title</h2>
-<p><code class="cmd">/title</code> 打开「我的称号」，点一下戴上（聊天和 Tab 里显示）。右下「🏷 获取更多称号」可以买：</p>
+<p><code class="cmd">/title</code> 打开「我的称号」，点一下戴上（聊天和 Tab 里显示）。称号多了也好找：</p>
+<ul>
+  <li>顶上 5 个分类签：<strong>全部 / 茶屋 / 玩法活动 / 秘境锻造 / 专属</strong>，签上写着个数。</li>
+  <li>一页 21 个，<strong>正戴着的排最前</strong>；底下 ◀ 上一页 · 返回 · 获取更多称号 · 下一页 ▶。</li>
+</ul>
+<p>「🏷 获取更多称号」可以买：</p>
 <div class="table-wrap"><table>
 <tr><th>称号</th><th>价格</th></tr>
 <tr><td>🌸 樱花茶客</td><td>免费</td></tr>
@@ -211,7 +245,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.122b / CozyAbyss 0.12.3 / CozyFish 1.5.14 / CozyGames 0.2.0 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

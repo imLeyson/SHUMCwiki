@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>领地与家 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="租庄园或商铺，或者出城免费圈地；领地规则、传送点、回家、箱子商店">
+<meta name="description" content="租庄园或商铺，或者出城免费圈地；领地规则、传送点、回家、箱子商店（会员额度）、只能收菜名单">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="领地与家 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="租庄园或商铺，或者出城免费圈地；领地规则、传送点、回家、箱子商店">
+<meta property="og:description" content="租庄园或商铺，或者出城免费圈地；领地规则、传送点、回家、箱子商店（会员额度）、只能收菜名单">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/land.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -136,6 +136,19 @@
   <li>领地够 1,024 格可以免费升 🏡 私人领地（8 人）；够 4,096 格花 500 币建 🏘 小镇（不限人）。见<a href="towns.html">私人领地与小镇</a>。</li>
   <li>雇人帮你种地：见<a href="helpers.html">领地帮工</a>。</li>
 </ul>
+<h3 id="只能收菜"><img class="px" src="images/items/ui_claim_harvest.png" alt=""> 🌾 只能收菜名单</h3>
+<p>想让朋友帮你收菜、又不想给他建造权限：</p>
+<div class="table-wrap"><table>
+<tr><th>指令</th><th>作用</th></tr>
+<tr><td><code class="cmd">/lingdi harvest 玩家</code></td><td>加进名单</td></tr>
+<tr><td><code class="cmd">/lingdi harvest remove 玩家</code></td><td>移出名单</td></tr>
+<tr><td><code class="cmd">/lingdi harvest</code></td><td>看名单</td></tr>
+</table></div>
+<ul>
+  <li>站在自己领地里 = 只管这一块；站在野外 = 管你名下全部领地。也能在「好友领地权限」菜单里点 🌾 切到收菜模式，再点头像。</li>
+  <li>名单里的人只能收<strong>成熟</strong>的作物（右键或敲掉都行，自动补种），<strong>收成归收菜的人</strong>。放 / 拆方块、开箱子、碰动物照样不行。</li>
+  <li>领地转给别人后，原来的名单不再生效。</li>
+</ul>
 </section>
 <section class="sec">
 <h2 id="家与传送">家与传送</h2>
@@ -160,7 +173,7 @@
 <div class="table-wrap"><table>
 <tr><th>项目</th><th>规则</th></tr>
 <tr><td>单价</td><td>1–100,000 币</td></tr>
-<tr><td>数量</td><td>每人最多 16 个</td></tr>
+<tr><td>数量</td><td>卖 + 收购合计：普通 <strong>16 个</strong> · 🍵 茶友 <strong>24 个</strong> · 🏮 掌柜 <strong>32 个</strong>（见<a href="member.html">茶屋会员</a>）。开店成功会提示「已开 N / 上限」。会员到期<strong>店不会拆</strong>，照常营业、补货、改价，只是超过 16 个时不能再开新的</td></tr>
 <tr><td>顾客怎么买</td><td>右键箱子 / 告示牌：左边买 1 件；右边左键买一组、右键买 8 件</td></tr>
 <tr><td>📥 收购店</td><td>拿着样品对着箱子 <code class="cmd">/cshop buy 单价</code>（或告示牌第一行 <code>[收购]</code>）。别人右键把东西卖给你，钱从你余额出，你不在线也收</td></tr>
 <tr><td>税</td><td>5%，从收钱的人那里扣</td></tr>
@@ -173,7 +186,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.122b / CozyAbyss 0.12.3 / CozyFish 1.5.14 / CozyGames 0.2.0 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

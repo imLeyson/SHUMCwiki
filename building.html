@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>建筑棒与电梯 · SHUMC鼠鼠茶屋 新手百科</title>
+<meta name="description" content="茶屋建筑棒（1200 币，一次铺 7×7 或一条线、60 秒撤销）和茶屋电梯（2 块 160 币，跳一下上楼、Shift 下楼）">
+<link rel="icon" href="images/brand/pack.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- meta:start -->
+<meta name="theme-color" content="#603e31">
+<link rel="apple-touch-icon" href="images/brand/pack.png">
+<link rel="canonical" href="https://imleyson.github.io/SHUMCwiki/building.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="建筑棒与电梯 · SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:description" content="茶屋建筑棒（1200 币，一次铺 7×7 或一条线、60 秒撤销）和茶屋电梯（2 块 160 币，跳一下上楼、Shift 下楼）">
+<meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/building.html">
+<meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- meta:end -->
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-toggle" type="button" aria-label="打开目录">☰ 目录</button>
+  <a class="brand" href="index.html">
+    <img class="logo px" src="images/brand/pack.png" alt="SHUMC">
+    <span class="brand-text"><span class="brand-name">SHUMC鼠鼠茶屋</span><span class="brand-sub">新手百科 · Wiki</span></span>
+  </a>
+  <div class="search-wrap">
+    <img class="search-icon px" src="images/art/journal.png" alt="">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+</header>
+<div class="layout">
+<nav id="sidebar" aria-label="目录"></nav>
+<main class="content">
+<header class="page-head"><img class="px" src="images/items/build_wand.png" alt=""><div><h1>🪄 建筑棒与 🛗 电梯</h1><p class="lead">这页讲两样盖房子的好帮手：一次铺一大片方块的茶屋建筑棒，和跳一下就上楼的茶屋电梯。</p></div></header>
+<section class="sec sec-top">
+<p>两样都在 <a href="economy.html#建材百货">🧱 建材百货</a> 买：<strong>🌿 庭院与室内 → 🪜 梯子 · 电梯 · 建筑棒 ▸</strong>。福气值 ≥100 照样 9 折。</p>
+</section>
+<section class="sec">
+<h2 id="建筑棒">🪄 茶屋建筑棒</h2>
+<div class="item-grid">
+<div class="item"><img class="px" src="images/items/build_wand.png" alt="" loading="lazy"><div><div class="i-name">🪄 茶屋建筑棒</div><div class="i-sub">1,200 币 · 一次买断，不掉耐久 · 每人每天最多买 1 根</div></div></div>
+</div>
+<p>拿着建筑棒<strong>右键方块的一个面</strong>，就沿着这一面往外再铺一层。用的方块从<strong>你身上的物品栏</strong>（含副手）扣。</p>
+<div class="table-wrap"><table>
+<tr><th>操作</th><th>作用</th></tr>
+<tr><td>右键方块的面</td><td>铺一层（看下面两种模式）</td></tr>
+<tr><td>Shift + 右键空气</td><td>换模式：🟩 铺面 3×3 → 5×5 → 7×7 → ➖ 一条线</td></tr>
+<tr><td>Shift + 滚轮</td><td>一条线模式下调长度（1–16 格），不会切快捷栏</td></tr>
+<tr><td>Shift + 左键空气，或 <code class="cmd">/jianzhu undo</code></td><td><strong>60 秒内</strong>撤销上一次，方块退回给你</td></tr>
+<tr><td><code class="cmd">/jianzhu</code></td><td>看说明</td></tr>
+</table></div>
+<div class="table-wrap"><table>
+<tr><th>模式</th><th>铺什么</th></tr>
+<tr><td>🟩 铺面</td><td>这一面上「和你点到的方块同一种」的方块，在 3×3 / 5×5 / 7×7 范围里每格往外长一格（最多 49 块），朝向、台阶上下半都照原来的</td></tr>
+<tr><td>➖ 一条线</td><td>从点到的面往外直铺 1–16 格</td></tr>
+</table></div>
+<p>瞄准时只有你自己看得到淡粉色的预览点，动作栏写着「这次要用 N 块 · 身上有 M 块」。</p>
+<h3 id="建筑棒规则">规则</h3>
+<ul>
+  <li><strong>方块不够</strong>就铺够的那部分，提示还差几块。创造模式也照样扣。</li>
+  <li>只往<strong>空气或草</strong>里铺（水、岩浆、雪层不替换）；格子里有生物或家具就跳过。</li>
+  <li><strong>领地保护照常</strong>：别人的领地、主城里铺不了的格子会跳过，不扣方块。</li>
+  <li>能铺：整块、台阶、楼梯、墙、栅栏、玻璃、玻璃板、铁栏杆、地毯、树叶这类普通建材（「🏪 商店货」也能用）。</li>
+  <li>不能铺：箱子 / 熔炉这类有功能的、沙子 / 沙砾 / 混凝土粉这类会掉的、门 / 床 / 活板门 / 栅栏门 / 压力板 / 铁轨 / 按钮拉杆 / 红石元件、矿石、TNT、刷怪笼，还有本服特制或改过名的方块。</li>
+  <li><strong>撤销</strong>：被人拆过的格子（哪怕又放回同一种）不退。</li>
+  <li>不按 Shift 右键箱子、门、按钮，照常是开 / 按。</li>
+  <li>不能用的地方：小游戏、新手教程、星渊、刷怪场。</li>
+</ul>
+</section>
+<section class="sec">
+<h2 id="电梯">🛗 茶屋电梯</h2>
+<p>16 种羊毛颜色，<strong>2 块一份 160 币</strong>。放下去就是一块同色羊毛。</p>
+<ol class="steps">
+  <li>在<strong>同一竖列</strong>放两块（或更多层），两层之间至少空 <strong>2 格</strong>，一层最远 <strong>32 格</strong>。</li>
+  <li>站到电梯上：<strong>跳一下 = 上一层</strong>，<strong>按 Shift = 下一层</strong>。叮一声，动作栏写「🛗 ⬆ 上楼 N 格」。</li>
+</ol>
+<ul>
+  <li>第一次站上去会提示这一列能上还是能下。</li>
+  <li>目标电梯上面要空 2 格能站人（不会把你卡进方块、水、岩浆、火、浆果丛、细雪、仙人掌）。传送不算摔落。</li>
+  <li>挖下来、被炸掉都会掉回<strong>电梯</strong>（不是普通羊毛）；不会被烧，活塞推不动，末影人搬不走。</li>
+  <li><strong>别人领地里的电梯</strong>：要有领主给的「进入」权限才能坐。</li>
+  <li>头上有人<a href="social.html#叠罗汉">叠罗汉</a>时先放下来再坐。</li>
+  <li>不能放的地方：小游戏、新手教程、星渊、刷怪场。</li>
+</ul>
+</section>
+<section class="sec">
+<h2 id="常见问题">常见问题</h2>
+<ul>
+  <li><strong>建筑棒右键没反应？</strong> 看动作栏：可能这种方块不能铺、身上没这种方块，或点得太快（两次至少隔 0.4 秒）。</li>
+  <li><strong>建筑棒会用背包里的方块吗？</strong> 不会，只扣身上物品栏的。</li>
+  <li><strong>电梯跳了没上去？</strong> 上面那层电梯头顶不够 2 格空，或两层隔太远（超过 32 格）、太近（不到 2 格）。</li>
+</ul>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.122b / CozyAbyss 0.12.3 / CozyFish 1.5.14 / CozyGames 0.2.0 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
+  图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
+</footer>
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

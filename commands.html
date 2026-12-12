@@ -48,7 +48,8 @@
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>别名</th><th>作用</th></tr>
 <tr><td><code class="cmd">/menu</code></td><td>/菜单 /caidan</td><td>打开茶屋手账总菜单（也可以 Shift+F 或右键手账）</td></tr>
-<tr><td><code class="cmd">/qiandao</code></td><td>/签到 /sign</td><td>每日签到</td></tr>
+<tr><td><code class="cmd">/menu shouzhang</code></td><td>/menu book /menu 手账</td><td>☕ 手账丢了补领 1 本（身上已有就不发）</td></tr>
+<tr><td><code class="cmd">/qiandao</code></td><td>/签到 /sign</td><td>每日签到 + 打开<a href="signin.html">本月签到日历</a>；<code class="cmd">/qiandao rili</code> 只看日历</td></tr>
 <tr><td><code class="cmd">/quest</code></td><td>/委托 /任务 /weituo</td><td>每日 8 项委托</td></tr>
 <tr><td><code class="cmd">/fortune</code></td><td>/运势 /茶签 /yunshi</td><td>今日运势签</td></tr>
 <tr><td><code class="cmd">/sell</code></td><td>/出货 /chuhuo</td><td>一键出货</td></tr>
@@ -82,6 +83,8 @@
 <tr><td><code class="cmd">/dipi</code> <code>[rent|renew|home|tp|template|trust|untrust|unrent]</code></td><td>/地皮 /租地 /买地 /plot</td><td>环城 31×31 庄园</td></tr>
 <tr><td><code class="cmd">/playershop</code> <code>[rent|renew|tp|style|trust|untrust|unrent]</code></td><td>/玩家店铺</td><td>商业街 15×15 旺铺</td></tr>
 <tr><td><code class="cmd">/lingdi</code> <code>[merge|pos1|pos2]</code></td><td>/领地 /圈地 /claim /ld</td><td>领地管理：一键圈地、扩容、🧩 圈新地并合并、好友权限、边界与中心点</td></tr>
+<tr><td><code class="cmd">/lingdi harvest</code> <code>[玩家|remove 玩家]</code></td><td>/lingdi shoucai</td><td>🌾 <a href="land.html#只能收菜">只能收菜名单</a></td></tr>
+<tr><td><code class="cmd">/jianzhu</code> <code>[undo]</code></td><td>—</td><td>🪄 <a href="building.html#建筑棒">建筑棒</a>说明 / 撤销上一次</td></tr>
 <tr><td><code class="cmd">/lingdi name 名字</code> · <code>setwarp</code> · <code>delwarp</code> · <code>warp [名字]</code></td><td></td><td>领地起名 · 传送点（详情）</td></tr>
 <tr><td><code class="cmd">/lingdi public</code> · <code class="cmd">/lingdi visit 名字</code></td><td></td><td>领地对外开放开 / 关 · 去别人对外开放的领地</td></tr>
 <tr><td><code class="cmd">/lingdi rules</code> · <code class="cmd">/lingdi flag 规则 on|off|default</code> · <code class="cmd">/lingdi fly off|trust|all</code></td><td></td><td>⚑ 领地规则</td></tr>
@@ -129,13 +132,16 @@
 <tr><td><code class="cmd">/shezhi</code></td><td>/settings /设置</td><td>个人设置</td></tr>
 <tr><td><code class="cmd">/yichu</code> <code>[hat|outfit|back|fx|weapon|armor|fav]</code></td><td>/wardrobe /衣橱</td><td>衣橱试衣间（人偶试穿）；后面加页签名直达那一页</td></tr>
 <tr><td><code class="cmd">/yichu back</code></td><td>—</td><td>🪽 背饰页</td></tr>
+<tr><td><code class="cmd">/yichu dapei</code></td><td>—</td><td>💾 搭配方案页</td></tr>
+<tr><td><code class="cmd">/yichu dai</code> · <code>zhai</code></td><td>—</td><td>🎩 戴上手里的方块当帽子 · 摘下（会员）</td></tr>
+<tr><td><code class="cmd">/beibao my</code></td><td>/看背包</td><td>🎒 我名下的背包、📮 <a href="items.html#背包挂失补领">挂失补领</a></td></tr>
 <tr><td><code class="cmd">/yueqi</code> <code>[help|list]</code></td><td>/乐器 /乐器行 /instrument</td><td>🎵 <a href="toys.html#乐器">茶屋乐器行</a>：买木吉他 / 小竖琴；<code>help</code> 看怎么弹</td></tr>
 <tr><td><code class="cmd">/hidearmor</code> <code>[on|off|head|chest|legs|feet|status]</code></td><td>/隐藏防具 /yincangfangju</td><td>🫥 隐藏防具外观</td></tr>
 <tr><td><code class="cmd">/cozyitem</code></td><td>/道具图鉴 /daoju</td><td>本服定制道具图鉴</td></tr>
 <tr><td><code class="cmd">/huiyuan</code> <code>[title 文字|qipao see|mine on|off]</code></td><td>/会员</td><td><a href="member.html">茶屋会员</a> · 提交称号 · 聊天气泡开关</td></tr>
 <tr><td><code class="cmd">/zanzhu</code></td><td>/赞助 /开通会员</td><td><a href="member.html#开通">开通会员</a></td></tr>
 <tr><td><code class="cmd">/touxiang</code> <code>[玩家|optout]</code></td><td>—</td><td><a href="social.html#玩家头颅">玩家头颅</a>：自己 200 / 别人 500 币</td></tr>
-<tr><td><code class="cmd">/huaming</code> <code>[sign 作品名|info|list]</code></td><td>—</td><td><a href="social.html#地图画署名">地图画署名</a></td></tr>
+<tr><td><code class="cmd">/huaming</code> <code>[sign 作品名|info|list|hide 编号|show 编号]</code></td><td>—</td><td><a href="social.html#地图画署名">地图画署名</a>、从画廊撤下 / 挂回</td></tr>
 </table></div>
 </section>
 <section class="sec">
@@ -145,6 +151,9 @@
 <tr><td><code class="cmd">/partner</code> <code>[invite 玩家|accept|deny|sethome|home|leave]</code></td><td>/搭子 /合居 /dazi</td><td>茶屋搭子合居</td></tr>
 <tr><td><code class="cmd">/chayou</code> <code>[add|accept|deny|remove|gift|mail|taste]</code></td><td>/茶友 /friend /haoyou</td><td>💌 茶友：加好友、送礼、信箱、口味</td></tr>
 <tr><td><code class="cmd">/chayou</code> <code>[craft|shop|forge|mentor|trust|contest|diner|review|group|cookoff]</code></td><td>—</td><td>🍵 茶屋生活：手作台、印章小铺、厨具、师徒、托管收菜、盛宴评比、小饭馆、小镇 / 公会订单与厨艺赛</td></tr>
+<tr><td><code class="cmd">/chayou diner slogan 标语</code></td><td>—</td><td>🏮 小馆广告标语（20 字内）</td></tr>
+<tr><td><code class="cmd">/chayuan</code> <code>[qiuyuan 名字|libu|end]</code></td><td>/jiehun /结茶缘</td><td>🎎 <a href="bond.html">结茶缘</a>：求缘、定婚期、礼簿、解缘</td></tr>
+<tr><td><code class="cmd">/luohan</code> <code>[accept|deny|off]</code></td><td>/叠罗汉 /dieluohan</td><td>🤸 <a href="social.html#叠罗汉">叠罗汉</a></td></tr>
 <tr><td><code class="cmd">/visit</code> <code>[toggle]</code></td><td>/做客 /拜访 /zuoke</td><td>邻里家园榜 / 开关迎客</td></tr>
 <tr><td><code class="cmd">/like</code> <code>玩家</code></td><td>/点赞 /dianzan</td><td>给好友的家点赞送花</td></tr>
 <tr><td><code class="cmd">/guestbook</code> <code>[玩家 留言]</code></td><td>/留言簿 /liuyan</td><td>家园留言簿</td></tr>
@@ -161,7 +170,7 @@
 <tr><td><code class="cmd">/wish</code> <code>[心愿]</code></td><td>/许愿 /xuyuan</td><td>流星雨期间对夜空许愿</td></tr>
 <tr><td><code class="cmd">/hongbao</code> <code>总额 份数 [祝福语]</code></td><td>/红包 /hb</td><td>🧧 <a href="social.html#红包">全服红包</a>；不带数字 = 发<a href="towns.html#红包">小镇 / 公会红包</a>；<code>log</code> 看记录</td></tr>
 <tr><td><code class="cmd">/sit</code></td><td>/坐下 /zuo</td><td>原地坐下</td></tr>
-<tr><td><code class="cmd">/youxi</code> <code>[join|leave|info|stats|top]</code></td><td>/小游戏 /游园会 /xiaoyouxi /minigame /yy</td><td>茶屋游园会</td></tr>
+<tr><td><code class="cmd">/youxi</code> <code>[join|leave|info|stats|top|host 游戏|start|stop]</code></td><td>/小游戏 /游园会 /xiaoyouxi /minigame /yy</td><td>茶屋游园会</td></tr>
 <tr><td><code class="cmd">/cards</code> <code>[leave|view menu|view fp|help]</code></td><td>/牌桌 /doudizhu /uno</td><td><a href="tabletop.html">斗地主 / UNO</a> 手牌菜单 · 起身 · 换操作方式</td></tr>
 <tr><td><code class="cmd">/lrs</code> <code>[menu|go 桌号|ad off|on|leave|help]</code></td><td>/狼人杀</td><td><a href="tabletop.html#狼人杀">狼人杀</a></td></tr>
 <tr><td><code class="cmd">/kfc</code> <code>[pin 金额]</code> · <code class="cmd">/v50 玩家</code></td><td>—</td><td><a href="seasons.html#疯狂星期四">疯狂星期四</a>（周四）</td></tr>
@@ -170,7 +179,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.112 / CozyAbyss 0.11.23 / CozyFish 1.5.13 / CozyGames 0.1.4 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.122b / CozyAbyss 0.12.3 / CozyFish 1.5.14 / CozyGames 0.2.0 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
