@@ -27,6 +27,8 @@ tabletop.html       茶屋桌游：斗地主（可押茶屋币）、UNO、狼人
 member.html         茶屋会员：茶友 / 掌柜两档、身形、开通方式、到期规则
 bond.html           结茶缘：求缘门槛、同心结、定婚期、喜帖与赴宴传送、仪式、随份子与礼簿、补办、解缘
 cozylife.html       茶屋生活：茶屋订单 / 合作订单、茶友送礼与友谊、沃土 / 岩盐、手作台香饵、满堂彩、帮浇水 / 托管收菜、师徒、印章小铺、盛宴评比、锻造厨具、小饭馆、小镇 / 公会订单与厨艺赛
+abyss.html          星渊秘境 1–30 层：通用规则（进井、读招、星尘、组队、商人、天象）+ 第一章 6 区、军械、套装刻印、兑换所
+abyss2.html         星渊第二章 31–60 层：茶屋四季 6 区怪物与首领、场地道具、渊阶、四季渊器、6 套刻印、渊阶强化、季材保底
 arena.html          茶屋刷怪场：亡灵墓地 / 蜘蛛洞 / 烈焰堡 / 史莱姆沼泽、规则（1 滴血、原版掉落、头颅每天 3 个、挂机暂停）
 land.html           领地与家：环城庄园、商街旺铺、圈地与合并、中心点、领地名字与传送点、箱子商店、回家
 building.html       建筑棒与电梯：茶屋建筑棒（铺面 / 一条线 / 撤销）、茶屋电梯
@@ -43,7 +45,8 @@ faq.html            常见问题、术语表、星级与品质对照
 404.html            找不到页面时 GitHub Pages 显示的页面（用 <base href="/SHUMCwiki/">，所以链接都能用）
 sitemap.xml         站点地图（新增页面时顺手加一行）
 assets/css/site.css 全站样式（樱花茶屋风，先按手机窄屏设计；色板取自材质包 menu_art.PIGMENTS）
-assets/js/nav.js    页面清单：侧边栏分组和顺序 + 站内搜索的页面范围（每项带 group）
+assets/js/nav.js    页面清单：侧边栏分组和顺序 + 站内搜索的页面范围（由 tools/nav.py 生成，别手改）
+tools/nav.py        导航生成器：改里面的 GROUPS / PAGES 后运行 python3 tools/nav.py，同时更新 nav.js 和首页「玩法地图」
 assets/js/site.js   侧边栏、页内目录、上一页/下一页、搜索、菜单图灯箱
 images/brand/       pack.png（站点 logo 与 favicon）、og-card.png（分享链接时的预览图 1200×630）
 images/art/         材质包 resource-pack/menu-art/ 里的菜单插画（侧边栏和卡片图标）
@@ -60,7 +63,7 @@ images/menus/full/  同一菜单的完整渲染图（带每个按钮的悬停说
 - 每个 `<h2>` 和它下面的内容包在一个 `<section class="sec">` 卡片里；`<h2>` 前面的导语放 `<section class="sec sec-top">`。
 - 步骤用 `<ol class="steps">`（自动编号圆点）；价格、数值用小表格。
 - 4 列及以上的表格加 `class="stack"`，每个 `<td>` 带 `data-label="列名"`：手机上每行变成一张小卡片，电脑上照常是表格。
-- 侧边栏和首页「玩法地图」按玩家想做的事分组：新手入门 / 赚钱与专精 / 生活与制作 / 冒险与战斗 / 娱乐与社交 / 家园与组织 / 装扮与图鉴。新增页面时在 `nav.js` 里写上 `group`。
+- 侧边栏和首页「玩法地图」按新人的阅读顺序分组（2026-12-12 起）：新手入门 → 日常玩法 → 经济与专精 → 家园与社交 → 星渊秘境 → 冒险与战斗 → 活动与小游戏 → 装扮 → 速查。新增页面时在 `tools/nav.py` 的 `PAGES` 里加一行再运行它。
 - 「最近更新」用 `<div class="updates">`：最新两条展开，旧的折叠在 `<details>` 里。
 - 改了页面内容记得把 `site.js` 里的搜索缓存键（`shumc-search-vNN`）加 1。
 
@@ -108,22 +111,23 @@ python3 -m http.server 8000
 
 1. 复制任意一个页面（例如 `land.html`）改名，比如 `events.html`；
 2. 改 `<title>`、页头的图标 / 标题 / 简介，以及 `<main>` 里的内容；
-3. 在 `assets/js/nav.js` 的 `SHUMC_NAV` 里加一行（顺序就是侧边栏顺序），图标可以用 `images/art/` 里任意一张：
+3. 在 `tools/nav.py` 的 `PAGES` 里加一行（写上分组），运行 `python3 tools/nav.py`（侧边栏、首页玩法地图一起更新），图标可以用 `images/art/` 里任意一张：
 
-```js
-{ href: "events.html", title: "活动日历", icon: "images/art/lantern.png", desc: "一句话简介" },
+```python
+("events.html", "活动日历", "images/art/lantern.png", "一句话简介", "🎉 活动与小游戏"),
 ```
 
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v19），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v23），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 
 - **物品 / 鱼 / 作物 / 昆虫贴图**：复制自 SHUMC 仓库 `resource-pack/assets/shumc/textures/item/`，文件名和 `shumc:` 模型 id 一致（例如 `fish_koi.png`）。要加新图标，从那里复制到 `images/items/` 即可。
 - **衣橱背饰模型图**：`images/models/wardrobe/wings_*.webp` 裁自 SHUMC 仓库 `插件指令与玩法文档/img/wardrobe/wings_preview.png`（`resource-pack/wardrobe_v5/preview_wings.py` 的模型渲染）。
 - **菜单插画**：复制自 `resource-pack/menu-art/`。
+- **星渊怪物模型图**：`images/models/monsters/*.webp` 取自 SHUMC 仓库 `resource-pack/monsters/preview/<id>_combat.gif` 的第一帧（待机姿势），抠掉背景和地面阴影后裁边（2026-12-12 按当前 60 层模型全部重做，73 个）。
 - **菜单底图预览**：`images/menus/tg_*.png` 复制自 SHUMC 仓库 `resource-pack/towns_guilds_preview/`（小镇 / 公会 / 公开地点 / 主菜单新布局的底图 4 倍预览，图里的名字只是示例，没有悬停说明）。
 - **菜单渲染图**：用 SHUMC 仓库的 `plugin-src/tools/menu-preview`（本地 Paper 26.3 测试服 + 4 个插件 + MenuHarness 导出 `/tmp/menus.json`，再用 `render_menus.py` 画成 PNG）生成。渲染时的测试玩家是虚拟存档，所以图里的余额、等级、进度只是示例。插件菜单改版后，重新跑一遍工具，把对应 PNG 覆盖到 `images/menus/full/`；`images/menus/` 里的是裁掉右侧说明栏和下方空背包后的版本（宽 672 像素）。
 
