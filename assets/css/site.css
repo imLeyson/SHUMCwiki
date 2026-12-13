@@ -563,6 +563,12 @@ footer.site-footer a { color: #ffd98a; }
   .navbox .nb-group { border-right: 1px solid var(--line); }
   .infobox.float { float: right; width: 270px; margin: 4px 0 12px 16px; }
 }
+/* 交易多的时候电脑上排两列（polish-2） */
+@media (min-width: 1100px) {
+  .mc-trades { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 4px; align-items: stretch; }
+  .mc-trades .t-head { grid-column: 1 / -1; }
+  .trade + .trade { margin-top: 0; }
+}
 
 /* ---------- 电脑：侧边栏常驻 ---------- */
 @media (min-width: 960px) {
