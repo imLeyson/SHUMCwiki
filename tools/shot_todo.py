@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""实机截图占位 + 拍摄清单（站长 2026-12-13：「有实机演示的截图就最好」）。
+"""实机截图清单（站长 2026-12-13 19:42：「有实机演示的截图就最好」；20:40：「我就不拍了」）。
 
-沙箱里没有能连正式服、装材质包的 Minecraft 客户端，拍不了真截图；按规矩**不造假**：
-在该放实机图的地方放「实机截图待补」占位，同一份清单写进 docs/screenshot-shotlist.md。
-站长在游戏里拍好后：图放 images/shots/<文件名>，然后运行
+站长不拍实机截图了，所以 2026-12-13 polish-2 把 18 个「实机截图待补」占位全部撤掉：
+5 处换成我们自己素材做的图（标明「模型渲染」「菜单示意」，见 RENDERED），其余 13 处直接去掉。
+默认运行只重写 docs/screenshot-shotlist.md，**不再往页面里插占位**。
+
+以后谁拍到了真截图：放到 images/shots/<文件名>，运行
   python3 tools/shot_todo.py --fill
-占位会自动换成 <figure class="menu-shot wide"> 真图（只换已经有图片文件的那几张）。
+会在对应小标题下插入 <figure class="menu-shot wide"> 实机截图（已有渲染图的地方插在渲染图前面；已插过的不重复插）。
 """
 import html
 import os
@@ -35,6 +37,16 @@ SHOTS = [
     ('building.html', '电梯', 'elevator.png', '茶屋电梯：动作栏写「上楼」时的样子', '第一人称站在电梯方块上，保留 HUD 动作栏'),
     ('land.html', '环城庄园-/dipi', 'manor_plot.png', '环城庄园一块地：边界粒子 / 告示牌', '空中俯视整块地；F1'),
 ]
+
+
+# 现在页面上放的是哪张渲染 / 示意图（polish-2）；没列的 = 占位已去掉、没放图
+RENDERED = {
+    'farm_greenhouse.png': 'images/renders/crop_field.webp（作物模型渲染）',
+    'home_cutting_board.png': 'images/models/furniture/kitchen_counter.webp（料理台模型渲染）',
+    'brew_station_cooking.png': 'images/renders/brew_station_menu.png（灶台菜单示意）',
+    'furniture_room.png': 'images/renders/furniture_room.webp（家具模型渲染）',
+    'liar_tavern_table.png': 'images/renders/liar_table.webp + liar_menu.png（模型渲染 + 菜单示意）',
+}
 
 
 def figure(title, desc, angle, fname):
@@ -79,13 +91,15 @@ def insert(s, anchor, fig):
 
 
 def write_list():
-    lines = ['# 实机截图拍摄清单（2026-12-13）', '',
-             '百科里放了 ' + str(len(SHOTS)) + ' 个「实机截图待补」占位。沙箱里没有能进正式服、加载材质包 1.9.129 的 Minecraft 客户端（需要正版登录 + 显卡渲染），'
-             '所以这些图要站长在游戏里拍。拍好后按「文件名」放到 `images/shots/`，再运行 `python3 tools/shot_todo.py --fill`，占位会换成真图。', '',
-             '通用设置：Java 版 26.3、正式服材质包、视频设置「GUI 缩放」2 或 3、窗口 1920×1080（或 1280×720）、PNG；风景图按 F1 隐藏界面，菜单图不要按 F1。', '',
-             '| # | 页面 | 位置（小标题） | 文件名 | 拍什么 | 角度 / 设置 |', '|---|---|---|---|---|---|']
+    lines = ['# 实机截图清单（2026-12-13，polish-2 更新）', '',
+             '**站长 2026-12-13 20:40：「我就不拍了」。** 所以页面上不再放「实机截图待补」占位：'
+             f'{len(RENDERED)} 处换成用我们自己素材做的图（图注写明「模型渲染」或「菜单示意」，不当成实机截图），其余 {len(SHOTS) - len(RENDERED)} 处直接去掉。', '',
+             '这份清单留着备用：以后有人拍到实机截图，按「文件名」放到 `images/shots/`，运行 `python3 tools/shot_todo.py --fill`，'
+             '会插到对应小标题下（图注「实机截图」）。拍法：Java 版 26.3、正式服材质包、GUI 缩放 2 或 3、1920×1080 或 1280×720、PNG；风景按 F1，菜单不按。', '',
+             '| # | 页面 | 位置（小标题） | 文件名 | 拍什么 | 角度 / 设置 | 现在页面上 |', '|---|---|---|---|---|---|---|']
     for i, (page, anchor, fname, what, angle) in enumerate(SHOTS, 1):
-        lines.append(f'| {i} | {page} | #{anchor} | `images/shots/{fname}` | {what} | {angle} |')
+        now = RENDERED.get(fname, '（占位已去掉）')
+        lines.append(f'| {i} | {page} | #{anchor} | `images/shots/{fname}` | {what} | {angle} | {now} |')
     open(os.path.join(ROOT, 'docs/screenshot-shotlist.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 
 
@@ -94,15 +108,13 @@ def main():
     fill = '--fill' in sys.argv
     for page, anchor, fname, what, angle in SHOTS:
         s = open(page, encoding='utf-8').read()
-        if fill:
-            if os.path.exists('images/shots/' + fname):
-                s = re.sub(r'<figure class="shot-todo" data-shot="' + re.escape(fname) + r'">.*?</figure>',
-                           '<figure class="menu-shot wide"><img src="images/shots/' + fname + '" alt="' + html.escape(what) + '（实机截图）" loading="lazy"><figcaption>实机截图：' + html.escape(what) + '</figcaption></figure>', s, flags=re.S)
-        elif 'data-shot="' + fname + '"' not in s:
-            s = insert(s, anchor, figure(what, what, angle, fname))
-        open(page, 'w', encoding='utf-8').write(s)
+        if fill and os.path.exists('images/shots/' + fname) and 'images/shots/' + fname not in s:
+            real = ('<figure class="menu-shot wide" data-shot="' + fname + '"><img src="images/shots/' + fname + '" alt="'
+                    + html.escape(what) + '（实机截图）" loading="lazy"><figcaption>实机截图：' + html.escape(what) + '</figcaption></figure>')
+            s = insert(s, anchor, real)
+            open(page, 'w', encoding='utf-8').write(s)
     write_list()
-    print(('换图' if fill else '占位'), len(SHOTS), '处；清单 docs/screenshot-shotlist.md')
+    print(('插实机图（有文件的）' if fill else '只写清单'), len(SHOTS), '条；清单 docs/screenshot-shotlist.md')
 
 
 if __name__ == '__main__':
