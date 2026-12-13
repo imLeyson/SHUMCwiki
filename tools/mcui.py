@@ -177,6 +177,12 @@ def conv_ing(inner):
         return None
     slots = []
     for seg in split_top(text):
+        cm = re.match(r'^([\d,]+)\s*(币|茶屋币|徽章|枚星辉徽章)$', seg)
+        if cm:
+            unit = {'币': '茶屋币', '茶屋币': '茶屋币', '徽章': '星辉徽章', '枚星辉徽章': '星辉徽章'}[cm.group(2)]
+            amt = cm.group(1)
+            slots.append(slot(unit, amt if len(amt) <= 3 else None, f'{amt} {cm.group(2)}'))
+            continue
         m = ING.match(seg)
         if not m:
             return None
@@ -206,7 +212,7 @@ def conv_tables(s, page):
         if not cols:
             return t
         first = ths[0] if ths else ''
-        if first in ('适用', '分类', '升星', '档位', '帮工', '刻印', '渊器', '武器'):
+        if first in ('适用', '分类', '帮工'):
             return t
 
         def fix_row(rm):
