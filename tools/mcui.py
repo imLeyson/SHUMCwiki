@@ -98,6 +98,8 @@ def slot(name, count=None, lore='', big=False, note_missing=True, rarity=''):
         attrs += f' data-id="{H.escape(e["id"])}"'
     if rarity:
         attrs += f' data-rarity="{rarity}"'
+    if e and e.get('color'):
+        attrs += f' data-color="{e["color"]}"'
     ct = ''
     if count not in (None, '', '1', 1):
         c = str(count)
@@ -317,6 +319,42 @@ def T(cls, text):
     return f'<span class="{cls}">{text}</span>'
 
 
+HOME = json.load(open('/tmp/home_items.json', encoding='utf-8')) if os.path.exists('/tmp/home_items.json') else {}
+
+
+def infobox(title, icon_name, rows):
+    dl = ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in rows)
+    return (f'<aside class="infobox float" aria-label="{title} 信息框"><div class="ib-title">{title}</div>'
+            f'<div class="ib-img">{slot(icon_name, big=True)}</div><dl>{dl}</dl></aside>')
+
+
+def add_infoboxes(s):
+    """配方图鉴工作台那几样：MC 百科式信息框（数据取自 HomestyleDefs.Item / Homestyle.java，rel1129）。"""
+    def home(n, extra=()):
+        d = HOME[n]
+        sellt = f'能（行情开着时，基准 {d["sell"]} 币 × 当天行情）' if d.get('sell') else '不收购'
+        return [('物品 ID', f'<code>minecraft:paper</code><br>模型 <code>shumc:home_{d["id"]}</code>'),
+                ('来源', d['frm']), ('用途', d['use']), ('出货', sellt), ('堆叠', '64')] + list(extra)
+    boxes = {
+        '稻草': infobox('稻草', '稻草', home('稻草')),
+        '麻绳': infobox('麻绳', '麻绳', home('麻绳')),
+        '帆布': infobox('帆布', '帆布', home('帆布')),
+        '有机堆肥': infobox('有机堆肥', '有机堆肥', home('有机堆肥')),
+        '面团': infobox('面团', '面团', home('面团')),
+        '菜刀': infobox('五档菜刀', '铁菜刀', [
+            ('物品 ID', '<code>minecraft:stone_sword</code> / iron / golden / diamond / netherite（按档次）<br>模型 <code>shumc:home_knife_*</code>'),
+            ('来源', '工作台：材料（上）+ 木棍（下）'), ('用途', '砧板切菜、割草掉稻草、杀猪掉生火腿'),
+            ('攻击', '3 / 4 / 3.5 / 5 / 6'), ('出货', '不收购'), ('堆叠', '1')]),
+        '平底煎锅': infobox('平底煎锅', '平底煎锅', [
+            ('物品 ID', '<code>minecraft:iron_sword</code><br>模型 <code>shumc:home_skillet</code>'),
+            ('来源', '工作台：铁锭 ×4 + 木棍 ×1'), ('用途', '对着火上的锅煎东西；也是一把攻击 5 的慢锅'),
+            ('出货', '不收购'), ('堆叠', '1')]),
+    }
+    for hid, box in boxes.items():
+        s = re.sub(r'(<h3 id="' + hid + r'">.*?</h3>)\n?', lambda m: m.group(1) + '\n' + box + '\n', s, count=1, flags=re.S)
+    return s
+
+
 def run(dry=False):
     os.chdir(ROOT)
     report = {}
@@ -341,6 +379,8 @@ def run(dry=False):
                 return td[1], td[0], strip_img(td[0]), td[1], '', [T('t-limit', '每周 ' + strip_img(td[2]))] + ([T('t-req', strip_img(td[3]))] if strip_img(td[3]) else [])
             s, k = conv_trade_table(s, r'^换什么 \| 价格 \| 每周 \| 要求$', '星辉兑换所 · 第二章', m2); nt += k
         if f == 'recipes.html':
+            s = add_infoboxes(s)
+
             def m3(td):
                 return td[0], td[1], strip_img(td[1]), '交 ' + strip_img(td[0]), '', []
             s, k = conv_trade_table(s, r'^交 \| 换 1 件$', '特产兑换', m3); nt += k

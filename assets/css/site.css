@@ -558,7 +558,7 @@ footer.site-footer a { color: #ffd98a; }
   .hero h1 { font-size: 36px; }
   .hero .hero-actions { grid-column: 2; }
   .hero .hero-actions .btn { flex: 0 0 auto; }
-  .trade { grid-template-columns: 200px 1fr; }
+  .trade { grid-template-columns: minmax(150px, max-content) 1fr; gap: 4px 14px; }
   .navbox .nb-row { grid-template-columns: 9.5em 1fr; }
   .navbox .nb-group { border-right: 1px solid var(--line); }
   .infobox.float { float: right; width: 270px; margin: 4px 0 12px 16px; }

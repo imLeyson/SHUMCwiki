@@ -1032,9 +1032,11 @@
 "src": "vanilla"
 },
 "南瓜块": {
+"color": "#ffaa00",
 "icon": "images/items/home_pumpkin_slice.png",
 "id": "shumc:home_pumpkin_slice",
-"src": "wiki"
+"lore": "做菜料 · 南瓜浓汤 / 杂烩的原料\n来源：砧板切南瓜\n茶屋行情开着时能出货（基准 1 币）",
+"src": "manual"
 },
 "南瓜奶油浓汤": {
 "icon": "images/items/pumpkin_soup.png",
@@ -1072,9 +1074,11 @@
 "src": "vanilla"
 },
 "卷心菜叶": {
+"color": "#55ff55",
 "icon": "images/items/home_cabbage_leaf.png",
 "id": "shumc:home_cabbage_leaf",
-"src": "wiki"
+"lore": "做菜料 · 汤 / 三明治 / 沙拉的原料\n来源：砧板切卷心菜\n茶屋行情开着时能出货（基准 2 币）",
+"src": "manual"
 },
 "卷心菜肉卷": {
 "icon": "images/items/cabbage_rolls.png",
@@ -1647,9 +1651,11 @@
 "src": "vanilla"
 },
 "培根": {
+"color": "#ff5555",
 "icon": "images/items/home_bacon.png",
 "id": "shumc:home_bacon",
-"src": "wiki"
+"lore": "做菜料 · 培根煎蛋 / 焗土豆；平底煎锅能煎熟\n来源：砧板切生猪排 / 生火腿\n不收购",
+"src": "manual"
 },
 "培根三明治": {
 "icon": "images/items/bacon_sandwich.png",
@@ -2402,9 +2408,11 @@
 "src": "manual"
 },
 "帆布": {
+"color": "#ffaa00",
 "icon": "images/items/home_canvas.png",
 "id": "shumc:home_canvas",
-"src": "wiki"
+"lore": "做菜料 · 有机堆肥的原料\n来源：稻草 2×2 合成\n茶屋行情开着时能出货（基准 3 币）",
+"src": "manual"
 },
 "干海带": {
 "icon": "VANILLA:dried_kelp",
@@ -3552,9 +3560,11 @@
 "src": "code"
 },
 "有机堆肥": {
+"color": "#00aa00",
 "icon": "images/items/home_organic_compost.png",
 "id": "shumc:home_organic_compost",
-"src": "wiki"
+"lore": "做菜料 · 右键泥土 / 草方块 / 耕地：15 分钟后变成 沃土\n来源：泥土 + 稻草 ×3 + 帆布 + 骨粉 ×2 + 腐肉 ×2\n不收购",
+"src": "manual"
 },
 "望远镜": {
 "icon": "VANILLA:spyglass",
@@ -4933,9 +4943,11 @@
 "src": "vanilla"
 },
 "洋葱丁": {
+"color": "#ff55ff",
 "icon": "images/items/home_onion_diced.png",
 "id": "shumc:home_onion_diced",
-"src": "wiki"
+"lore": "做菜料 · 炒饭 / 浓汤的原料\n来源：砧板切洋葱\n茶屋行情开着时能出货（基准 2 币）",
+"src": "manual"
 },
 "洋葱蛋炒饭": {
 "icon": "images/items/fried_rice.png",
@@ -6313,14 +6325,18 @@
 "src": "vanilla"
 },
 "煎培根": {
+"color": "#ffaa00",
 "icon": "images/items/home_cooked_bacon.png",
 "id": "shumc:home_cooked_bacon",
-"src": "wiki"
+"lore": "做菜料 · 滋滋冒油，直接吃\n来源：平底煎锅煎培根\n不收购",
+"src": "manual"
 },
 "煎蛋": {
+"color": "#ffff55",
 "icon": "images/items/home_fried_egg.png",
 "id": "shumc:home_fried_egg",
-"src": "wiki"
+"lore": "做菜料 · 热乎乎，直接吃\n来源：平底煎锅煎鸡蛋\n不收购",
+"src": "manual"
 },
 "煤炭": {
 "icon": "VANILLA:coal",
@@ -6448,9 +6464,11 @@
 "src": "code"
 },
 "牛肉末": {
+"color": "#ff5555",
 "icon": "images/items/home_minced_beef.png",
 "id": "shumc:home_minced_beef",
-"src": "wiki"
+"lore": "做菜料 · 炖牛肉 / 肉丸面 / 汉堡的原料\n来源：砧板切生牛肉\n不收购",
+"src": "manual"
 },
 "牡丹": {
 "icon": "VANILLA:peony",
@@ -6703,9 +6721,11 @@
 "src": "vanilla"
 },
 "生火腿": {
+"color": "#ff5555",
 "icon": "images/items/home_ham.png",
 "id": "shumc:home_ham",
-"src": "wiki"
+"lore": "做菜料 · 砧板切成培根；蜜汁烤火腿宴席的原料\n来源：拿刀打死猪 / 疣猪兽掉落\n不收购",
+"src": "manual"
 },
 "生牛肉": {
 "icon": "VANILLA:beef",
@@ -6733,14 +6753,18 @@
 "src": "wiki"
 },
 "生面条": {
+"color": "#ffff55",
 "icon": "images/items/home_raw_pasta.png",
 "id": "shumc:home_raw_pasta",
-"src": "wiki"
+"lore": "做菜料 · 汤面 / 肉丸面 / 墨鱼汁面的原料\n来源：砧板切面团\n不收购",
+"src": "manual"
 },
 "生鱼片": {
+"color": "#55ffff",
 "icon": "images/items/home_fish_slice.png",
 "id": "shumc:home_fish_slice",
-"src": "wiki"
+"lore": "做菜料 · 鱼汤 / 饭卷 / 煎鱼排的原料\n来源：砧板切任意鱼\n不收购",
+"src": "manual"
 },
 "生鲑鱼": {
 "icon": "VANILLA:salmon",
@@ -6753,9 +6777,11 @@
 "src": "vanilla"
 },
 "生鸡块": {
+"color": "#ffff55",
 "icon": "images/items/home_chicken_cuts.png",
 "id": "shumc:home_chicken_cuts",
-"src": "wiki"
+"lore": "做菜料 · 鸡汤 / 饺子 / 三明治的原料\n来源：砧板切生鸡肉\n不收购",
+"src": "manual"
 },
 "生鸡肉": {
 "icon": "VANILLA:chicken",
@@ -6918,9 +6944,11 @@
 "src": "vanilla"
 },
 "白米": {
+"color": "#ffffff",
 "icon": "images/items/home_rice_grain.png",
 "id": "shumc:home_rice_grain",
-"src": "wiki"
+"lore": "做菜料 · 米饭 / 饭团 / 焖饭的原料\n来源：砧板切稻谷（顺带 1 根稻草）\n茶屋行情开着时能出货（基准 1 币）",
+"src": "manual"
 },
 "白米饭": {
 "icon": "images/items/cooked_rice.png",
@@ -7703,9 +7731,11 @@
 "src": "vanilla"
 },
 "稻草": {
+"color": "#ffff55",
 "icon": "images/items/home_straw.png",
 "id": "shumc:home_straw",
-"src": "wiki"
+"lore": "做菜料 · 合成麻绳 / 帆布 / 有机堆肥\n来源：收水稻、拿刀割草得来\n茶屋行情开着时能出货（基准 1 币）",
+"src": "manual"
 },
 "空地图": {
 "icon": "VANILLA:map",
@@ -8944,9 +8974,11 @@
 "src": "code"
 },
 "羊肉片": {
+"color": "#ff5555",
 "icon": "images/items/home_mutton_slice.png",
 "id": "shumc:home_mutton_slice",
-"src": "wiki"
+"lore": "做菜料 · 羊肉面 / 卷饼 / 土豆派的原料\n来源：砧板切生羊肉\n不收购",
+"src": "manual"
 },
 "羊驼刷怪蛋": {
 "icon": "VANILLA:llama_spawn_egg",
@@ -9931,9 +9963,11 @@
 "src": "vanilla"
 },
 "蛋糕块": {
+"color": "#ff55ff",
 "icon": "images/items/home_cake_slice.png",
 "id": "shumc:home_cake_slice",
-"src": "wiki"
+"lore": "做菜料 · 直接吃：速度 I 20 秒\n来源：砧板切蛋糕（一个切 7 块）\n不收购",
+"src": "manual"
 },
 "蛋黄酱制作机": {
 "icon": "images/items/mayo_machine.png",
@@ -11726,9 +11760,11 @@
 "src": "vanilla"
 },
 "面团": {
+"color": "#ffffff",
 "icon": "images/items/home_dough.png",
 "id": "shumc:home_dough",
-"src": "wiki"
+"lore": "做菜料 · 砧板切成生面条；饺子 / 卷饼 / 派的原料\n来源：小麦 ×3 + 水桶（或鸡蛋）合成 3 个\n茶屋行情开着时能出货（基准 1 币）",
+"src": "manual"
 },
 "鞍": {
 "icon": "VANILLA:saddle",
@@ -12052,9 +12088,11 @@
 "src": "vanilla"
 },
 "麻绳": {
+"color": "#ffaa00",
 "icon": "images/items/home_rope.png",
 "id": "shumc:home_rope",
-"src": "wiki"
+"lore": "做菜料 · 拿着右键番茄苗 = 搭架（番茄要搭架才长得高）\n来源：3 根稻草竖排合成 2 根\n茶屋行情开着时能出货（基准 1 币）",
+"src": "manual"
 },
 "黄绿色地毯": {
 "icon": "VANILLA:lime_carpet",

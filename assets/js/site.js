@@ -106,7 +106,8 @@
     var name = slot.getAttribute("data-tip");
     if (!name) return;
     var lore = slot.getAttribute("data-lore") || "", id = slot.getAttribute("data-id") || "", r = slot.getAttribute("data-rarity") || "";
-    var h = '<div class="tn' + (r ? " r-" + r : "") + '">' + esc(name) + "</div>";
+    var col = slot.getAttribute("data-color");
+    var h = '<div class="tn' + (r ? " r-" + r : "") + '"' + (col && /^#[0-9a-f]{6}$/i.test(col) ? ' style="color:' + col + '"' : "") + ">" + esc(name) + "</div>";
     lore.split("\n").forEach(function (l) { if (l) h += '<div class="tl">' + esc(l) + "</div>"; });
     if (id) h += '<div class="tid">' + esc(id) + "</div>";
     tip.innerHTML = h;
