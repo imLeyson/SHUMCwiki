@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>茶屋行情 · SHUMC鼠鼠茶屋 新手百科</title>
+<meta name="description" content="🍵 茶屋行情 /hangqing：247 样东西每天 0 点调价（原价 70%–130%）、热门 / 滞销、7 天走势；每人每天一份出货额度所有玩法共用（8 万全价、8–12 万半价、结转 4 万、新人前 3 天减半）；物产不写价格、鱼只写体型、能叠一组">
+<link rel="icon" href="images/brand/pack.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- meta:start -->
+<meta name="theme-color" content="#603e31">
+<link rel="apple-touch-icon" href="images/brand/pack.png">
+<link rel="canonical" href="https://imleyson.github.io/SHUMCwiki/market.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="茶屋行情 · SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:description" content="🍵 茶屋行情 /hangqing：247 样东西每天 0 点调价（原价 70%–130%）、热门 / 滞销、7 天走势；每人每天一份出货额度所有玩法共用（8 万全价、8–12 万半价、结转 4 万、新人前 3 天减半）；物产不写价格、鱼只写体型、能叠一组">
+<meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/market.html">
+<meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- meta:end -->
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-toggle" type="button" aria-label="打开目录">☰ 目录</button>
+  <a class="brand" href="index.html">
+    <img class="logo px" src="images/brand/pack.png" alt="SHUMC">
+    <span class="brand-text"><span class="brand-name">SHUMC鼠鼠茶屋</span><span class="brand-sub">新手百科 · Wiki</span></span>
+  </a>
+  <div class="search-wrap">
+    <img class="search-icon px" src="images/art/journal.png" alt="">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+</header>
+<div class="layout">
+<nav id="sidebar" aria-label="目录"></nav>
+<main class="content">
+<header class="page-head"><img class="px" src="images/items/ui_market_stats.png" alt=""><div><h1>🍵 茶屋行情</h1><p class="lead">这页讲每天浮动的收购价和所有玩法共用的出货额度；你能知道今天卖什么划算、一天能卖多少。</p></div></header>
+<section class="sec sec-top">
+<p>🍵 <strong>茶屋行情</strong>：系统收购的东西<strong>每天 0 点（北京时间）各自调一次价</strong>，在原价的 70%–130% 之间浮动；每人每天有<strong>一份出货额度，所有玩法共用</strong>。打开看今天的价：<code class="cmd">/hangqing</code>（<code class="cmd">/行情</code>、<code class="cmd">/hq</code>），或手账「📦 一键出货」那一格<strong>右键</strong>。</p>
+<div class="callout info"><p>物产说明里<strong>不再写价格</strong>，鱼也不再写长度、只写体型，所以同样的东西（同种、同星级、同体型）能叠成一组 64 个。今天值多少看 <code class="cmd">/hangqing</code>，或者拿在手上看动作栏。</p></div>
+</section>
+<section class="sec">
+<h2 id="每日行情"><img class="px" src="images/items/ui_market_stats.png" alt=""> 📈 每天的价怎么变</h2>
+<ul>
+  <li>能卖的东西一共 <strong>247 样，每样一个行情指数</strong>：作物、鱼和奇物、昆虫、牧场品、工坊成品（含家常菜）、做菜料、宴席一份、魔物核心……</li>
+  <li>每天 0 点按<strong>昨天全服卖了多少</strong>和前 7 天比：卖得多 → 降一点，卖得少 → 涨一点；再加 ±5% 随机，每天往原价拉回一点。<strong>一天最多变 ±15%</strong>，最低原价的 70%、最高 130%。</li>
+  <li>应季作物略便宜（−3%）、反季略贵（+3%），跟着当前季节走。</li>
+  <li>涨得最多的 3 样是 <strong>🔥 热门</strong>，跌得最多的 3 样是 <strong>❄ 滞销</strong>，0 点全服播报热门。商业街还有一块行情牌。</li>
+</ul>
+<h3 id="卖价公式">一件东西卖多少</h3>
+<p><strong>原价 × 星级（或鱼的体型）× 今天行情 × 你的专精 / 天赋加成（合计最多 +35%）× 💰 财运大吉 / 金秋庆典加成</strong>。</p>
+<div class="table-wrap"><table>
+<tr><th>鱼的体型</th><th>价钱倍率</th><th>大概多常见</th></tr>
+<tr><td>小</td><td>×0.8</td><td>约 22%</td></tr>
+<tr><td>中</td><td>×1.0</td><td>约 48%</td></tr>
+<tr><td>大</td><td>×1.3</td><td>约 25%</td></tr>
+<tr><td>巨物</td><td>×2.0</td><td>约 5%</td></tr>
+</table></div>
+<p>鱼的具体长度照样记进<a href="fishing.html">图鉴</a>、纪录、排行和钓鱼大赛，只是物品上不写了。</p>
+</section>
+<section class="sec">
+<h2 id="出货额度"><img class="px" src="images/items/ui_market_quota.png" alt=""> 💰 每天的出货额度（所有玩法共用）</h2>
+<p>每人每天一份，按<strong>今天的行情价</strong>累计：</p>
+<div class="table-wrap"><table>
+<tr><th>今天已卖</th><th>后面怎么收</th></tr>
+<tr><td>8 万以内</td><td>全价</td></tr>
+<tr><td>8 万 ~ 12 万</td><td>半价</td></tr>
+<tr><td>12 万以上</td><td>不收，东西留在背包 / 出货箱里，明天再卖</td></tr>
+</table></div>
+<ul>
+  <li><strong>没用完的全价额度</strong>最多留 <strong>4 万</strong>到明天（全价线变成 8 万 + 结转）。</li>
+  <li><strong>新人</strong>第一次进服后的前 3 天，额度（全价、半价、结转）都减半。</li>
+  <li><strong>算进额度的</strong>：<code class="cmd">/sell</code>、📦 出货箱、茶屋订单 / 合作订单 / 师徒发的币、帮工捡回来的币袋。</li>
+  <li><strong>不算的</strong>：玩家之间转账和交易、箱子商店、红包、签到、活动 / 节日 / 小游戏、星渊、公会奖励。</li>
+  <li>开了行情以后，以前那些分开的上限都不用了：同一种东西 64 / 192 个打折、鱼 / 作物 / 牧场 / 昆虫各 1 万 / 2 万打折、工坊成品 4.5 万封顶、作物 6.5 万 / 10 万封顶、晨露茶芽每天 64 个，全部换成这一份额度。</li>
+</ul>
+<h3 id="零头">1–2 币的小东西</h3>
+<p>出货按小数价累计，整单到手取整，<strong>不到 1 币的零头记着、下次出货补上</strong>。10 币以下的价格显示一位小数。例：64 根稻草在行情 1.3 那天卖 83 币。分开一件件卖也不会多拿。</p>
+</section>
+<section class="sec">
+<h2 id="在哪看"><img class="px" src="images/items/ui_market_map.png" alt=""> 🔎 在哪看</h2>
+<div class="table-wrap"><table>
+<tr><th>在哪</th><th>看到什么</th></tr>
+<tr><td><code class="cmd">/hangqing</code> 首页</td><td>📖 怎么算 · 💰 今天的额度（全价还剩、半价还能卖、昨天结转、今天已卖）· 📈 今日行情 · 🔥 热门 3 样 · ❄ 滞销 3 样</td></tr>
+<tr><td>首页下面 5 个价目</td><td>🌾 农 · 🎣 渔 / 虫 · 🐮 牧 · 🫖 工坊 · ⚔ 冒险：每样今天的价和<strong>最近 7 天走势</strong>（▁▂▃▅▇，右边是今天）</td></tr>
+<tr><td>手里拿着能卖的东西</td><td>动作栏「今日约 xx 币/个 ↑」</td></tr>
+<tr><td><code class="cmd">/sell</code> 卖完</td><td>「📊 今天还能全价卖 N 币」</td></tr>
+<tr><td>📦 出货箱头顶的字（只有箱主看得到）</td><td>按今天的价预估能卖多少 + 剩余额度</td></tr>
+</table></div>
+</section>
+<section class="sec">
+<h2 id="老物产">🔄 以前的鱼和作物会怎样</h2>
+<p>说明里还写着价格、鱼还写着长度的老物产，在你进服、打开箱子、捡起来时<strong>自动换成新格式</strong>（原地换、数量不变，换过的不会再动）；鱼按以前的长度换成对应体型。之后就能和新的叠在一起。</p>
+</section>
+<section class="sec">
+<h2 id="常见问题">常见问题</h2>
+<ul class="qa">
+  <li><strong>东西卖不出去了？</strong> 今天已经卖到 12 万，留着明天卖；或者交<a href="cozylife.html#茶屋订单">茶屋订单</a>（也算额度）、自己做菜吃。</li>
+  <li><strong>为什么今天比昨天便宜？</strong> 昨天全服卖这样东西的人多。换一样卖，或等它涨回来（每天往原价拉回）。</li>
+  <li><strong>小号自己卖给自己能多卖吗？</strong> 每个号用自己的额度；新号前 3 天还减半。</li>
+</ul>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.129 / CozyAbyss 0.12.3 / CozyFish 1.5.16 / CozyGames 0.2.1 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
+  图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
+</footer>
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

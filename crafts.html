@@ -58,7 +58,7 @@
 <p>左边点一道菜 → 原料从背包自动放进锅 → 点 🔥 开火 → 「灶上在做」慢慢做好 → 点一下收。也可以自己把原料拖进锅里，凑对了一样能开火。</p>
 <div class="table-wrap"><table>
 <tr><th>界面</th><th>说明</th></tr>
-<tr><td>顶上页签</td><td>🍲 料理 · 🍵 茶饮 · 🍓 果酱 · 🥐 烘焙 · 🍶 酒坊 · 🔮 秘方；最右是你的 🍶 醉意开关。一类超过 9 道会有「下一页 ▶」</td></tr>
+<tr><td>顶上页签（配方本 8 页）</td><td>🍲 汤羹炖菜 · 🍚 饭面主食 · 🍳 煎烤简餐 · 🥐 甜点烘焙 · 🍵 茶饮 · 🍓 果酱调料 · 🍶 酒坊 · 🔮 秘方，按「这是什么菜」分；接订单时订单点名的那类出现在哪几页，那几页的页签标 📋；最右是你的 🍶 醉意开关。一页超过 9 道会有「下一页 ▶」。带 🏡 的是<a href="homestyle.html">家常菜</a></td></tr>
 <tr><td>配方按钮</td><td>写着效果、时间、卖价，逐样列原料（✔ 有 / ✖ 缺多少）；每样原料后面有一句灰字「← 从哪来」（比如「炽焰朝天椒 ← 夏天种，/farm 种子店买种子」「任意鱼 ← 钓鱼」）。左键一键放料，Shift+左键放好直接开火</td></tr>
 <tr><td>锅（6 格）+ 盛器格</td><td>盛器格只放碗 / 玻璃瓶。锅里多放了别的东西就认不出</td></tr>
 <tr><td>🔥 火候</td><td>显示站点 +15%、季节、搭子等加成</td></tr>
@@ -76,7 +76,7 @@
 <tr><td>🔔 做好提醒</td><td>做好时提醒你一次，写明在哪收；不在线就下次上线说。家具上方会显示「✔ 做好了」</td></tr>
 <tr><td>🤖 自动收取</td><td>酿造师天赋「自动收取」：自己灶位和<strong>自己酿造台上</strong>做好的都会自动进背包（背包满了就留在台上；酒等陈酿满了才收）</td></tr>
 <tr><td>收回酿造台</td><td>会先把做好的收进背包；还有在做的、正在陈酿的酒，就收不回来（会告诉你还要多久）</td></tr>
-<tr><td>💰 卖钱上限</td><td>灶台成品每天卖钱有上限，到手最多约 3.15 万，见<a href="economy.html#出货额度">经济</a>；交订单不受影响</td></tr>
+<tr><td>💰 卖钱</td><td>灶台成品按<a href="market.html">茶屋行情</a>每天浮动的价收，算进每人每天一份、所有玩法共用的出货额度（8 万全价、8–12 万半价）</td></tr>
 </table></div>
 <p>共 <strong>51 道</strong>：34 道灶台新菜和酒见<a href="recipes.html#茶屋灶台菜单">灶台菜单</a>（12-12 新加 🐟 鱼露鲜汤、🍙 鱼露拌饭、💎 星砂琉璃茶、🎋 竹筒饭），老 17 道见<a href="recipes.html#茶屋工坊配方">工坊配方</a>。</p>
 <div class="table-wrap"><table>
@@ -127,16 +127,17 @@
 <p><code class="cmd">/feast</code> 买 <strong>3D 烹饪灶台</strong>（1,200 币）摆在家里：右键选菜开火，做菜时右键颠勺加速。做好的大餐摆上桌（矮桌、方桌、长茶桌、被炉等），大家分着吃。食材平均 2.5★ 出「秘制」，3.5★ 出「御膳」。</p>
 <div class="table-wrap stack-wrap"><table class="stack">
 <thead><tr><th>大餐</th><th>主要食材</th><th>效果</th><th>炭火费</th></tr></thead><tbody>
-<tr><td data-label="大餐"><img class="px" src="images/items/feast_strawberry_cake.png" alt="">樱露草莓奶油蛋糕</td><td data-label="主要食材">樱桃草莓 ×2、鲜奶、鸡蛋 ×2、糖 ×2</td><td data-label="效果">生命恢复 II + 速度 I（5 分钟）· 5 份</td><td data-label="炭火费">120 币</td></tr>
-<tr><td data-label="大餐"><img class="px" src="images/items/feast_sashimi_boat.png" alt="">鱼王豪华刺身船</td><td data-label="主要食材">任意星级鱼 ×3、抹茶嫩芽、海带 ×2</td><td data-label="效果">水下呼吸 + 幸运 II + 急迫 I（6 分钟）· 5 份</td><td data-label="炭火费">180 币</td></tr>
-<tr><td data-label="大餐"><img class="px" src="images/items/feast_truffle_soup.png" alt="">黑金松露奶油浓汤</td><td data-label="主要食材">黑松露、鲜奶 ×2、奶油防风草 ×2</td><td data-label="效果">抗性 I + 抗火 + 饱和（6 分钟）· 5 份</td><td data-label="炭火费">220 币</td></tr>
-<tr><td data-label="大餐"><img class="px" src="images/items/feast_matcha_parfait.png" alt="">宇治抹茶樱花芭菲</td><td data-label="主要食材">抹茶嫩芽 ×2、樱桃草莓、鲜奶、百花蜜</td><td data-label="效果">速度 II + 跳跃 II + 樱花光环（5 分钟）· 5 份</td><td data-label="炭火费">160 币</td></tr>
-<tr><td data-label="大餐"><img class="px" src="images/items/feast_cheese_fondue.png" alt="">星露芝士铜锅</td><td data-label="主要食材">陈年奶酪 ×2、蛋黄酱、板栗金南瓜 ×2</td><td data-label="效果">力量 I + 生命吸收 II + 饱和（6 分钟）· 5 份</td><td data-label="炭火费">220 币</td></tr>
-<tr><td data-label="大餐"><img class="px" src="images/items/feast_royal_banquet.png" alt="">鼠鼠茶屋满汉全席</td><td data-label="主要食材">松露精油、陈年奶酪、星级鱼 ×2、樱桃草莓 ×2</td><td data-label="效果">速度 / 急迫 / 幸运 / 再生 / 抗性（8 分钟）· 8 份 + 全服播报</td><td data-label="炭火费">680 币</td></tr>
+<tr><td data-label="大餐"><span><img class="px" src="images/items/feast_strawberry_cake.png" alt="">樱露草莓奶油蛋糕</span></td><td data-label="主要食材">樱桃草莓 ×2、鲜奶、鸡蛋 ×2、糖 ×2</td><td data-label="效果">生命恢复 II + 速度 I（5 分钟）· 5 份</td><td data-label="炭火费">120 币</td></tr>
+<tr><td data-label="大餐"><span><img class="px" src="images/items/feast_sashimi_boat.png" alt="">鱼王豪华刺身船</span></td><td data-label="主要食材">任意星级鱼 ×3、抹茶嫩芽、海带 ×2</td><td data-label="效果">水下呼吸 + 幸运 II + 急迫 I（6 分钟）· 5 份</td><td data-label="炭火费">180 币</td></tr>
+<tr><td data-label="大餐"><span><img class="px" src="images/items/feast_truffle_soup.png" alt="">黑金松露奶油浓汤</span></td><td data-label="主要食材">黑松露、鲜奶 ×2、奶油防风草 ×2</td><td data-label="效果">抗性 I + 抗火 + 饱和（6 分钟）· 5 份</td><td data-label="炭火费">220 币</td></tr>
+<tr><td data-label="大餐"><span><img class="px" src="images/items/feast_matcha_parfait.png" alt="">宇治抹茶樱花芭菲</span></td><td data-label="主要食材">抹茶嫩芽 ×2、樱桃草莓、鲜奶、百花蜜</td><td data-label="效果">速度 II + 跳跃 II + 樱花光环（5 分钟）· 5 份</td><td data-label="炭火费">160 币</td></tr>
+<tr><td data-label="大餐"><span><img class="px" src="images/items/feast_cheese_fondue.png" alt="">星露芝士铜锅</span></td><td data-label="主要食材">陈年奶酪 ×2、蛋黄酱、板栗金南瓜 ×2</td><td data-label="效果">力量 I + 生命吸收 II + 饱和（6 分钟）· 5 份</td><td data-label="炭火费">220 币</td></tr>
+<tr><td data-label="大餐"><span><img class="px" src="images/items/feast_royal_banquet.png" alt="">鼠鼠茶屋满汉全席</span></td><td data-label="主要食材">松露精油、陈年奶酪、星级鱼 ×2、樱桃草莓 ×2</td><td data-label="效果">速度 / 急迫 / 幸运 / 再生 / 抗性（8 分钟）· 8 份 + 全服播报</td><td data-label="炭火费">680 币</td></tr>
 </tbody></table></div>
 <figure class="menu-shot"><a href="images/menus/full/feast.png"><img src="images/menus/feast.png" alt="宴席灶台（/feast）" loading="lazy"></a><figcaption>宴席灶台（/feast） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 <figure class="menu-shot wide"><a href="images/models/food/feast_3d_new.webp"><img src="images/models/food/feast_3d_new.webp" alt="摆上桌的 3D 大餐：上排 6 道宴席，下排满汉全席和四季盛宴（模型渲染图）" loading="lazy"></a><figcaption>摆上桌的 3D 大餐：上排 6 道宴席，下排满汉全席和四季盛宴（模型渲染图）</figcaption></figure>
 <p>做菜时锅上转的也是这道菜的 3D 样子。</p>
+<p>🏡 <strong>8 道家常宴席</strong>（蜂蜜烤全鸡、什锦南瓜盅、蜜汁烤火腿、牧人土豆派、鲜鱼饭卷拼盘、金苹果派、甜浆果芝士蛋糕、可可巧克力派）也在这里做：大菜拿空碗盛一份、派空手切一块带走吃。配方见<a href="recipes.html#家常宴席">家常宴席</a>。</p>
 </section>
 <section class="sec">
 <h2 id="锻造">星露锻造坊 /forge</h2>
@@ -144,10 +145,10 @@
 <h3 id="🔥-四种锻造合金">🔥 四种锻造合金</h3>
 <div class="table-wrap stack-wrap"><table class="stack">
 <thead><tr><th>合金</th><th>配方</th><th>工费</th><th>用途</th></tr></thead><tbody>
-<tr><td data-label="合金"><img class="px" src="images/items/star_iron_ingot.png" alt="">星露精铁锭</td><td data-label="配方">铁锭 ×4 + 煤炭 ×2</td><td data-label="工费">10 币</td><td data-label="用途">基础升星材料</td></tr>
-<tr><td data-label="合金"><img class="px" src="images/items/sakura_steel_ingot.png" alt="">樱花秘银锭</td><td data-label="配方">精铁锭 ×2 + 金锭 ×2 + 樱花树叶 ×2</td><td data-label="工费">25 币</td><td data-label="用途">★3~★5 升星核心</td></tr>
-<tr><td data-label="合金"><img class="px" src="images/items/amethyst_core.png" alt="">星辉紫晶核</td><td data-label="配方">紫水晶碎片 ×4 + 钻石 ×1</td><td data-label="工费">40 币</td><td data-label="用途">★5 突破与铭刻</td></tr>
-<tr><td data-label="合金"><img class="px" src="images/items/whetstone_ruby.png" alt="">红莲淬火石</td><td data-label="配方">红石 ×4 + 下界石英 ×2 + 金锭 ×1</td><td data-label="工费">30 币</td><td data-label="用途">高阶淬火与战斗铭刻</td></tr>
+<tr><td data-label="合金"><span><img class="px" src="images/items/star_iron_ingot.png" alt="">星露精铁锭</span></td><td data-label="配方">铁锭 ×4 + 煤炭 ×2</td><td data-label="工费">10 币</td><td data-label="用途">基础升星材料</td></tr>
+<tr><td data-label="合金"><span><img class="px" src="images/items/sakura_steel_ingot.png" alt="">樱花秘银锭</span></td><td data-label="配方">精铁锭 ×2 + 金锭 ×2 + 樱花树叶 ×2</td><td data-label="工费">25 币</td><td data-label="用途">★3~★5 升星核心</td></tr>
+<tr><td data-label="合金"><span><img class="px" src="images/items/amethyst_core.png" alt="">星辉紫晶核</span></td><td data-label="配方">紫水晶碎片 ×4 + 钻石 ×1</td><td data-label="工费">40 币</td><td data-label="用途">★5 突破与铭刻</td></tr>
+<tr><td data-label="合金"><span><img class="px" src="images/items/whetstone_ruby.png" alt="">红莲淬火石</span></td><td data-label="配方">红石 ×4 + 下界石英 ×2 + 金锭 ×1</td><td data-label="工费">30 币</td><td data-label="用途">高阶淬火与战斗铭刻</td></tr>
 </tbody></table></div>
 <p><strong>♻ 熔解</strong>：主手的铁 / 金 / 钻石 / 下界合金装备熔回合金，退 15–45 币。</p>
 <h3 id="⭐-升星-★0-→-★5">⭐ 升星 ★0 → ★5</h3>
@@ -178,11 +179,11 @@
 <p>主手 ★5 以上的武器、弓弩、护甲、盾。材料主要来自<a href="abyss.html">星渊</a>。</p>
 <div class="table-wrap stack-wrap"><table class="stack">
 <thead><tr><th>升星</th><th>成功率</th><th>工费</th><th>材料</th></tr></thead><tbody>
-<tr><td data-label="升星">★5 → ★6</td><td data-label="成功率">80%</td><td data-label="工费">3,000 币</td><td data-label="材料"><img class="px" src="images/items/amethyst_core.png" alt="">紫晶核 ×2 + <img class="px" src="images/items/abyss_rune_shard.png" alt="">符文碎片 ×5</td></tr>
+<tr><td data-label="升星">★5 → ★6</td><td data-label="成功率">80%</td><td data-label="工费">3,000 币</td><td data-label="材料"><span><img class="px" src="images/items/amethyst_core.png" alt="">紫晶核 ×2 + <img class="px" src="images/items/abyss_rune_shard.png" alt="">符文碎片 ×5</span></td></tr>
 <tr><td data-label="升星">★6 → ★7</td><td data-label="成功率">65%</td><td data-label="工费">6,000 币</td><td data-label="材料">紫晶核 ×3 + 符文碎片 ×10</td></tr>
-<tr><td data-label="升星">★7 → ★8</td><td data-label="成功率">50%</td><td data-label="工费">12,000 币</td><td data-label="材料">紫晶核 ×4 + 符文碎片 ×15 + <img class="px" src="images/items/abyss_boss_core.png" alt="">首领晶核 ×1</td></tr>
+<tr><td data-label="升星">★7 → ★8</td><td data-label="成功率">50%</td><td data-label="工费">12,000 币</td><td data-label="材料"><span>紫晶核 ×4 + 符文碎片 ×15 + <img class="px" src="images/items/abyss_boss_core.png" alt="">首领晶核 ×1</span></td></tr>
 <tr><td data-label="升星">★8 → ★9</td><td data-label="成功率">40%</td><td data-label="工费">22,000 币</td><td data-label="材料">紫晶核 ×5 + 符文碎片 ×20 + 首领晶核 ×2</td></tr>
-<tr><td data-label="升星">★9 → ★10</td><td data-label="成功率">30%</td><td data-label="工费">40,000 币</td><td data-label="材料">紫晶核 ×6 + 符文碎片 ×30 + <img class="px" src="images/items/abyss_core.png" alt="">星渊晶核 ×1</td></tr>
+<tr><td data-label="升星">★9 → ★10</td><td data-label="成功率">30%</td><td data-label="工费">40,000 币</td><td data-label="材料"><span>紫晶核 ×6 + 符文碎片 ×30 + <img class="px" src="images/items/abyss_core.png" alt="">星渊晶核 ×1</span></td></tr>
 </tbody></table></div>
 <ul>
   <li><strong>失败不掉星</strong>：扣一半工费和材料，下次成功率 +10%（成功后清零）。</li>
@@ -271,7 +272,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.122b / CozyAbyss 0.12.3 / CozyFish 1.5.14 / CozyGames 0.2.0 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.129 / CozyAbyss 0.12.3 / CozyFish 1.5.16 / CozyGames 0.2.1 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
