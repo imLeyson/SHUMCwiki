@@ -47,20 +47,35 @@ commands.html       常用指令速查（只收玩家指令）
 faq.html            常见问题、术语表、星级与品质对照
 404.html            找不到页面时 GitHub Pages 显示的页面（用 <base href="/SHUMCwiki/">，所以链接都能用）
 sitemap.xml         站点地图（新增页面时顺手加一行）
-assets/css/site.css 全站样式（樱花茶屋风，先按手机窄屏设计；色板取自材质包 menu_art.PIGMENTS）
+assets/css/site.css 全站样式（2026-12-13 起：茶屋暖木 × Minecraft Wiki 风；先按手机窄屏设计；色值取自材质包菜单底图 menu_*.png）
+assets/fonts/       标题像素字（Fusion Pixel 12px 子集，OFL-1.1，许可见 OFL.txt；tools/build_font.py 生成）
+assets/search-index.json 站内搜索索引（tools/build_search.py 生成；改了页面内容要重跑）
 assets/js/nav.js    页面清单：侧边栏分组和顺序 + 站内搜索的页面范围（由 tools/nav.py 生成，别手改）
 tools/nav.py        导航生成器：改里面的 GROUPS / PAGES 后运行 python3 tools/nav.py，同时更新 nav.js 和首页「玩法地图」
-assets/js/site.js   侧边栏、页内目录、上一页/下一页、搜索、菜单图灯箱
+assets/js/site.js   侧边栏、页内目录、上一页/下一页、页底导航框、物品格悬停提示、搜索、菜单图灯箱
 images/brand/       pack.png（站点 logo 与 favicon）、og-card.png（分享链接时的预览图 1200×630）
 images/art/         材质包 resource-pack/menu-art/ 里的菜单插画（侧边栏和卡片图标）
 images/items/       材质包 assets/shumc/textures/item/ 里的物品、鱼、作物、昆虫贴图（32×32）
 images/models/      3D 模型渲染图（furniture/ 家具（含扭蛋机）、plush/ 扭蛋玩偶、monsters/ 星渊怪物，取自材质包 furniture_preview 与 monsters/preview 的 3/4 视角，webp 透明底）
 images/menus/       游戏菜单渲染图（只保留箱子部分，网页内嵌用）
 images/menus/full/  同一菜单的完整渲染图（带每个按钮的悬停说明，点图时在灯箱里打开）
+images/mc/          界面小图：星级 / 星尘 / 皇冠 / 爱心 / 钱包、合成箭头、交易箭头、火焰、木板底纹；item/ 原版物品贴图、block/ 原版方块等轴图（Minecraft 26.3 客户端贴图，tools/mc_icons.py 生成）
+images/shots/       实机截图（站长在游戏里拍，见 docs/screenshot-shotlist.md；放进来后运行 python3 tools/shot_todo.py --fill）
+docs/               审查记录 audit-2026-12-13.md、实机截图拍摄清单 screenshot-shotlist.md
+tools/strip_emoji.py  去 emoji / 检查（python3 tools/strip_emoji.py --check，提交前跑一次，应为 0）
+tools/mcui.py       把配方 / 兑换表格转成物品格（一次性转换用；item_names*.json 是名字 → 图标对照）
 .nojekyll           让 GitHub Pages 原样发布文件
 ```
 
-## 排版约定（2026-12-09 起）
+## 排版约定（2026-12-09 起，2026-12-13 改版补充）
+
+- **不用 emoji**（站长 2026-12-13）。星级写 `<i class="g g-star" title="星"></i>`，星尘 `g-dust`，珍品 `g-crown`，颗心 `g-heart`，茶屋币 `g-coin`；按钮写文字（「礼物」「锁」）。提交前跑 `python3 tools/strip_emoji.py --check`。
+- **物品格**：`<span class="slot" tabindex="0" data-tip="名字" data-lore="说明（可多行）" data-id="shumc:xxx"><img src="images/items/xxx.png" alt="名字"><b class="ct">2</b></span>`。悬停 / 点一下出现 MC 式紫边提示。
+- **合成格**：`<div class="mc-recipe"><div class="mc-gui"><div class="mc-gui-title">工作台 · 有序合成</div><div class="mc-craft"><div class="mc-grid">9 个 .slot（空格用 .slot.empty）</div><i class="mc-arrow"></i><span class="slot big">产物</span></div></div><p class="craft-note">说明</p></div>`。
+- **原料列**：`<div class="ing"><span class="slots">物品格…</span><span class="ing-txt">原文（带链接）</span></div>`。
+- **兑换表**：`<div class="mc-trades"><div class="t-head">标题</div><div class="trade"><div class="t-row"><span class="t-cost">花费格</span><i class="t-arrow"></i>换到的格</div><div class="t-info"><div class="t-name">名字</div><div class="t-price">价格</div><span class="t-limit">每周 5 次</span><span class="t-req">需首通第 20 层</span><div class="t-note">备注</div></div></div></div>`。
+- **信息框**：`<aside class="infobox float">`（标题 `.ib-title`、图 `.ib-img`、`<dl>` 行），电脑上浮在右边，手机上变成横排小卡。
+- **实机截图**：没拍到的不放假图，用 `tools/shot_todo.py` 里的占位（「实机截图待补」）。
 
 - 每页开头：标题 + 一句「这一页」（这页讲什么、你能做什么），写在 `<p class="lead">`。
 - 每个 `<h2>` 和它下面的内容包在一个 `<section class="sec">` 卡片里；`<h2>` 前面的导语放 `<section class="sec sec-top">`。
@@ -68,11 +83,11 @@ images/menus/full/  同一菜单的完整渲染图（带每个按钮的悬停说
 - 4 列及以上的表格加 `class="stack"`，每个 `<td>` 带 `data-label="列名"`：手机上每行变成一张小卡片，电脑上照常是表格。
 - 侧边栏和首页「玩法地图」按新人的阅读顺序分组（2026-12-12 起）：新手入门 → 日常玩法 → 经济与专精 → 家园与社交 → 星渊秘境 → 冒险与战斗 → 活动与小游戏 → 装扮 → 速查。新增页面时在 `tools/nav.py` 的 `PAGES` 里加一行再运行它。
 - 「最近更新」用 `<div class="updates">`：最新两条展开，旧的折叠在 `<details>` 里。
-- 改了页面内容记得把 `site.js` 里的搜索缓存键（`shumc-search-vNN`）加 1。
+- 改了页面内容记得运行 `python3 tools/build_search.py`，并把 `site.js` 里的搜索缓存键（`shumc-search-vNN`）加 1。
 
 ## 本地预览
 
-搜索功能会用 `fetch` 读取各页面，所以请用本地服务器打开（直接双击 html 也能看，只是搜索不可用）：
+搜索功能会用 `fetch` 读取 `assets/search-index.json`（读不到时再抓各页面），所以请用本地服务器打开（直接双击 html 也能看，只是搜索不可用）：
 
 ```bash
 python3 -m http.server 8000
@@ -127,6 +142,10 @@ python3 -m http.server 8000
 
 ## 图片从哪来
 
+- **原版物品 / 方块**（2026-12-13 起）：`images/mc/item/` 是 Minecraft 26.3 客户端 jar 里的原版贴图原样复制；`images/mc/block/` 是 `tools/mc_icons.py` 按原版方块模型 JSON 把顶 / 左 / 右三面画成的等轴小图。合成格、原料格里的原版材料（小麦、铁锭、泥土……）用这些。
+- **木板底纹**：`images/mc/bg_planks.png`（云杉木板）、`bar_planks.png`（深色橡木板）、`cherry.png`（樱花木板），原版贴图调暗 / 调色。
+- **专精特产**（晨露茶芽 / 鲜润鱼露 / 茶具星砂）在游戏里就是原版杜鹃树叶 / 海晶砂粒 / 紫水晶碎片的样子（CozyLife `ProfessionManager.SpecialtyItem`），所以用原版图。
+
 - **物品 / 鱼 / 作物 / 昆虫贴图**：复制自 SHUMC 仓库 `resource-pack/assets/shumc/textures/item/`，文件名和 `shumc:` 模型 id 一致（例如 `fish_koi.png`）。要加新图标，从那里复制到 `images/items/` 即可。
 - **衣橱背饰模型图**：`images/models/wardrobe/wings_*.webp` 裁自 SHUMC 仓库 `插件指令与玩法文档/img/wardrobe/wings_preview.png`（`resource-pack/wardrobe_v5/preview_wings.py` 的模型渲染）。
 - **菜单插画**：复制自 `resource-pack/menu-art/`。
@@ -147,3 +166,8 @@ python3 -m http.server 8000
 ## 开启 GitHub Pages
 
 仓库 Settings → Pages → Build and deployment：Source 选 **Deploy from a branch**，Branch 选 **main** / **/(root)**，保存。几分钟后访问 <https://imleyson.github.io/SHUMCwiki/>。
+
+## 改版记录
+
+- **2026-12-13 MC 百科风改版**（分支 `restyle-mcwiki`，站长 12-13 19:42「不要有 emoji，更贴合 mcwiki 的感觉，合成表、兑换内容、图片做好看」）：全站去 emoji（3,551 → 0）；新样式（木板底、茶屋菜单纸色面板、像素标题字、表格 wikitable 式）；6 个工作台合成格改成 MC 3×3 物品格；灶台菜 / 家常菜 / 宴席 / 工坊 / 军械 / 渊器 / 刻印 161 个原料格换成物品格；星辉兑换所（两章）和特产兑换改成村民交易式；配方图鉴 7 个信息框；物品格紫边悬停提示（带游戏内说明）；页底导航框；预生成搜索索引（搜物品名带图）；18 处「实机截图待补」占位 + 拍摄清单。审查见 `docs/audit-2026-12-13.md`。
+
