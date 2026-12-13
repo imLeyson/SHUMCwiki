@@ -29,6 +29,7 @@ def main():
         m = re.search(r'<main class="content">(.*)</main>', s, re.S)
         body = m.group(1) if m else ''
         body = re.sub(r'<aside class="infobox.*?</aside>', ' ', body, flags=re.S)
+        body = re.sub(r'<figure class="shot-todo".*?</figure>', ' ', body, flags=re.S)
         parts = re.split(r'(<h[23][^>]*>.*?</h[23]>)', body, flags=re.S)
         cur = {'p': p['title'], 'h': p['href'], 'id': '', 't': p['title'], 'x': ''}
         for part in parts:

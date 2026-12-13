@@ -40,7 +40,7 @@ SHOTS = [
 def figure(title, desc, angle, fname):
     return ('<figure class="shot-todo" data-shot="' + fname + '"><div class="shot-box"><div><b>实机截图待补</b>'
             '<span>' + html.escape(title) + '</span></div></div>'
-            '<figcaption>拍摄建议：' + html.escape(angle) + '（清单见 docs/screenshot-shotlist.md）</figcaption></figure>')
+            '<figcaption>这里会换成游戏里的实机截图（还没拍，先不放假图）。</figcaption></figure>')
 
 
 VOID = {'img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'wbr', 'i'}

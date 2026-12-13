@@ -188,14 +188,16 @@ h1, h2, h3, h4 { color: var(--ink-2); line-height: 1.4; }
 h2 {
   font-family: var(--pixel); font-weight: 400; font-size: 24px; line-height: 1.2; color: var(--wood-dk);
   margin: 0 -12px 12px; padding: 12px 12px 9px; background: var(--strip); border-bottom: 2px solid var(--line-2);
-  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  display: flex; align-items: center; gap: 8px; flex-wrap: nowrap;
 }
 h2::before { content: ""; flex: 0 0 8px; width: 8px; height: 8px; background: var(--rose); box-shadow: 2px 2px 0 var(--wood-dk); }
 h2 img.px { width: 24px; height: 24px; }
-h3 { font-size: 17px; margin: 22px 0 8px; padding: 2px 0 4px 10px; border-left: 4px solid var(--wood-2); border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+h3 { font-size: 17px; margin: 22px 0 8px; padding: 2px 0 4px 10px; border-left: 4px solid var(--wood-2); border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; }
+h2 img.px, h3 img.px { flex: 0 0 auto; }
 h3 img.px { width: 26px; height: 26px; object-fit: contain; }
 h4 { font-size: 16px; margin: 16px 0 6px; }
 section.sec > h3:first-child { margin-top: 12px; }
+section.sec h2, section.sec h3 { clear: both; }
 
 code { font-family: var(--mono); font-size: .9em; color: #8f332e; background: var(--paper-hi); border: 1px solid var(--line); padding: 0 4px; white-space: nowrap; }
 code.cmd { font-weight: 700; }
@@ -384,9 +386,9 @@ figure.shot-todo figcaption { font-size: 13px; color: var(--muted); margin-top: 
 .ing .plus { align-self: center; color: var(--wood); font-weight: 800; padding: 0 1px; }
 
 /* ---------- 配方 GUI（工作台 / 灶台 / 砧板） ---------- */
-.mc-recipe { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px; margin: 10px 0 16px; }
-.mc-gui { display: inline-block; padding: 6px 10px 10px; max-width: 100%; }
-.mc-gui-title { font-family: var(--pixel); font-size: 12px; line-height: 1; color: #5b4434; margin: 2px 0 8px; }
+.mc-recipe { min-width: min(100%, 300px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 14px; margin: 10px 0 16px; }
+.mc-gui { display: inline-block; flex: 0 0 auto; padding: 6px 10px 10px; max-width: 100%; }
+.mc-gui-title { font-family: var(--pixel); font-size: 12px; line-height: 1.2; color: #5b4434; margin: 2px 0 8px; white-space: nowrap; }
 .mc-craft { display: flex; align-items: center; gap: 10px; }
 .mc-grid { display: grid; grid-template-columns: repeat(3, 40px); gap: 0; }
 .mc-grid.g2 { grid-template-columns: repeat(2, 40px); }
@@ -533,7 +535,12 @@ footer.site-footer a { color: #ffd98a; }
   table.stack td:first-child { display: block; padding-left: 10px; font-weight: 800; color: var(--ink-2); font-size: 15px; border-bottom: 1px solid var(--line); padding-bottom: 6px; margin-bottom: 2px; background: var(--paper-2) !important; }
   table.stack td:first-child::before { display: none; }
   .hero .hero-actions .btn { flex: 1 1 100%; }
-  .infobox .ib-img { grid-template-columns: auto; }
+  .infobox { display: grid; grid-template-columns: 92px 1fr; }
+  .infobox .ib-title { grid-column: 1 / -1; font-size: 24px; padding: 6px 8px 5px; }
+  .infobox .ib-img { border-bottom: 0; border-right: 2px solid var(--line); padding: 8px; align-content: start; }
+  .infobox .ib-img .slot.big { width: 64px; height: 64px; }
+  .infobox .ib-img .slot.big > img { width: 52px; height: 52px; }
+  .infobox dl { grid-template-columns: 4em 1fr; font-size: 13px; }
   .mc-gui { padding: 6px 8px 8px; }
 }
 @media (max-width: 380px) {
