@@ -1,7 +1,10 @@
-/* SHUMC鼠鼠茶屋 Wiki：侧边栏、页内目录、站内搜索、菜单截图灯箱。无需构建。 */
+/* SHUMC鼠鼠茶屋 Wiki：侧边栏、页内目录、页底导航框、物品格悬停提示、站内搜索、菜单图灯箱。无需构建。 */
 (function () {
   "use strict";
   var NAV = window.SHUMC_NAV || [];
+  var GROUPS = window.SHUMC_GROUPS || [];
+  var gIcon = {};
+  GROUPS.forEach(function (g) { gIcon[g.name] = g.icon; });
   var here = (location.pathname.split("/").pop() || "index.html").split("?")[0] || "index.html";
   if (!/\.html$/.test(here)) here = "index.html";
   var forcedPage = document.documentElement.getAttribute("data-page");
@@ -38,13 +41,13 @@
     NAV.forEach(function (p) {
       if (p.group !== lastGroup) {
         lastGroup = p.group;
-        side.appendChild(el("div", { "class": "nav-title" }, esc(p.group || "目录")));
+        side.appendChild(el("div", { "class": "nav-title" }, (gIcon[p.group] ? '<img src="' + gIcon[p.group] + '" alt="">' : "") + esc(p.group || "目录")));
         ul = el("ul");
         side.appendChild(ul);
       }
       var li = el("li");
       var a = el("a", { href: p.href, "class": "nav-link", title: p.desc || "" },
-        '<img class="px" src="' + p.icon + '" alt="">' + '<span>' + esc(p.title) + "</span>");
+        '<img class="px" src="' + p.icon + '" alt="">' + "<span>" + esc(p.title) + "</span>");
       li.appendChild(a);
       if (p.href === here) {
         li.className = "current";
@@ -53,7 +56,7 @@
           var toc = el("ul", { "class": "toc" });
           main.querySelectorAll("h2").forEach(function (h) {
             var t = el("li");
-            t.appendChild(el("a", { href: "#" + h.id }, esc(h.textContent.replace(/^❀\s*/, ""))));
+            t.appendChild(el("a", { href: "#" + h.id }, esc(h.textContent.trim())));
             toc.appendChild(t);
           });
           if (toc.children.length) li.appendChild(toc);
@@ -66,12 +69,12 @@
     document.body.appendChild(shade);
     shade.addEventListener("click", function () { document.body.classList.remove("nav-open"); });
     var cur = side.querySelector("li.current");
-    if (cur && cur.scrollIntoView) { try { side.scrollTop = Math.max(0, cur.offsetTop - 80); } catch (e) {} }
+    if (cur) { try { side.scrollTop = Math.max(0, cur.offsetTop - 80); } catch (e) {} }
   }
   var toggle = document.querySelector(".menu-toggle");
   if (toggle) toggle.addEventListener("click", function () { document.body.classList.toggle("nav-open"); });
 
-  /* ---- 上一页 / 下一页 ---- */
+  /* ---- 上一页 / 下一页 + 页底导航框 ---- */
   var idx = NAV.findIndex(function (p) { return p.href === here; });
   if (main && idx >= 0) {
     var pn = el("nav", { "class": "page-nav" });
@@ -79,12 +82,71 @@
     if (idx < NAV.length - 1) pn.appendChild(el("a", { href: NAV[idx + 1].href, "class": "next" }, "<small>下一页 →</small>" + esc(NAV[idx + 1].title)));
     main.appendChild(pn);
   }
+  if (main && NAV.length) {
+    var nb = el("details", { "class": "navbox" });
+    if (window.matchMedia && window.matchMedia("(min-width: 960px)").matches) nb.setAttribute("open", "");
+    var html = "<summary>SHUMC鼠鼠茶屋 百科目录</summary>";
+    var order = GROUPS.length ? GROUPS.map(function (g) { return g.name; }) : NAV.map(function (p) { return p.group; }).filter(function (g, i, a) { return a.indexOf(g) === i; });
+    order.forEach(function (g) {
+      var links = NAV.filter(function (p) { return p.group === g; }).map(function (p) {
+        return '<a href="' + p.href + '"' + (p.href === here ? ' class="cur" aria-current="page"' : "") + ">" + esc(p.title) + "</a>";
+      });
+      if (!links.length) return;
+      html += '<div class="nb-row"><div class="nb-group">' + (gIcon[g] ? '<img src="' + gIcon[g] + '" alt="">' : "") + esc(g) + '</div><div class="nb-links">' + links.join("") + "</div></div>";
+    });
+    nb.innerHTML = html;
+    main.appendChild(nb);
+  }
 
-  /* ---- 灯箱（点击菜单截图看带按钮说明的完整图） ---- */
+  /* ---- 物品格悬停提示（MC 式紫边黑底；手机上点一下出现，再点别处收起） ---- */
+  var tip = el("div", { "class": "mc-tip", role: "tooltip" });
+  document.body.appendChild(tip);
+  var tipFor = null;
+  function showTip(slot, x, y) {
+    var name = slot.getAttribute("data-tip");
+    if (!name) return;
+    var lore = slot.getAttribute("data-lore") || "", id = slot.getAttribute("data-id") || "", r = slot.getAttribute("data-rarity") || "";
+    var h = '<div class="tn' + (r ? " r-" + r : "") + '">' + esc(name) + "</div>";
+    lore.split("\n").forEach(function (l) { if (l) h += '<div class="tl">' + esc(l) + "</div>"; });
+    if (id) h += '<div class="tid">' + esc(id) + "</div>";
+    tip.innerHTML = h;
+    tip.classList.add("open");
+    tipFor = slot;
+    place(x, y);
+  }
+  function place(x, y) {
+    var w = tip.offsetWidth, hh = tip.offsetHeight, vw = window.innerWidth, vh = window.innerHeight;
+    var left = x + 14, top = y - hh - 10;
+    if (left + w > vw - 6) left = Math.max(6, x - w - 14);
+    if (top < 6) top = y + 18;
+    if (top + hh > vh - 6) top = vh - hh - 6;
+    tip.style.left = left + "px"; tip.style.top = top + "px";
+  }
+  function hideTip() { tip.classList.remove("open"); tipFor = null; }
+  document.addEventListener("mouseover", function (e) {
+    var s = e.target.closest && e.target.closest(".slot[data-tip]");
+    if (s && s !== tipFor) showTip(s, e.clientX, e.clientY);
+    else if (!s && tipFor) hideTip();
+  });
+  document.addEventListener("mousemove", function (e) { if (tipFor) place(e.clientX, e.clientY); });
+  document.addEventListener("click", function (e) {
+    var s = e.target.closest && e.target.closest(".slot[data-tip]");
+    if (s) {
+      var r = s.getBoundingClientRect();
+      if (tipFor === s && e.pointerType !== "mouse") hideTip(); else showTip(s, r.left + r.width / 2, r.top);
+    } else if (tipFor) hideTip();
+  });
+  document.addEventListener("focusin", function (e) {
+    var s = e.target.closest && e.target.closest(".slot[data-tip]");
+    if (s) { var r = s.getBoundingClientRect(); showTip(s, r.left + r.width / 2, r.top); }
+  });
+  window.addEventListener("scroll", function () { if (tipFor && !matchMedia("(hover: hover)").matches) hideTip(); }, { passive: true });
+
+  /* ---- 灯箱（点击菜单图看带按钮说明的完整图） ---- */
   var lb = el("div", { "class": "lightbox" });
   document.body.appendChild(lb);
   lb.addEventListener("click", function () { lb.classList.remove("open"); lb.innerHTML = ""; });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { lb.classList.remove("open"); lb.innerHTML = ""; closeResults(); } });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { lb.classList.remove("open"); lb.innerHTML = ""; closeResults(); hideTip(); } });
   document.querySelectorAll("figure.menu-shot a").forEach(function (a) {
     a.addEventListener("click", function (e) {
       e.preventDefault();
@@ -96,61 +158,67 @@
     });
   });
 
-  /* ---- 站内搜索：首次输入时抓取所有页面，按 h2/h3 分段建索引 ---- */
+  /* ---- 站内搜索：先读预先生成的 assets/search-index.json（tools/build_search.py），读不到再现场抓页面 ---- */
   var input = document.getElementById("search");
   var box = document.getElementById("search-results");
   var index = null, loading = null, activeIdx = -1;
+  var CACHE = "shumc-search-v25";
 
-  function buildIndex() {
-    if (loading) return loading;
-    var cacheKey = "shumc-search-v24";
-    try {
-      var cached = sessionStorage.getItem(cacheKey);
-      if (cached) { index = JSON.parse(cached); return (loading = Promise.resolve(index)); }
-    } catch (e) {}
-    loading = Promise.all(NAV.map(function (p) {
+  function crawl() {
+    return Promise.all(NAV.map(function (p) {
       return fetch(p.href).then(function (r) { return r.text(); }).then(function (html) {
         var doc = new DOMParser().parseFromString(html, "text/html");
         var m = doc.querySelector("main.content");
         if (!m) return [];
         var u = {}, out = [];
-        var cur = { page: p.title, href: p.href, id: "", title: p.title, text: "" };
-        var walker = m.querySelectorAll("h1, h2, h3, p, li, td, th, figcaption, .i-name, .i-sub, .card-title, .card-desc");
+        var cur = { p: p.title, h: p.href, id: "", t: p.title, x: "" };
         m.querySelectorAll("h2, h3").forEach(function (h) { if (!h.id) h.id = slug(h.textContent, u); else u[h.id] = 1; });
-        walker.forEach(function (n) {
-          if (/^H[23]$/.test(n.tagName)) {
-            out.push(cur);
-            cur = { page: p.title, href: p.href, id: n.id, title: n.textContent.replace(/^❀\s*/, ""), text: "" };
-          } else if (n.tagName !== "H1" && !(n.parentElement && n.parentElement.closest("li, td, p"))) {
-            cur.text += " " + n.textContent.replace(/\s+/g, " ");
-          }
+        m.querySelectorAll("h1, h2, h3, p, li, td, th, figcaption, .i-name, .i-sub, .card-title, .card-desc, .t-name, .t-note").forEach(function (n) {
+          if (/^H[23]$/.test(n.tagName)) { out.push(cur); cur = { p: p.title, h: p.href, id: n.id, t: n.textContent.trim(), x: "" }; }
+          else if (n.tagName !== "H1" && !(n.parentElement && n.parentElement.closest("li, td, p"))) cur.x += " " + n.textContent.replace(/\s+/g, " ");
         });
         out.push(cur);
         return out;
       }).catch(function () { return []; });
-    })).then(function (lists) {
-      index = [].concat.apply([], lists);
-      try { sessionStorage.setItem(cacheKey, JSON.stringify(index)); } catch (e) {}
-      return index;
+    })).then(function (lists) { return { sections: [].concat.apply([], lists), items: [] }; });
+  }
+  function buildIndex() {
+    if (loading) return loading;
+    try {
+      var cached = sessionStorage.getItem(CACHE);
+      if (cached) { index = JSON.parse(cached); return (loading = Promise.resolve(index)); }
+    } catch (e) {}
+    loading = fetch("assets/search-index.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(crawl).then(function (d) {
+      index = d;
+      try { sessionStorage.setItem(CACHE, JSON.stringify(d)); } catch (e) {}
+      return d;
     });
     return loading;
   }
-
   function highlight(text, terms) {
     var out = esc(text);
     terms.forEach(function (t) { if (t) out = out.split(esc(t)).join("<mark>" + esc(t) + "</mark>"); });
     return out;
   }
   function closeResults() { if (box) { box.classList.remove("open"); activeIdx = -1; } }
-
   function runSearch(q) {
     q = q.trim();
     if (!q) { closeResults(); return; }
     var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
-    buildIndex().then(function (idx) {
+    buildIndex().then(function (d) {
+      var html = "", n = 0;
+      (d.items || []).forEach(function (it) {
+        if (n >= 4) return;
+        var name = it.n.toLowerCase();
+        if (terms.every(function (t) { return name.indexOf(t) >= 0; })) {
+          n++;
+          html += '<a href="' + it.h + '"><span class="slot"><img src="' + it.i + '" alt=""></span><span class="r-body"><span class="r-title"><span class="r-kind">物品</span>' +
+            highlight(it.n, terms) + '</span><span class="r-page">' + esc(it.p) + "</span>" + (it.d ? '<div class="r-snip">' + esc(it.d) + "</div>" : "") + "</span></a>";
+        }
+      });
       var scored = [];
-      idx.forEach(function (s) {
-        var title = s.title.toLowerCase(), text = s.text.toLowerCase(), score = 0, ok = true;
+      (d.sections || []).forEach(function (s) {
+        var title = s.t.toLowerCase(), text = s.x.toLowerCase(), score = 0, ok = true;
         terms.forEach(function (t) {
           var inT = title.indexOf(t) >= 0, inX = text.indexOf(t) >= 0;
           if (!inT && !inX) ok = false;
@@ -159,19 +227,17 @@
         if (ok) scored.push({ s: s, score: score });
       });
       scored.sort(function (a, b) { return b.score - a.score; });
-      var html = "";
       scored.slice(0, 14).forEach(function (r) {
-        var s = r.s, t0 = terms[0], pos = s.text.toLowerCase().indexOf(t0);
-        var snip = pos >= 0 ? s.text.slice(Math.max(0, pos - 24), pos + 60) : s.text.slice(0, 80);
-        html += '<a href="' + s.href + (s.id ? "#" + s.id : "") + '"><span class="r-title">' + highlight(s.title, terms) +
-          '</span><span class="r-page">' + esc(s.page) + '</span><div class="r-snip">…' + highlight(snip.trim(), terms) + "…</div></a>";
+        var s = r.s, t0 = terms[0], pos = s.x.toLowerCase().indexOf(t0);
+        var snip = pos >= 0 ? s.x.slice(Math.max(0, pos - 24), pos + 60) : s.x.slice(0, 80);
+        html += '<a href="' + s.h + (s.id ? "#" + s.id : "") + '"><span class="r-body"><span class="r-title">' + highlight(s.t, terms) +
+          '</span><span class="r-page">' + esc(s.p) + '</span><div class="r-snip">…' + highlight(snip.trim(), terms) + "…</div></span></a>";
       });
       box.innerHTML = html || '<div class="r-empty">没有找到「' + esc(q) + '」。试试指令名（如 /sell）或玩法名（如 锦鲤）。</div>';
       box.classList.add("open");
       activeIdx = -1;
     });
   }
-
   if (input && box) {
     var timer;
     input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { runSearch(input.value); }, 120); });
@@ -197,32 +263,32 @@
 /* QQ 群一键加群：手机上直接唤起 QQ 打开群资料卡；同时复制群号，电脑或未装 QQ 时可手动搜索 */
 (function () {
   function toast(msg) {
-    var t = document.createElement('div');
-    t.className = 'qq-toast';
+    var t = document.createElement("div");
+    t.className = "qq-toast";
     t.textContent = msg;
     document.body.appendChild(t);
-    setTimeout(function () { t.classList.add('show'); }, 10);
-    setTimeout(function () { t.classList.remove('show'); setTimeout(function () { t.remove(); }, 300); }, 2600);
+    setTimeout(function () { t.classList.add("show"); }, 10);
+    setTimeout(function () { t.classList.remove("show"); setTimeout(function () { t.remove(); }, 300); }, 2600);
+  }
+  function fallback(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    ta.remove();
+    return Promise.resolve();
   }
   function copy(text) {
     if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text).catch(function () { return fallback(text); });
     return fallback(text);
   }
-  function fallback(text) {
-    var ta = document.createElement('textarea');
-    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
-    document.body.appendChild(ta); ta.select();
-    try { document.execCommand('copy'); } catch (e) {}
-    ta.remove();
-    return Promise.resolve();
-  }
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('.qq-join');
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest(".qq-join");
     if (!a) return;
-    var num = a.getAttribute('data-qq');
+    var num = a.getAttribute("data-qq");
     var mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
     copy(num).catch(function () {}).then(function () {
-      toast(mobile ? '正在打开 QQ…群号 ' + num + ' 已复制' : '群号 ' + num + ' 已复制，在 QQ 里搜索加群');
+      toast(mobile ? "正在打开 QQ…群号 " + num + " 已复制" : "群号 " + num + " 已复制，在 QQ 里搜索加群");
     });
     if (!mobile) e.preventDefault();
   });

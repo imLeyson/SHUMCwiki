@@ -1,0 +1,144 @@
+{
+ "茶屋币": {
+  "icon": "images/mc/coin.png",
+  "id": "",
+  "src": "manual"
+ },
+ "币": {
+  "icon": "images/mc/coin.png",
+  "id": "",
+  "src": "manual"
+ },
+ "牛奶桶": {
+  "icon": "VANILLA:milk_bucket",
+  "id": "minecraft:milk_bucket",
+  "src": "manual"
+ },
+ "任意鱼": {
+  "icon": "VANILLA:cod",
+  "id": "",
+  "src": "manual",
+  "lore": "任意一种鱼都行"
+ },
+ "星尘": {
+  "icon": "images/mc/stardust.png",
+  "id": "",
+  "src": "manual"
+ },
+ "徽章": {
+  "icon": "images/items/abyss_star_badge.png",
+  "id": "shumc:abyss_star_badge",
+  "src": "manual"
+ },
+ "星辉徽章": {
+  "icon": "images/items/abyss_star_badge.png",
+  "id": "shumc:abyss_star_badge",
+  "src": "manual"
+ },
+ "晨露茶芽": {
+  "icon": "VANILLA:azalea_leaves",
+  "id": "minecraft:azalea_leaves",
+  "lore": "农艺师专属特产（游戏里就是杜鹃树叶的样子）",
+  "src": "manual"
+ },
+ "鲜润鱼露": {
+  "icon": "VANILLA:prismarine_crystals",
+  "id": "minecraft:prismarine_crystals",
+  "lore": "垂钓客专属特产（游戏里是海晶砂粒的样子）",
+  "src": "manual"
+ },
+ "茶具星砂": {
+  "icon": "VANILLA:amethyst_shard",
+  "id": "minecraft:amethyst_shard",
+  "lore": "探矿匠专属特产（游戏里是紫水晶碎片的样子）",
+  "src": "manual"
+ },
+ "抹茶嫩芽": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/crop_matcha_tea.png",
+  "id": "shumc:crop_matcha_tea",
+  "src": "manual"
+ },
+ "精铁锭": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/star_iron_ingot.png",
+  "id": "shumc:star_iron_ingot",
+  "lore": "星露精铁锭",
+  "src": "manual"
+ },
+ "星露精铁锭": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/star_iron_ingot.png",
+  "id": "shumc:star_iron_ingot",
+  "src": "manual"
+ },
+ "冰块": {
+  "icon": "VANILLA:ice",
+  "id": "minecraft:ice",
+  "src": "manual"
+ },
+ "熟牛肉": {
+  "icon": "VANILLA:cooked_beef",
+  "id": "minecraft:cooked_beef",
+  "src": "manual"
+ },
+ "红蘑菇": {
+  "icon": "VANILLA:red_mushroom",
+  "id": "minecraft:red_mushroom",
+  "src": "manual"
+ },
+ "红石": {
+  "icon": "VANILLA:redstone",
+  "id": "minecraft:redstone",
+  "src": "manual"
+ },
+ "茶芽春茶罐": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/furn2_tea_bud_jar.png",
+  "id": "shumc:furn2_tea_bud_jar",
+  "lore": "兑换家具",
+  "src": "manual"
+ },
+ "年年有鱼灯": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/furn2_fish_lantern.png",
+  "id": "shumc:furn2_fish_lantern",
+  "lore": "兑换家具 · 会发光",
+  "src": "manual"
+ },
+ "星砂琉璃瓶": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/furn2_star_sand_bottle.png",
+  "id": "shumc:furn2_star_sand_bottle",
+  "lore": "兑换家具",
+  "src": "manual"
+ },
+ "樱花瓣拖尾": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/ui_trail_sakura.png",
+  "id": "",
+  "lore": "永久拖尾",
+  "src": "manual"
+ },
+ "千灯萤火拖尾": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/ui_trail_lantern.png",
+  "id": "",
+  "lore": "永久拖尾",
+  "src": "manual"
+ },
+ "星尘拖尾": {
+  "icon": "images/mc/stardust.png",
+  "id": "",
+  "lore": "7 天拖尾",
+  "src": "manual"
+ },
+ "星渊行者": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/ui_title.png",
+  "id": "",
+  "lore": "称号",
+  "src": "manual"
+ },
+ "茶壶加一口": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/ui_teapot_sips.png",
+  "id": "",
+  "src": "manual"
+ },
+ "好茶叶": {
+  "icon": "PACK:/tmp/pack/assets/shumc/textures/item/ui_teapot_heal.png",
+  "id": "",
+  "src": "manual"
+ }
+}
