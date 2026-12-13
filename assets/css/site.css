@@ -227,6 +227,9 @@ td:first-child > span > img.px:first-child, td:first-child > img.px:first-child 
   width: 32px; height: 32px; max-width: none; padding: 2px; margin-right: 6px; vertical-align: middle;
   background: var(--slot); box-shadow: inset 2px 2px 0 var(--slot-dk), inset -2px -2px 0 var(--slot-hi);
 }
+/* 电脑上首列带物品格时给够宽度，名字不被挤成「萤 / 川星竿」 */
+@media (min-width: 641px) { td:first-child:has(> img.px:first-child) { min-width: 9.5em; } }
+@media (min-width: 960px) { td:first-child:has(> img.px:first-child) { min-width: 11em; } }
 
 /* ---------- 编号步骤 ---------- */
 ol.steps { list-style: none; padding: 0; margin: 12px 0; counter-reset: step; }
