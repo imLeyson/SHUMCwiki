@@ -87,13 +87,25 @@
 <h3 id="樱花跑酷"><img class="px" src="images/items/ui_game_parkour.png" alt=""> 樱花跑酷</h3>
 <p>1–24 人，最多 5 分钟，5 段赛道。掉下去回最近的检查点（计时不停）。按用时排名；没到终点按检查点排，<strong>一个检查点都没过不算名次</strong>。<code class="cmd">/youxi top</code> 看全服前 10。</p>
 <figure class="menu-shot wide"><a href="images/models/games/arena_parkour.webp"><img src="images/models/games/arena_parkour.webp" alt="樱花跑酷赛道" loading="lazy"></a><figcaption>樱花跑酷赛道</figcaption></figure>
-<h3 id="幸运之柱"><img class="px" src="images/items/ui_game_pillar.png" alt=""> 幸运之柱 <span class="tag any">12-12 新</span></h3>
-<p>2–12 人，最多 5 分钟。12 根石柱围一大圈立在云海上（相邻两根隔约 6 格，人少时隔得更开），每人站一根。<strong>每 5 秒发一样随机东西</strong>：羊毛、木板、梯子、雪块、蜘蛛网、黏液块、蜂蜜块、雪球、鸡蛋、风弹、钓竿、击退木棍、金苹果……</p>
-<p><strong>开局头 2 样一定是搭桥方块</strong>（羊毛 / 木板 / 砂岩 / 梯子 / 雪块）；之后每人一个洗好的「福袋」，16 样发完才重新洗，不会连着拿到同一样。</p>
+<h3 id="幸运之柱"><img class="px" src="images/items/ui_game_pillar.png" alt=""> 幸运之柱 <span class="tag any">12-17 第二轮</span></h3>
+<p>2–12 人，最多 5 分钟。12 根基岩柱围一大圈立在云海上（相邻两根隔约 6 格，人少时隔得更开），每人站一根。<strong>每 5 秒发一样随机东西</strong>，一共 45 样，分 4 档：</p>
+<div class="table-wrap"><table>
+<tr><th>稀有度</th><th>大概几成</th><th>有什么</th></tr>
+<tr><td>普通</td><td>55%</td><td>羊毛、木板、竹板、砂岩、圆石、雪块、梯子（搭桥用），雪球、鸡蛋、蜘蛛网、木剑、皮革帽子 / 外套、3 支箭、小鸡刷怪蛋</td></tr>
+<tr><td>稀有</td><td>30%</td><td>石剑、弓（附 4 支箭）、铁头盔 / 铁靴子、锁链胸甲、金苹果、治疗 / 迅捷喷溅药水、钓竿、击退木棍、风弹、末影珍珠、黏液块、蜂蜜块、黑曜石、僵尸刷怪蛋</td></tr>
+<tr><td>史诗</td><td>12%</td><td>铁剑、铁胸甲、力量之弓（附 5 支箭）、末影珍珠 ×2、伤害 / 飘浮喷溅药水、骷髅 / 苦力怕刷怪蛋</td></tr>
+<tr><td>传说</td><td>3%</td><td>钻石剑、钻石胸甲、附魔金苹果、不死图腾、一棍升天</td></tr>
+</table></div>
+<p><strong>开局头 2 样一定是搭桥方块</strong>；连着 8 样没出史诗以上就保底一次，同一样不会连着发两次。</p>
 <ul>
-  <li>搭桥过去，用雪球、风弹、木棍把别人推下柱子；<strong>掉下去就出局</strong>，站到最后的赢。不掉血，被打只会被推开。</li>
-  <li>开局 2 分钟后「云海上涨」：出局线每 10 秒升 1 格。5 分钟到了还在柱子上的人<strong>并列第 1</strong>。</li>
-  <li>只能拆这一局放的方块，石柱拆不动。发的东西离场时全部收走，带不出来。</li>
+  <li><strong>自由搭建</strong>：随便放方块搭桥过去打人；只能拆这一局放的方块（拆下来回到背包），基岩柱拆不动。</li>
+  <li><strong>真打</strong>：这一局会掉血（玩家、怪、摔落、药水都照原版算），<strong>没血或掉进云海就出局</strong>，不会真死、不掉自己的东西；手里 / 副手有不死图腾照原版救一命。10 秒内打过你的人算「击败」，击败别人奖励一样稀有以上的东西。</li>
+  <li><strong>弓箭</strong>：玩家射的箭伤害减半、一支最多 5 点（2.5 颗心）；力量之弓是力量 I + 冲击 I，主要用来把人打下柱子。</li>
+  <li><strong>云下平台</strong>：每局<strong>第一次</strong>掉进云海不出局，会落到柱子圈正下方的云下平台（3 秒无敌），撑 <strong>15 秒</strong>送回自己那根柱顶；从平台掉下去、在平台上没血、第二次掉进云海才出局。平台上不发东西、不参与随机事件、不能放方块。</li>
+  <li><strong>刷怪蛋</strong>：右键方块放怪，全场最多 10 只；怪 40 秒后自己消失，不追放它的人和出局 / 旁观的人。</li>
+  <li><strong>背包</strong>：发的东西能在背包里随便挪、能丢、能捡（只能捡这一局发的）；只有 2×2 合成格用不了。离场时全部收走，带不出来。</li>
+  <li><strong>随机事件</strong>：每 40 秒一次——幸运雨（每人多一样稀有以上）、方块狂欢（每人 16 块搭桥方块）、疾风（速度 II 15 秒）、轻飘飘（12 秒跳得高落得慢）、大挪移（随机交换位置）、疯狂发放（10 秒每秒一样）、无处可藏（全员发光 20 秒）。</li>
+  <li><strong>后期</strong>：开局 2 分钟后「云海上涨」，出局线每 10 秒升 1 格；3 分钟后边界开始往中间收（最小半径 4 格），在边界外每秒掉 1 颗心，<strong>云下平台也关闭</strong>（平台上的人立刻送回柱顶）。5 分钟到了还在场上的人<strong>并列第 1</strong>。</li>
 </ul>
 </section>
 <section class="sec">
@@ -115,7 +127,7 @@
 </section>
 <section class="sec">
 <h2 id="场内规矩">场内规矩</h2>
-<p>不掉血、不饿；不能丢 / 捡东西、放 / 拆方块；只能用 <code class="cmd">/youxi</code> 和私聊指令。</p>
+<p>不掉血、不饿；不能丢 / 捡东西、放 / 拆方块；只能用 <code class="cmd">/youxi</code> 和私聊指令。<strong>幸运之柱例外</strong>：那一局会掉血，发的东西能放、能丢、能捡（见<a href="#幸运之柱">上面</a>）。</p>
 </section>
 <section class="sec">
 <h2 id="指令"><img class="px" src="images/items/ui_game_stats.png" alt=""> 指令</h2>
@@ -132,7 +144,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.129 / CozyAbyss 0.12.3 / CozyFish 1.5.16 / CozyGames 0.2.1 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.141 / CozyAbyss 0.12.4 / CozyFish 1.5.16 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

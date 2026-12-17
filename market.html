@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>茶屋行情 · SHUMC鼠鼠茶屋 新手百科</title>
-<meta name="description" content="茶屋行情 /hangqing：247 样东西每天 0 点调价（原价 70%–130%）、热门 / 滞销、7 天走势；每人每天一份出货额度所有玩法共用（8 万全价、8–12 万半价、结转 4 万、新人前 3 天减半）；物产不写价格、鱼只写体型、能叠一组">
+<meta name="description" content="茶屋行情 /hangqing：247 样东西每天 0 点调价（原价 60%–145%，一天最多 ±25%）、全服卖压、出货价平衡、热门 / 滞销、7 天走势；每人每天一份出货额度所有玩法共用（到手 6.5 万内全价、之后递减、10 万封顶、没有结转、新人前 3 天减半）；物产不写价格、鱼只写体型、能叠一组">
 <link rel="icon" href="images/brand/pack.png">
 <link rel="stylesheet" href="assets/css/site.css">
 <!-- meta:start -->
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="茶屋行情 · SHUMC鼠鼠茶屋 新手百科">
-<meta property="og:description" content="茶屋行情 /hangqing：247 样东西每天 0 点调价（原价 70%–130%）、热门 / 滞销、7 天走势；每人每天一份出货额度所有玩法共用（8 万全价、8–12 万半价、结转 4 万、新人前 3 天减半）；物产不写价格、鱼只写体型、能叠一组">
+<meta property="og:description" content="茶屋行情 /hangqing：247 样东西每天 0 点调价（原价 60%–145%，一天最多 ±25%）、全服卖压、出货价平衡、热门 / 滞销、7 天走势；每人每天一份出货额度所有玩法共用（到手 6.5 万内全价、之后递减、10 万封顶、没有结转、新人前 3 天减半）；物产不写价格、鱼只写体型、能叠一组">
 <meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/market.html">
 <meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -39,21 +39,56 @@
 <div class="layout">
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
-<header class="page-head"><img class="px" src="images/items/ui_market_stats.png" alt=""><div><h1>茶屋行情</h1><p class="lead">这页讲每天浮动的收购价和所有玩法共用的出货额度；你能知道今天卖什么划算、一天能卖多少。</p></div></header>
+<header class="page-head"><img class="px" src="images/items/ui_market_stats.png" alt=""><div><h1>茶屋行情</h1><p class="lead">这页讲每天浮动的收购价、全服卖压和所有玩法共用的出货额度；你能知道今天卖什么划算、一天能卖多少。</p></div></header>
 <section class="sec sec-top">
-<p><strong>茶屋行情</strong>：系统收购的东西<strong>每天 0 点（北京时间）各自调一次价</strong>，在原价的 70%–130% 之间浮动；每人每天有<strong>一份出货额度，所有玩法共用</strong>。打开看今天的价：<code class="cmd">/hangqing</code>（<code class="cmd">/行情</code>、<code class="cmd">/hq</code>），或手账「一键出货」那一格<strong>右键</strong>。</p>
+<p><strong>茶屋行情</strong>：系统收购的东西<strong>每天 0 点（北京时间）各自调一次价</strong>，在原价的 60%–145% 之间浮动（每类范围不同，见下）；同一样东西全服刚卖了很多时还会<strong>暂时便宜一点</strong>（卖压）；每人每天有<strong>一份出货额度，所有玩法共用</strong>：到手 6.5 万内全价，之后越卖越少，<strong>到手 10 万就停</strong>。打开看今天的价：<code class="cmd">/hangqing</code>（<code class="cmd">/行情</code>、<code class="cmd">/hq</code>），或手账「一键出货」那一格<strong>右键</strong>。</p>
 <div class="callout info"><p>物产说明里<strong>不再写价格</strong>，鱼也不再写长度、只写体型，所以同样的东西（同种、同星级、同体型）能叠成一组 64 个。今天值多少看 <code class="cmd">/hangqing</code>，或者拿在手上看动作栏。</p></div>
 </section>
 <section class="sec">
 <h2 id="每日行情"><img class="px" src="images/items/ui_market_stats.png" alt=""> 每天的价怎么变</h2>
 <ul>
   <li>能卖的东西一共 <strong>247 样，每样一个行情指数</strong>：作物、鱼和奇物、昆虫、牧场品、工坊成品（含家常菜）、做菜料、宴席一份、魔物核心……</li>
-  <li>每天 0 点按<strong>昨天全服卖了多少</strong>和前 7 天比：卖得多 → 降一点，卖得少 → 涨一点；再加 ±5% 随机，每天往原价拉回一点。<strong>一天最多变 ±15%</strong>，最低原价的 70%、最高 130%。</li>
-  <li>应季作物略便宜（−3%）、反季略贵（+3%），跟着当前季节走。</li>
+  <li>每天 0 点按<strong>昨天全服卖了多少</strong>和前 7 天比：卖得多 → 降，卖得少 → 涨（卖得比平时多一倍约降 18%）；再加 ±10% 随机，每天往原价拉回 8%；<strong>昨天全服一件没卖</strong>的再 +3%。<strong>一天最多变 ±25%</strong>。</li>
+  <li>应季作物略便宜（−4%）、反季略贵（+4%），跟着当前季节走。</li>
   <li>涨得最多的 3 样是<strong>热门</strong>，跌得最多的 3 样是<strong>滞销</strong>，0 点全服播报热门。商业街还有一块行情牌。</li>
 </ul>
+<div class="table-wrap"><table>
+<tr><th>哪一类</th><th>行情能到的范围（原价的）</th></tr>
+<tr><td>作物、鱼</td><td>60% – 145%</td></tr>
+<tr><td>牧场品</td><td>65% – 140%</td></tr>
+<tr><td>工坊成品</td><td>70% – 135%</td></tr>
+<tr><td>冒险（魔物核心等）</td><td>70% – 130%</td></tr>
+</table></div>
+<h3 id="卖压">全服卖压</h3>
+<p>同一样东西<strong>全服卖得越多，当下越便宜</strong>：全服刚卖了 4 万原价币的这一样，价钱约降 17%，最多降 35%。不卖了每 8 小时卖压减一半，价钱慢慢回来。价目页上这一样会多一行「卖压 ↓x%」。行情和卖压叠在一起最低也有原价的 40%。</p>
+<h3 id="平衡倍率">出货价平衡（12-14 起）</h3>
+<p>按「每格每小时能产多少」调过一遍出货价：来得快、量大的便宜一点，难做、难得的贵一点。这个倍率<strong>只乘在出货上</strong>，各页写的原价、种子说明里的「基准」没变。</p>
+<div class="table-wrap"><table>
+<tr><th>东西</th><th>出货倍率</th></tr>
+<tr><td>奶油防风草</td><td>×1.80</td></tr>
+<tr><td>阳光蜜瓜</td><td>×1.50</td></tr>
+<tr><td>宇治抹茶嫩芽、星露蓝莓</td><td>×1.40</td></tr>
+<tr><td>板栗金南瓜</td><td>×1.30</td></tr>
+<tr><td>天山雪莲</td><td>×1.25</td></tr>
+<tr><td>黑金冬松露</td><td>×1.20</td></tr>
+<tr><td>紫晶蜜葡萄</td><td>×1.00</td></tr>
+<tr><td>红宝石蔓越莓</td><td>×0.95</td></tr>
+<tr><td>原版作物（小麦、胡萝卜、马铃薯、甜菜根、地狱疣、甜浆果、西瓜片、甘蔗）</td><td>×0.90</td></tr>
+<tr><td>樱桃草莓</td><td>×0.85</td></tr>
+<tr><td>冰晶冬莓、炽焰朝天椒</td><td>×0.80</td></tr>
+<tr><td>鱼</td><td>按鱼种 ×0.73（溪鳕）~ ×1.30（稀有鱼）：常见鱼降、稀有鱼涨</td></tr>
+<tr><td>昆虫</td><td>×1.15，只在夜里出现的 ×1.25</td></tr>
+<tr><td>季节香料</td><td>×1.25</td></tr>
+<tr><td>魔物核心</td><td>×1.20</td></tr>
+<tr><td>牧场：鲜奶、鸡蛋、羊毛</td><td>×0.90</td></tr>
+<tr><td>牧场：黑松露、百花蜜</td><td>×1.05</td></tr>
+<tr><td>牧场：奶酪、金丝蛋黄酱、星露丝绒布</td><td>×1.10</td></tr>
+<tr><td>牧场：松露精油</td><td>×1.15</td></tr>
+<tr><td>老 17 道工坊成品</td><td>×0.80（其中 4 道传奇特调 ×1.15）</td></tr>
+<tr><td>灶台菜、家常菜</td><td>×1.00，并且保证做成菜不比直接卖原料亏（至少多 10%）</td></tr>
+</table></div>
 <h3 id="卖价公式">一件东西卖多少</h3>
-<p><strong>原价 × 星级（或鱼的体型）× 今天行情 × 你的专精 / 天赋加成（合计最多 +35%）× 财运大吉 / 金秋庆典加成</strong>。</p>
+<p><strong>原价 × 平衡倍率 × 星级（或鱼的体型）× 今天行情 × 卖压 × 你的专精 / 天赋加成（合计最多 +35%）× 财运大吉 / 金秋庆典加成</strong>，再走下面的出货额度。</p>
 <div class="table-wrap"><table>
 <tr><th>鱼的体型</th><th>价钱倍率</th><th>大概多常见</th></tr>
 <tr><td>小</td><td>×0.8</td><td>约 22%</td></tr>
@@ -65,32 +100,36 @@
 </section>
 <section class="sec">
 <h2 id="出货额度"><img class="px" src="images/items/ui_market_quota.png" alt=""> 每天的出货额度（所有玩法共用）</h2>
-<p>每人每天一份，按<strong>今天的行情价</strong>累计：</p>
+<p>每人每天一份，按<strong>今天已经实际到手的出货收入</strong>算（12-14 起，取代以前的「8 万全价 / 8–12 万半价 / 结转 4 万」）：</p>
 <div class="table-wrap"><table>
-<tr><th>今天已卖</th><th>后面怎么收</th></tr>
-<tr><td>8 万以内</td><td>全价</td></tr>
-<tr><td>8 万 ~ 12 万</td><td>半价</td></tr>
-<tr><td>12 万以上</td><td>不收，东西留在背包 / 出货箱里，明天再卖</td></tr>
+<tr><th>今天已到手</th><th>后面的货收几成</th></tr>
+<tr><td>6.5 万以内</td><td>全价</td></tr>
+<tr><td>7 万</td><td>约 96%</td></tr>
+<tr><td>8 万</td><td>约 72%</td></tr>
+<tr><td>9 万</td><td>约 44%</td></tr>
+<tr><td>快到 10 万</td><td>30%</td></tr>
+<tr><td>到手满 10 万</td><td>停，不收；东西留在背包 / 出货箱里，明天 0 点再卖</td></tr>
 </table></div>
+<p>6.5 万到 10 万之间是平滑往下降，没有台阶；跨过 10 万的那一件只付到正好 10 万。分开很多次卖和一次卖完到手一样。按原价算大概是：卖 8 万原价的货到手约 7.86 万，10 万到手约 9.02 万，12 万到手约 9.74 万，再多也只到 10 万。</p>
 <ul>
-  <li><strong>没用完的全价额度</strong>最多留 <strong>4 万</strong>到明天（全价线变成 8 万 + 结转）。</li>
-  <li><strong>新人</strong>第一次进服后的前 3 天，额度（全价、半价、结转）都减半。</li>
+  <li><strong>没有结转</strong>：今天没用完的额度不留到明天。</li>
+  <li><strong>新人</strong>第一次进服后的前 3 天，6.5 万和 10 万都减半（3.25 万 / 5 万）。</li>
   <li><strong>算进额度的</strong>：<code class="cmd">/sell</code>、出货箱、茶屋订单 / 合作订单 / 师徒发的币、帮工捡回来的币袋。</li>
   <li><strong>不算的</strong>：玩家之间转账和交易、箱子商店、红包、签到、活动 / 节日 / 小游戏、星渊、公会奖励。</li>
+  <li><strong>小镇 / 公会订单</strong>：额度满了照样能交、算进度，只是这次交货不发币（点两次确认），凑齐后的印章 / 公会经验照发，见<a href="cozylife.html#小镇-/-公会订单与-厨艺赛">小镇 / 公会订单</a>。</li>
   <li>开了行情以后，以前那些分开的上限都不用了：同一种东西 64 / 192 个打折、鱼 / 作物 / 牧场 / 昆虫各 1 万 / 2 万打折、工坊成品 4.5 万封顶、作物 6.5 万 / 10 万封顶、晨露茶芽每天 64 个，全部换成这一份额度。</li>
 </ul>
 <h3 id="零头">1–2 币的小东西</h3>
-<p>出货按小数价累计，整单到手取整，<strong>不到 1 币的零头记着、下次出货补上</strong>。10 币以下的价格显示一位小数。例：64 根稻草在行情 1.3 那天卖 83 币。分开一件件卖也不会多拿。</p>
+<p>出货按小数价累计，整单到手取整，<strong>不到 1 币的零头记着、下次出货补上</strong>。10 币以下的价格显示一位小数。分开一件件卖也不会多拿。</p>
 </section>
 <section class="sec">
 <h2 id="在哪看"><img class="px" src="images/items/ui_market_map.png" alt=""> 在哪看</h2>
 <div class="table-wrap"><table>
 <tr><th>在哪</th><th>看到什么</th></tr>
-<tr><td><code class="cmd">/hangqing</code> 首页</td><td>怎么算 · 今天的额度（全价还剩、半价还能卖、昨天结转、今天已卖）· 今日行情 · 热门 3 样 · 滞销 3 样</td></tr>
-<tr><td>首页下面 5 个价目</td><td>农 · 渔 / 虫 · 牧 · 工坊 · 冒险：每样今天的价和<strong>最近 7 天走势</strong>（▁▂▃▅▇，右边是今天）</td></tr>
+<tr><td><code class="cmd">/hangqing</code> 首页</td><td>怎么算 · 今天的出货（今天已卖、还能卖、当前收购几成）· 今日行情 · 热门 3 样 · 滞销 3 样</td></tr>
+<tr><td>首页下面 5 个价目</td><td>农 · 渔 / 虫 · 牧 · 工坊 · 冒险：每样今天的价、比原价涨跌、<strong>最近 7 天走势</strong>（▁▂▃▅▇，右边是今天），有卖压时多一行「卖压 ↓x%」</td></tr>
 <tr><td>手里拿着能卖的东西</td><td>动作栏「今日约 xx 币/个 ↑」</td></tr>
-<tr><td><code class="cmd">/sell</code> 卖完</td><td>「今天还能全价卖 N 币」</td></tr>
-<tr><td>出货箱头顶的字（只有箱主看得到）</td><td>按今天的价预估能卖多少 + 剩余额度</td></tr>
+<tr><td><code class="cmd">/sell</code> 卖完、主菜单「一键出货」、出货箱头顶的字（只有箱主看得到）</td><td>「今天已卖 X · 还能卖 Y · 当前 Z%」</td></tr>
 </table></div>
 </section>
 <section class="sec">
@@ -100,15 +139,15 @@
 <section class="sec">
 <h2 id="常见问题">常见问题</h2>
 <ul class="qa">
-  <li><strong>东西卖不出去了？</strong> 今天已经卖到 12 万，留着明天卖；或者交<a href="cozylife.html#茶屋订单">茶屋订单</a>（也算额度）、自己做菜吃。</li>
-  <li><strong>为什么今天比昨天便宜？</strong> 昨天全服卖这样东西的人多。换一样卖，或等它涨回来（每天往原价拉回）。</li>
+  <li><strong>东西卖不出去了？</strong> 今天已经到手 10 万，留着明天卖；或者交<a href="cozylife.html#小镇-/-公会订单与-厨艺赛">小镇 / 公会订单</a>（额度满了也能交，只算进度）、自己做菜吃。</li>
+  <li><strong>为什么刚才还好好的，一下便宜了？</strong> 全服刚有人大量卖这一样（卖压），几小时后会回来；或者昨天全服卖得多，今天行情降了。换一样卖，或等它涨回来。</li>
   <li><strong>小号自己卖给自己能多卖吗？</strong> 每个号用自己的额度；新号前 3 天还减半。</li>
 </ul>
 </section>
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.129 / CozyAbyss 0.12.3 / CozyFish 1.5.16 / CozyGames 0.2.1 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.141 / CozyAbyss 0.12.4 / CozyFish 1.5.16 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>

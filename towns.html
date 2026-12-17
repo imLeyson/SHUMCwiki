@@ -114,9 +114,10 @@
 <p>在镇里划给某个居民的一小块地，只有主人和主人信任的人能动。数量上限看<a href="#繁荣度">繁荣度</a>。</p>
 <ul>
   <li><strong>划</strong>：子领地（<code class="cmd">/town plot</code>），两个对角点，创建（从底到顶全高）。</li>
-  <li><strong>分 / 卖</strong>：列表里左键分给一位居民；Shift+左键标价出售（钱给镇长）。</li>
+  <li><strong>分 / 卖</strong>：列表里左键分给一位居民（不在线的居民也能分，访客要先改成居民）；Shift+左键标价出售（钱给镇长）。也可以打 <code class="cmd">/town plot give 编号 玩家</code>。</li>
   <li><strong>收回</strong>：右键收回（建筑不动）；Shift+右键删除。买来的子领地只有镇长能收回，而且要按买价退钱。</li>
 </ul>
+<p>子领地多了列表会<strong>翻页</strong>，新划的那块会直接翻到它那一页。</p>
 <p><strong>我的子领地</strong>（<code class="cmd">/town plot mine</code>）：给好友权限、让外人开门 / 开箱（开小店用）、设刷怪 / 火 / PVP / 飞行（只能比小镇更严）、进入提示（40 字内）、放弃。</p>
 <div class="shots">
 <figure class="menu-shot"><a href="images/menus/tg_town_plots.png"><img src="images/menus/tg_town_plots.png" alt="子领地" loading="lazy"></a><figcaption>子领地</figcaption></figure>
@@ -164,6 +165,7 @@
 <tr><td data-label="等级">Lv5</td><td data-label="繁荣度">3,000</td><td data-label="子领地上限">不限</td><td data-label="第一次到：镇长得">1,000 币 + 称号「繁荣镇长」+ 石灯笼</td><td data-label="第一次到：每个居民得">200 币 + 许愿河灯 ×2</td></tr>
 </tbody></table></div>
 <p>奖励在 <code class="cmd">/town rewards</code> 领。Lv2 起传送点周围会飘光。</p>
+<p><strong>防重复领</strong>（12-17 起）：同一个人 <strong>30 天内</strong>同一级的奖励只能在一个镇 / 私人领地领一次。换镇或解散另建再冲到这一级时，领过的人这一份不发（聊天里会说），没领过的照发；同一个镇不算重复。12-17 以前领过的不算。</p>
 </section>
 <section class="sec">
 <h2 id="红包"><img class="px" src="images/items/ui_red_packet.png" alt=""> 小镇 / 公会红包</h2>
@@ -202,6 +204,7 @@
 <tr><td><code class="cmd">/town invite 玩家</code> · <code class="cmd">/town accept</code></td><td>邀请 · 接受邀请</td></tr>
 <tr><td><code class="cmd">/town tp [镇名]</code> · <code class="cmd">/town setspawn</code></td><td>传送 · 设传送点</td></tr>
 <tr><td><code class="cmd">/town plot</code> · <code class="cmd">/town plot mine</code></td><td>子领地 · 我的子领地</td></tr>
+<tr><td><code class="cmd">/town plot give 编号 玩家</code></td><td>把这块子领地分给一位居民（离线也行）</td></tr>
 <tr><td><code class="cmd">/town upgrade</code></td><td>私人领地升小镇</td></tr>
 <tr><td><code class="cmd">/town deputy add 玩家</code> · <code class="cmd">/town position …</code></td><td>副镇长 · 职位</td></tr>
 <tr><td><code class="cmd">/town perms</code> · <code class="cmd">/town grant 玩家 container|build|none</code></td><td>公共区权限 · 单人授权</td></tr>
@@ -222,7 +225,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.129 / CozyAbyss 0.12.3 / CozyFish 1.5.16 / CozyGames 0.2.1 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.141 / CozyAbyss 0.12.4 / CozyFish 1.5.16 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
 </footer>
