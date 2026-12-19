@@ -6,6 +6,7 @@ window.SHUMC_NAV = [
   {"href": "signin.html", "title": "每月签到日历", "icon": "images/items/signin_day_done.png", "desc": "累计签到大礼、连签、补签卡", "group": "新手入门"},
   {"href": "farming.html", "title": "农耕与牧场", "icon": "images/art/harvest.png", "desc": "17 种作物、温室、肥料、牧场", "group": "日常玩法"},
   {"href": "homestyle.html", "title": "农耕扩容 · 家常菜", "icon": "images/items/home_onion_diced.png", "desc": "做菜料、砧板菜刀、稻草帆布堆肥、36 道家常菜", "group": "日常玩法"},
+  {"href": "sifang.html", "title": "私房菜 · 私房饮", "icon": "images/items/pd_stove_icon.png", "desc": "即将上线：自己配菜酿酒、起名换样子、配方卡、私房小馆", "group": "日常玩法"},
   {"href": "fishing.html", "title": "钓鱼、图鉴与捕虫", "icon": "images/art/creel.png", "desc": "75 种鱼、十大钓区、诱饵、昆虫", "group": "日常玩法"},
   {"href": "crafts.html", "title": "工坊 · 料理 · 锻造", "icon": "images/art/kettle.png", "desc": "酿造台做菜酿酒、宴席、锻造升星、符文", "group": "日常玩法"},
   {"href": "recipes.html", "title": "配方与道具图鉴", "icon": "images/art/journal.png", "desc": "工作台合成格、灶台菜单、家常菜、小吃、宴席、神器", "group": "日常玩法"},
