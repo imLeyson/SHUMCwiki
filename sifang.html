@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私房菜 · 私房饮 · SHUMC鼠鼠茶屋 新手百科</title>
+<meta name="description" content="私房菜 / 私房饮（即将上线）：15 件私房厨具、做菜界面、火候小游戏、原料味型做法点缀、毒与解药、醉意、陈酿、摆盘投喂、配方本、起名与外观、配方卡、私房小馆菜单牌">
+<link rel="icon" href="images/brand/pack.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- meta:start -->
+<meta name="theme-color" content="#603e31">
+<link rel="apple-touch-icon" href="images/brand/pack.png">
+<link rel="canonical" href="https://imleyson.github.io/SHUMCwiki/sifang.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="私房菜 · 私房饮 · SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:description" content="私房菜 / 私房饮（即将上线）：15 件私房厨具、做菜界面、火候小游戏、原料味型做法点缀、毒与解药、醉意、陈酿、摆盘投喂、配方本、起名与外观、配方卡、私房小馆菜单牌">
+<meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/sifang.html">
+<meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- meta:end -->
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-toggle" type="button" aria-label="打开目录">目录</button>
+  <a class="brand" href="index.html">
+    <img class="logo px" src="images/brand/pack.png" alt="SHUMC">
+    <span class="brand-text"><span class="brand-name">SHUMC鼠鼠茶屋</span><span class="brand-sub">新手百科 · Wiki</span></span>
+  </a>
+  <div class="search-wrap">
+    <img class="search-icon px" src="images/art/journal.png" alt="">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+</header>
+<div class="layout">
+<nav id="sidebar" aria-label="目录"></nav>
+<main class="content">
+<header class="page-head"><img class="px" src="images/items/pd_stove_icon.png" alt=""><div><h1>私房菜 · 私房饮</h1><p class="lead">这页讲怎么买私房厨具、自己配菜酿酒、玩火候小游戏、起名换样子、抄配方卡、开私房小馆；也讲吃下去会发生什么（有好事，也有辣哭、醉倒、中毒）。</p></div></header>
+<section class="sec sec-top">
+<div class="callout warn"><img class="px" src="images/items/ui_pd_help.png" alt=""><div><p class="c-title">即将上线 · 现在还没开放</p><p>私房菜 / 私房饮马上就来，这一页先给大家预习。现在在游戏里右键厨具、输 <code class="cmd">/sifang</code> 只会提示「私房厨房还在准备中」，家具馆里也还买不到。正式开放会在群里和首页「最近更新」通知。</p></div></div>
+<p><strong>一句话</strong>：买一套私房厨具，用你自己种的菜、养的、钓的、采的东西，配出<strong>只属于你的菜和酒</strong>。自己起名字、写介绍、挑盘子，还能抄成配方卡送人、开一家有菜单的小馆。</p>
+<p><strong>最特别的一点</strong>：菜上<strong>不写效果</strong>。吃下去才知道是力气变大、跑得飞快、身子缩小，还是辣哭、醉倒，甚至中毒。所以它最适合请朋友吃，也最适合坑朋友。</p>
+</section>
+
+<section class="sec">
+<h2 id="三分钟上手">三分钟上手</h2>
+<ol class="steps">
+  <li><strong>买一口锅</strong>：去家具馆的「厨房」页，买一件<strong>柴火灶</strong>（800 币），摆在自己家里。</li>
+  <li><strong>右键柴火灶</strong>：打开做菜界面。</li>
+  <li><strong>放原料</strong>：最上面一排 5 个格子放原料（比如牛肉、番茄、白米），放 1 样也能做。旁边一格放调料（不放也行），再旁边一格放点缀（不放也行）。</li>
+  <li><strong>点红色的开火牌</strong>：火候条上的指针开始走。</li>
+  <li><strong>指针走到亮绿色时，再点一下开火牌</strong>：完美出锅！黄色、橙色也算做熟了（家常）；太早是没熟，太晚是糊了。</li>
+  <li><strong>拿到菜</strong>：东西直接进背包，这道菜也自动记进你的<strong>配方本</strong>（<code class="cmd">/sifang</code>）。</li>
+  <li><strong>吃，或者送人</strong>：吃了才知道效果。想起名、换盘子，点界面右上角的青色丝带。</li>
+</ol>
+<div class="callout tip"><img class="px" src="images/items/ui_pd_book.png" alt=""><div><p class="c-title">记住三句话</p><p>原料决定「有什么效果」，调料决定「怎么生效」，火候决定「效果多长」。<br>同样的厨具 + 同样的原料 + 同样的调料和点缀 = 同一道菜（原料放哪一格都一样）。<br>改名字、换盘子只改样子，味道和效果一点都不变。</p></div></div>
+</section>
+
+<section class="sec">
+<h2 id="买厨具"><img class="px" src="images/items/pd_stove_icon.png" alt=""> 买厨具</h2>
+<p>私房厨具一共 <strong>15 件</strong>，都在<a href="furniture.html">家具馆</a>的「厨房」页，用茶屋币买。分三类：<strong>做菜 6 件、做饮品 6 件、摆桌 3 件</strong>。每种买一件就够用一辈子。</p>
+<p>有 6 件开局就能买；其余的要先<strong>自己研发</strong>出几道菜 / 饮才解锁。「研发」= 你亲手第一次做出一道新配方。退役了的照样算；配方卡学来的不算。</p>
+<h3 id="做菜的厨具">做菜的 6 件</h3>
+<div class="table-wrap stack-wrap"><table class="stack">
+<thead><tr><th>厨具</th><th>做法</th><th>价格</th><th>什么时候能买</th><th>小游戏 · 要等多久</th></tr></thead><tbody>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_stove_icon.png" alt=""> 柴火灶</td><td data-label="做法">炒</td><td data-label="价格">800 币</td><td data-label="什么时候能买">开局就能买</td><td data-label="小游戏 · 要等多久">时机条 · 不用等</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_steamer_icon.png" alt=""> 竹编蒸笼</td><td data-label="做法">蒸</td><td data-label="价格">900 币</td><td data-label="什么时候能买">研发 3 道菜后</td><td data-label="小游戏 · 要等多久">时机条 · 等 30 秒</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_claypot_icon.png" alt=""> 红泥砂锅</td><td data-label="做法">炖</td><td data-label="价格">900 币</td><td data-label="什么时候能买">研发 5 道菜后</td><td data-label="小游戏 · 要等多久">节奏点击 · 等 90 秒</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_grill_icon.png" alt=""> 炭火烤架（2×1）</td><td data-label="做法">烤</td><td data-label="价格">1,200 币</td><td data-label="什么时候能买">研发 8 道菜后</td><td data-label="小游戏 · 要等多久">蓄力松手 · 不用等</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_oven_icon.png" alt=""> 青砖烤炉（两格高）</td><td data-label="做法">烘</td><td data-label="价格">1,500 币</td><td data-label="什么时候能买">研发 12 道菜后</td><td data-label="小游戏 · 要等多久">蓄力松手 · 等 60 秒</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_crock_icon.png" alt=""> 陶土腌坛</td><td data-label="做法">腌 / 拌</td><td data-label="价格">1,000 币</td><td data-label="什么时候能买">研发 15 道菜后</td><td data-label="小游戏 · 要等多久">节奏点击 · 等 10 分钟</td></tr>
+</tbody></table></div>
+<h3 id="做饮品的厨具">做饮品的 6 件</h3>
+<div class="table-wrap stack-wrap"><table class="stack">
+<thead><tr><th>厨具</th><th>做法</th><th>价格</th><th>什么时候能买</th><th>小游戏 · 要等多久</th></tr></thead><tbody>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_tea_table_icon.png" alt=""> 竹席茶台</td><td data-label="做法">泡茶</td><td data-label="价格">900 币</td><td data-label="什么时候能买">开局就能买</td><td data-label="小游戏 · 要等多久">时机条 · 不用等</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_juicer_icon.png" alt=""> 榨汁台</td><td data-label="做法">榨</td><td data-label="价格">900 币</td><td data-label="什么时候能买">开局就能买</td><td data-label="小游戏 · 要等多久">节奏点击 · 不用等</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_millstone_icon.png" alt=""> 石磨</td><td data-label="做法">磨</td><td data-label="价格">1,000 币</td><td data-label="什么时候能买">研发 2 道饮后</td><td data-label="小游戏 · 要等多久">节奏点击 · 不用等</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_brew_vat_icon.png" alt=""> 酿酒缸</td><td data-label="做法">酿酒</td><td data-label="价格">1,500 币</td><td data-label="什么时候能买">研发 3 道饮后</td><td data-label="小游戏 · 要等多久">蓄力松手 · 等 20 分钟</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_still_icon.png" alt=""> 铜蒸馏甑（两格高）</td><td data-label="做法">蒸馏烧酒</td><td data-label="价格">2,400 币</td><td data-label="什么时候能买">研发 6 道饮后</td><td data-label="小游戏 · 要等多久">时机条 · 等 45 秒</td></tr>
+<tr><td data-label="厨具"><img class="px" src="images/items/pd_barrel_icon.png" alt=""> 陈酿木桶（1×2）</td><td data-label="做法">把酒放久</td><td data-label="价格">2,000 币</td><td data-label="什么时候能买">研发 8 道饮后</td><td data-label="小游戏 · 要等多久">没有小游戏 · 现实 1 小时 = 1 年</td></tr>
+</tbody></table></div>
+<h3 id="摆桌的家具">摆桌的 3 件</h3>
+<div class="table-wrap"><table>
+<tr><th>家具</th><th>价格</th><th>用来干什么</th></tr>
+<tr><td><img class="px" src="images/items/pd_square_table_icon.png" alt=""> 八仙桌</td><td>600 币</td><td>拿着私房菜右键桌面，摆一盘请客（见<a href="#摆盘">摆盘</a>）</td></tr>
+<tr><td><img class="px" src="images/items/pd_tea_stand_icon.png" alt=""> 小茶几</td><td>400 币</td><td>同上，矮一点</td></tr>
+<tr><td><img class="px" src="images/items/pd_wine_rack_icon.png" alt=""> 酒架吧台（2×1，两格高）</td><td>800 币</td><td>纯装饰，摆着好看；<strong>不能</strong>在上面摆盘</td></tr>
+</table></div>
+<p>15 件全买齐一共 <strong>16,800 币</strong>。</p>
+<div class="model-grid">
+<figure class="model"><img src="images/models/furniture/pd_stove.webp" alt="柴火灶 3D 模型" loading="lazy"><figcaption><b>柴火灶</b><span>炒 · 800 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_steamer.webp" alt="竹编蒸笼 3D 模型" loading="lazy"><figcaption><b>竹编蒸笼</b><span>蒸 · 900 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_claypot.webp" alt="红泥砂锅 3D 模型" loading="lazy"><figcaption><b>红泥砂锅</b><span>炖 · 900 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_grill.webp" alt="炭火烤架 3D 模型" loading="lazy"><figcaption><b>炭火烤架</b><span>烤 · 1,200 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_oven.webp" alt="青砖烤炉 3D 模型" loading="lazy"><figcaption><b>青砖烤炉</b><span>烘 · 1,500 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_crock.webp" alt="陶土腌坛 3D 模型" loading="lazy"><figcaption><b>陶土腌坛</b><span>腌 / 拌 · 1,000 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_tea_table.webp" alt="竹席茶台 3D 模型" loading="lazy"><figcaption><b>竹席茶台</b><span>泡茶 · 900 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_juicer.webp" alt="榨汁台 3D 模型" loading="lazy"><figcaption><b>榨汁台</b><span>榨 · 900 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_millstone.webp" alt="石磨 3D 模型" loading="lazy"><figcaption><b>石磨</b><span>磨 · 1,000 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_brew_vat.webp" alt="酿酒缸 3D 模型" loading="lazy"><figcaption><b>酿酒缸</b><span>酿酒 · 1,500 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_still.webp" alt="铜蒸馏甑 3D 模型" loading="lazy"><figcaption><b>铜蒸馏甑</b><span>蒸馏 · 2,400 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_barrel.webp" alt="陈酿木桶 3D 模型" loading="lazy"><figcaption><b>陈酿木桶</b><span>陈酿 · 2,000 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_square_table.webp" alt="八仙桌 3D 模型" loading="lazy"><figcaption><b>八仙桌</b><span>摆盘 · 600 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_tea_stand.webp" alt="小茶几 3D 模型" loading="lazy"><figcaption><b>小茶几</b><span>摆盘 · 400 币</span></figcaption></figure>
+<figure class="model"><img src="images/models/furniture/pd_wine_rack.webp" alt="酒架吧台 3D 模型" loading="lazy"><figcaption><b>酒架吧台</b><span>装饰 · 800 币</span></figcaption></figure>
+</div>
+<h3 id="摆放规则">摆放规则</h3>
+<ul>
+  <li>每人最多摆 <strong>12 件</strong>私房厨具；一块领地最多 <strong>24 件</strong>；一个区块最多 <strong>8 件</strong>。</li>
+  <li>谁能用：<strong>主人和主人的搭子</strong>。别人右键只会看到「这是 xx 的私房厨具」。（摆桌的家具不限人，谁都能来吃。）</li>
+  <li>什么时候收不回来：锅里还有没出锅的菜、木桶里还在陈酿、或者有人正开着这件厨具的界面。先把东西取出来再收。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="做菜步骤"><img class="px" src="images/items/ui_pd_fire.png" alt=""> 做一道菜的完整步骤</h2>
+<h3 id="界面">做菜界面每一格是什么</h3>
+<p>右键做菜 / 做饮品的厨具，就打开「做菜页」。每件厨具左边的挂幅和中间的锅长得不一样，但格子位置都一样：</p>
+<div class="shots">
+<figure class="menu-shot"><a href="images/menus/full/pd_cook.png"><img src="images/menus/pd_cook.png" alt="私房菜 · 做菜页（柴火灶）" loading="lazy"></a><figcaption>做菜页（柴火灶）· 菜单预览渲染</figcaption></figure>
+<figure class="menu-shot"><a href="images/menus/full/pd_cook_game.png"><img src="images/menus/pd_cook_game.png" alt="私房菜 · 小游戏进行中（竹编蒸笼）" loading="lazy"></a><figcaption>小游戏进行中，火候条亮起来了（竹编蒸笼）</figcaption></figure>
+</div>
+<div class="table-wrap"><table>
+<tr><th>位置</th><th>是什么</th></tr>
+<tr><td>最上面一排 5 格</td><td><strong>原料</strong>。放 1–5 样，开火时每格用掉 1 个。同一样东西放 3 格，就算放了 3 份。</td></tr>
+<tr><td>第 6 格（桃色）</td><td><strong>调料</strong>，决定味型。空着 = 清淡。</td></tr>
+<tr><td>第 7 格（浅绿）</td><td><strong>点缀</strong>，每道菜最多 1 个。空着也行。</td></tr>
+<tr><td>右上角红丝带 / 青丝带</td><td>红的是做菜页（就是这页），点青的（画着调色盘）去<a href="#定制页">定制页</a>起名、换样子。</td></tr>
+<tr><td>左边星星托盘</td><td>上一锅做出来是什么品质（刚打开时是空的）。</td></tr>
+<tr><td>左边碗托盘</td><td>这一锅大概能出几份。</td></tr>
+<tr><td>中间锅口</td><td><strong>出锅预览</strong>：做出来长什么样、默认叫什么名字。不能开火时，这里写着原因。</td></tr>
+<tr><td>右边纸条</td><td>这道菜的<strong>效果图标</strong>（按家常火候算，鼠标移上去看时长）。<strong>只有做菜的你看得到</strong>，毒也会显示在这里。</td></tr>
+<tr><td>中间一长条</td><td><strong>火候条</strong>，开火后才亮。</td></tr>
+<tr><td>红色开火牌</td><td>开火，也是小游戏里「出锅 / 下锅 / 蓄力」的按钮。灰掉了 = 现在不能开火（鼠标移上去看原因）。</td></tr>
+<tr><td>最下面一排</td><td>配方本 · 关上（原料还给你）· 怎么玩</td></tr>
+</table></div>
+<h3 id="火候小游戏">火候小游戏：怎么判完美</h3>
+<p>点开火牌以后，原料就下锅了（每格用掉 1 个），火候条上出现一根指针从左往右走。火候条分五段颜色：</p>
+<div class="table-wrap"><table>
+<tr><th>指针停在</th><th>结果</th><th>效果时长</th><th>菜上显示</th></tr>
+<tr><td>蓝色（太早）</td><td>没熟</td><td>×0.8，还会饿肚子 30 秒，偶尔反胃</td><td>1 星「火候一般」</td></tr>
+<tr><td>黄色、橙色</td><td>家常</td><td>×1</td><td>2 星「家常」</td></tr>
+<tr><td><strong>亮绿色（带竖纹）</strong></td><td><strong>完美</strong></td><td><strong>×1.35</strong></td><td>3 星「完美」，有金边</td></tr>
+<tr><td>暗红色（带斜纹，太晚）</td><td>糊了</td><td>×0.7，偶尔吃完没力气</td><td>1 星「火候一般」，颜色焦黑</td></tr>
+</table></div>
+<ul>
+  <li>亮绿那一段<strong>每次位置都不一样</strong>，要看着点。</li>
+  <li>原料的<strong>星级越高，中间这段越宽</strong>，越好做出完美（只是更好做，不影响卖价）。</li>
+  <li>指针走到头都没点、或者中途关掉界面 = <strong>糊了</strong>（原料已经下锅，不会退回）。</li>
+  <li>指针走的时候，除了开火牌，别的格子、背包、返回键全都点不动，不用怕手滑。</li>
+</ul>
+<p>三种厨具玩法不一样，判定是同一套：</p>
+<div class="table-wrap"><table>
+<tr><th>玩法</th><th>哪些厨具</th><th>怎么点</th></tr>
+<tr><td><strong>时机条</strong></td><td>柴火灶、竹编蒸笼、竹席茶台、铜蒸馏甑</td><td>点「开火」，指针开始走（约 3 秒走完），走到亮绿时点「出锅」。</td></tr>
+<tr><td><strong>节奏点击</strong></td><td>红泥砂锅、陶土腌坛、石磨、榨汁台</td><td>指针会走<strong>三遍</strong>（每遍不到 2 秒），每遍都要在绿段点一下「下锅」。<strong>三下里最差的那一下</strong>就是这锅的结果；三下都完美才完美。</td></tr>
+<tr><td><strong>蓄力松手</strong></td><td>炭火烤架、青砖烤炉、酿酒缸</td><td>点「开火」后，再点「开始蓄力」，指针才开始走（约 3.5 秒），到亮绿时再点一下松手。</td></tr>
+</table></div>
+<h3 id="份数">一锅出几份</h3>
+<div class="table-wrap"><table>
+<tr><th>放了几样原料</th><th>1 样</th><th>2–3 样</th><th>4–5 样</th></tr>
+<tr><td>出几份</td><td>1 份</td><td>2 份</td><td>3 份</td></tr>
+</table></div>
+<ul>
+  <li>放了<strong>大鱼</strong>还会多出来：体型第 3 档的鱼 +1 份、第 4 档 +2 份（大鱼最多一共 +2）。</li>
+  <li><strong>饮品</strong>再 +1 份。</li>
+  <li>一锅最多 <strong>5 份</strong>。</li>
+</ul>
+<h3 id="出锅">出锅</h3>
+<ul>
+  <li>炒、烤、泡茶、磨、榨：小游戏一结束，东西直接进背包。</li>
+  <li>蒸、炖、烘、腌、酿、蒸馏：要<strong>等一会儿</strong>（时间见上面的表）。时间到了<strong>右键厨具</strong>出锅。下线、走远都照样计时。锅里有东西时不能开下一锅。</li>
+  <li>每份菜最多叠 8 个；<strong>烘出来的点心能叠 16 个</strong>，适合带着走。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="效果怎么来"><img class="px" src="images/items/ui_pd_ing.png" alt=""> 效果是怎么来的</h2>
+<p>五样东西一起决定效果：</p>
+<div class="table-wrap"><table>
+<tr><th>东西</th><th>决定什么</th></tr>
+<tr><td>原料大类</td><td><strong>有什么效果</strong>（主效果、副效果）</td></tr>
+<tr><td>调料（味型）</td><td><strong>怎么生效</strong>：更猛、更长、更顶饱……</td></tr>
+<tr><td>做法（哪件厨具）</td><td>一个<strong>小附加</strong></td></tr>
+<tr><td>点缀</td><td>一个<strong>好玩的效果</strong></td></tr>
+<tr><td>火候（品质）</td><td><strong>效果有多长</strong></td></tr>
+</table></div>
+<h3 id="原料大类">原料大类</h3>
+<p>能下锅的东西很多：茶屋的作物和做菜料、牧场产品、75 种鱼、四季香料、星渊带回来的香料、冒险的魔物核心、工坊做的茶屋酒和茶，还有原版的肉、蛋、鱼、果、菜。认不出的东西放进去，锅口会提示「有认不出的原料」。</p>
+<p>它们分成 11 个大类。<strong>放得最多的那一类 = 主效果</strong>（基础 90 秒，同一类每多放 1 样多 20 秒）；<strong>第二多的那一类 = 副效果</strong>（时长减半）。</p>
+<div class="table-wrap"><table>
+<tr><th>大类</th><th>包括（举例）</th><th>主效果</th></tr>
+<tr><td>肉</td><td>牛、猪、羊、兔肉，肉末、培根、火腿、羊肉片</td><td>力气变大（力量）</td></tr>
+<tr><td>鱼鲜</td><td>原版的鱼、鱼片、钓到的各种鱼</td><td>水下好过（水下呼吸 + 游得快）</td></tr>
+<tr><td>水果</td><td>苹果、西瓜、浆果、草莓、蓝莓、蜜瓜、蔓越莓、蜜葡萄、冬莓</td><td>跑得快（速度）</td></tr>
+<tr><td>菌菇</td><td>蘑菇、冬松露、黑松露、松露精油</td><td>黑处看得清（夜视）</td></tr>
+<tr><td>甜品</td><td>糖、蜂蜜、百花蜜、桂花蜜、可可、南瓜、樱花瓣、肉桂、蛋糕</td><td>跳得高（跳跃）</td></tr>
+<tr><td>米面</td><td>麦、面包、稻米、白米、面团、面条</td><td>特别顶饱（不给药水效果，直接补饱食）</td></tr>
+<tr><td>禽蛋</td><td>鸡肉、鸡蛋、黄金蛋、鸡块、煎蛋、蛋黄酱</td><td rowspan="5">自己吃出来吧</td></tr>
+<tr><td>蔬菜</td><td>胡萝卜、土豆、甜菜、海带、洋葱、番茄、卷心菜、雪莲、防风草、朝天椒、薄荷、星辉椒、月影香草、地狱疣</td></tr>
+<tr><td>茶</td><td>抹茶、工坊做的茶</td></tr>
+<tr><td>豆奶</td><td>牛奶、星露鲜奶、陈年奶酪</td></tr>
+<tr><td>酒</td><td>工坊做的茶屋酒、你自己的私房酒</td></tr>
+</table></div>
+<ul>
+  <li><strong>魔物核心</strong>：放 1 颗 = 全部效果 +25%。放 2 颗以上就有毒了（见<a href="#毒">毒</a>）。</li>
+  <li>钓鱼钓上来的<strong>杂物</strong>（旧雨靴、小黄鸭、生锈罐头……）放进去，直接变黑暗料理（见<a href="#黑暗料理">黑暗料理</a>）。</li>
+</ul>
+<h3 id="味型">调料：味型</h3>
+<p>调料格放什么，这道菜就是什么味。肉、鱼不能当调料。</p>
+<div class="table-wrap"><table>
+<tr><th>味型</th><th>放什么</th><th>效果</th></tr>
+<tr><td>清淡</td><td>（空着不放）</td><td>吃完很安逸（安逸 60 秒）</td></tr>
+<tr><td>辣</td><td>朝天椒、星辉椒</td><td>主效果<strong>升一级</strong>，但时间只剩 4 成</td></tr>
+<tr><td>甜</td><td>糖、蜂蜜、百花蜜、桂花蜜、樱花瓣、苹果、草莓等甜水果</td><td>时间 ×1.6</td></tr>
+<tr><td>酸</td><td>甜浆果、蔓越莓、冬莓、番茄</td><td>吃得特别快（0.8 秒），还多顶饱一点</td></tr>
+<tr><td>咸鲜</td><td>海带、海苔、陈年奶酪</td><td>更顶饱</td></tr>
+<tr><td>麻</td><td>地狱疣</td><td>余味长：时间 +30%</td></tr>
+<tr><td>茶香</td><td>抹茶、可可、工坊茶</td><td>吃完顺手清掉身上一个坏效果</td></tr>
+<tr><td>暖</td><td>肉桂</td><td>马上回 1 颗心；在雪地里吃 +25%</td></tr>
+<tr><td>清凉</td><td>薄荷、雪莲、月影香草</td><td>抗火 45 秒；在热的地方 / 下界吃 +25%</td></tr>
+<tr><td>浓香</td><td>冬松露、黑松露、松露精油、蛋黄酱</td><td>时间 ×1.2</td></tr>
+</table></div>
+<h3 id="做法">做法：每件厨具的小附加</h3>
+<div class="table-wrap"><table>
+<tr><th>做法</th><th>小附加</th></tr>
+<tr><td>炒</td><td><strong>锅气</strong>：出锅 60 秒内吃，效果 +20%（趁热吃！）</td></tr>
+<tr><td>蒸</td><td>一吃马上回 2 颗心</td></tr>
+<tr><td>炖</td><td>安逸 90 秒。以禽蛋或蔬菜为主（或者放了暖味调料）的炖菜还是<strong>暖心汤</strong>：吃完 3 分钟里，你身边 6 格内的搭子 / 好友每分钟回半颗心</td></tr>
+<tr><td>烤</td><td>抗火 45 秒</td></tr>
+<tr><td>烘</td><td>能叠 16 份，方便带</td></tr>
+<tr><td>腌 / 拌</td><td><strong>下饭菜</strong>：吃完 60 秒内再吃别的菜，那道菜 +15%</td></tr>
+<tr><td>泡茶</td><td>清掉一个坏效果，还能<strong>醒酒</strong>（见<a href="#醒酒">醒酒</a>）</td></tr>
+<tr><td>磨</td><td>多顶饱一点</td></tr>
+<tr><td>榨</td><td>点缀放冰块 = <strong>冷饮</strong>，抗火 60 秒</td></tr>
+<tr><td>酿、蒸馏</td><td>出来的是<strong>酒</strong>，见<a href="#私房饮">私房饮</a></td></tr>
+</table></div>
+<h3 id="点缀">点缀：好玩的效果</h3>
+<p>每道菜最多 1 个，效果大多持续 1 分钟左右。举几个例子，剩下的留给你自己发现：</p>
+<div class="table-wrap"><table>
+<tr><th>点缀</th><th>吃了会怎样</th></tr>
+<tr><td>樱花瓣 / 粉红色花簇</td><td>走到哪儿飘到哪儿的樱花瓣</td></tr>
+<tr><td>萤石粉</td><td>身上发光</td></tr>
+<tr><td>羽毛</td><td>轻飘飘，摔下来变慢</td></tr>
+<tr><td>烟火之星</td><td>跳跳糖：跳得特别高，还噼啪响</td></tr>
+<tr><td>绯红菌</td><td>变大（见<a href="#变大变小">变大变小</a>）</td></tr>
+<tr><td>诡异菌</td><td>变小</td></tr>
+<tr><td>冰块、浮冰、蓝冰、雪球</td><td>饮品变冷饮（抗火）</td></tr>
+<tr><td>还有紫水晶碎片、史莱姆球、紫颂果、末影之眼……</td><td>自己试试</td></tr>
+</table></div>
+<div class="callout warn"><img class="px" src="images/items/ui_pd_garnish.png" alt=""><div><p class="c-title">小心凋零玫瑰</p><p>凋零玫瑰当点缀，看上去像没放点缀，其实是<strong>剧毒</strong>。</p></div></div>
+<h3 id="上限">时长上限</h3>
+<ul>
+  <li>所有效果都有上限：一级效果最长 <strong>5 分钟</strong>，二级效果最长 <strong>90 秒</strong>，没有三级。再怎么叠加成也超不过。</li>
+  <li>同一种效果吃了两次，不会叠加，只留更强 / 更长的那个。</li>
+  <li><strong>没有任何「多赚钱」的效果</strong>：不加钓鱼、种田、出货、幸运。</li>
+</ul>
+<h3 id="加成">吃的时机也有加成</h3>
+<div class="table-wrap"><table>
+<tr><th>情况</th><th>加成</th></tr>
+<tr><td>用了<strong>当季</strong>的作物 / 香料</td><td>+25%</td></tr>
+<tr><td>雪地里吃暖味的菜</td><td>+25%</td></tr>
+<tr><td>热的地方（沙漠、恶地、热带草原）或下界吃清凉味的</td><td>+25%</td></tr>
+<tr><td>下雨天喝泡的茶</td><td>+25%</td></tr>
+<tr><td>游戏里的夜里吃米面为主的菜（夜宵）</td><td>多顶饱</td></tr>
+<tr><td>游戏里的清早吃米面 / 禽蛋 / 豆奶为主的菜（早饭）</td><td>速度 1 分钟</td></tr>
+<tr><td><strong>同桌</strong>：30 秒内、8 格以内，<strong>另外至少 2 个人</strong>也吃了同一道菜</td><td>+20%（3 个人以上一起吃，摆盘最好凑）</td></tr>
+<tr><td>完美火候的<strong>河豚</strong></td><td>效果翻倍，而且没毒</td></tr>
+</table></div>
+</section>
+
+<section class="sec">
+<h2 id="吃了才知道"><img class="px" src="images/items/ui_pd_preview.png" alt=""> 吃了才知道 · 尝过笔记</h2>
+<ul>
+  <li>菜上只写：名字、主厨、介绍、样子、星级、酒精度。<strong>不写效果，也不写有没有毒。</strong></li>
+  <li>吃下去以后，动作栏和聊天栏会告诉你吃出了什么。</li>
+  <li>吃过的菜会记进你自己的<strong>尝过笔记</strong>：<code class="cmd">/sifang biji</code>（吃过哪些菜、是谁做的、上次吃出了什么、一共吃过几位主厨的菜）。</li>
+  <li>以后再<strong>拿起同一道菜</strong>，动作栏会悄悄提示你「上次吃到了什么」，只有你自己看得到。主厨换了名字、换了盘子也一样认得出来。</li>
+  <li>主厨自己拿起自己做的菜，能看到完整效果；在灶台和配方本里也看得到。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="吃出麻烦">吃出来的麻烦</h2>
+<div class="table-wrap"><table>
+<tr><th>名字</th><th>怎么会这样</th><th>结果</th></tr>
+<tr><td><strong>吃腻</strong></td><td>30 分钟内老吃同一道菜</td><td>第 2 次效果 ×0.8，第 3 次 ×0.6，再往后 ×0.5，第 4 次起还会反胃 2 秒。喝浓茶配甜点能解腻。</td></tr>
+<tr><td><strong>吃撑</strong></td><td>2 分钟内吃了好几道菜（饮品不算）</td><td>第 3 道：走不动 30 秒，还打嗝。第 4 道：反胃 5 秒，<strong>一点效果都没有</strong>。</td></tr>
+<tr><td><strong>辣哭</strong></td><td>60 秒内吃两道辣菜，或者一道菜里放了 3 个辣椒</td><td>没力气 20 秒（虚弱），有时反胃，眼睛冒火，嘶哈嘶哈。</td></tr>
+<tr><td><strong>相克</strong></td><td>60 秒内先后吃了不对付的东西</td><td>螃蟹配冷饮 = 闹肚子<br>酒配辣 = 醉得更快，力气也更大<br>牛奶配酸果汁 = 结块，好效果减半<br>浓茶配甜点 = 解腻（这个是好的）<br>松露叠松露 = 眼前一黑，然后夜视 3 分钟</td></tr>
+</table></div>
+<h3 id="黑暗料理">黑暗料理</h3>
+<p>这几种情况，做出来就是<strong>黑暗料理</strong>：</p>
+<ul>
+  <li>一道菜里有 <strong>4 类以上</strong>的原料（乱炖）；</li>
+  <li>放了钓上来的杂物（旧雨靴之类）；</li>
+  <li>腐肉配甜的；</li>
+  <li>放了 4 样以上原料，还做糊了。</li>
+</ul>
+<p>吃黑暗料理像开盲盒：<strong>大约 4 成是好事</strong>（发光、变小、跳得高、眼冒金星、全部效果 ×1.5），<strong>6 成是坏事</strong>（天旋地转、飘起来、眼前一黑、胀成大块头走不动、肚子里「嘶——」一声）。有人吃了你的黑暗料理，全服会播报一次（每位主厨每天最多一次）。</p>
+</section>
+
+<section class="sec">
+<h2 id="毒"><img class="px" src="images/items/ui_pd_help.png" alt=""> 坑人与毒</h2>
+<p>有些原料带毒，<strong>吃的人看不出来</strong>，只有主厨在灶台上看得到。毒会<strong>叠加</strong>：每样毒料有自己的「毒性点数」，加起来算。</p>
+<div class="table-wrap"><table>
+<tr><th>毒料</th><th>毒性</th></tr>
+<tr><td>河豚（原版河豚、黄金河豚）</td><td>3 点；<strong>完美火候 = 0</strong>（还效果翻倍）；做糊了 = 4 点</td></tr>
+<tr><td>毒马铃薯</td><td>2 点</td></tr>
+<tr><td>蜘蛛眼</td><td>2 点</td></tr>
+<tr><td>发酵蛛眼</td><td>3 点</td></tr>
+<tr><td>腐肉</td><td>1 点（还会饿）</td></tr>
+<tr><td>可疑的炖菜</td><td>2 点</td></tr>
+<tr><td>凋零玫瑰（点缀）</td><td>4 点</td></tr>
+<tr><td>魔物核心第 2 颗起</td><td>每颗 +3 点</td></tr>
+</table></div>
+<div class="table-wrap"><table>
+<tr><th>一道菜的毒性</th><th>吃了会怎样</th></tr>
+<tr><td>1–2 点</td><td>中毒 6 秒 + 反胃 4 秒，难受一下</td></tr>
+<tr><td>3–5 点</td><td>中毒 II 10 秒 + 没力气 20 秒</td></tr>
+<tr><td><strong>6 点以上（剧毒）</strong></td><td>中毒 + 反胃，<strong>6 秒后毒发</strong>：每 2 秒掉 1 颗心，盔甲挡不住，一共掉 8–14 颗心。6–7 点满血能扛过去，残血会死；<strong>9 点以上满血也扛不住</strong>。</td></tr>
+</table></div>
+<h3 id="解药">解药</h3>
+<ul>
+  <li>毒发<strong>之前</strong>（吃下后 6 秒内）喝<strong>蜂蜜瓶、牛奶、星露鲜奶、百花蜜</strong>，或者吃一道放了蜂蜜 / 奶的私房菜 → 这一轮毒<strong>完全不发作</strong>。</li>
+  <li>已经开始毒发了再喝 → 剩下的伤害<strong>减一半</strong>。</li>
+  <li>连吃两道剧毒菜，毒会加在一起。</li>
+  <li><strong>下线躲不掉</strong>：下线再上线，毒接着发（下线超过 10 分钟就算过去了）。</li>
+</ul>
+<h3 id="毒死">被毒死了会怎样</h3>
+<ul>
+  <li>死亡消息会点名：「xx 吃了 yy 做的〈菜名〉，没能挺过去」。</li>
+  <li><strong>被别人的毒菜毒死：不掉东西、不掉经验。</strong>这是恶作剧，不是抢东西的办法。</li>
+  <li>但这两种情况<strong>照常掉落</strong>：吃了<strong>自己做的</strong>毒菜被毒死；死前 <strong>10 秒内挨过别的玩家打</strong>。</li>
+  <li>只有「私房毒发」那一下打死你才算；中着毒被怪打死、摔死，照常掉东西。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="变大变小">变大变小</h2>
+<ul>
+  <li>绯红菌点缀 = <strong>变大到 1.25 倍</strong>；诡异菌点缀 = <strong>缩小到 0.75 倍</strong>。持续 <strong>2 分钟</strong>。黑暗料理也可能让你变大或变小。</li>
+  <li>和会员身形一起算，最小 0.7 倍、最大 1.3 倍。</li>
+  <li><strong>只在主世界、不能 PVP 的地方</strong>生效。走进能打架的地方、去别的世界，会先变回原样。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="私房饮"><img class="px" src="images/items/pd_brew_vat_icon.png" alt=""> 私房饮：茶、果汁和酒</h2>
+<p>饮品的做法和菜一样（放原料 → 开火 → 小游戏），只是换了厨具。饮品不算「吃撑」，每锅还多出 1 份。</p>
+<h3 id="酿酒">酿酒 · 蒸馏 · 酒精度</h3>
+<div class="table-wrap"><table>
+<tr><th>酒</th><th>怎么做</th><th>酒精度</th><th>每杯加多少醉意</th></tr>
+<tr><td>米酒</td><td>酿酒缸，米面为主</td><td>14%</td><td>+2</td></tr>
+<tr><td>果酒</td><td>酿酒缸，水果为主</td><td>10%</td><td>+1</td></tr>
+<tr><td>甜酒 / 其他</td><td>酿酒缸，甜品等为主</td><td>8%</td><td>+1</td></tr>
+<tr><td>烧酒</td><td>铜蒸馏甑，<strong>必须放 1 份酒当酒底</strong>（茶屋酒或你的私房酒）</td><td>完美 52% · 家常 45% · 没熟 40% · 糊了 38%</td><td>+4</td></tr>
+</table></div>
+<ul>
+  <li>酿酒缸里<strong>要有水果、米面或甜品</strong>才发得起来。</li>
+  <li>酿酒时完美火候 +1%，做糊了 −2%。完美的酒更顺口，每杯醉意少 0.5。</li>
+  <li>酒精度写在酒上，大家都看得到。</li>
+</ul>
+<h3 id="陈酿">陈酿木桶</h3>
+<figure class="menu-shot"><a href="images/menus/full/pd_barrel.png"><img src="images/menus/pd_barrel.png" alt="陈酿木桶界面" loading="lazy"></a><figcaption>陈酿木桶 · 下面的年份条慢慢变满</figcaption></figure>
+<ol class="steps">
+  <li>右键木桶，把<strong>一种</strong>私房酒（酿酒缸或蒸馏甑做的）放进桶口那一格。</li>
+  <li>点红蜡封「封桶」。</li>
+  <li>等着：<strong>现实 1 小时 = 1 年</strong>，最多 <strong>10 年</strong>。下线、走远都照样算。</li>
+  <li>右键木桶 → 点「开桶取酒」。</li>
+</ol>
+<ul>
+  <li>每陈 1 年：酒精度 +0.5%。每满 2 年：效果时长 +10%（最多 +50%）。每满 5 年：每杯多 1 点醉意。</li>
+  <li>取出来还能再放回去接着陈，加起来最多 10 年。陈满 10 年的放不进去了。</li>
+  <li>桶里有酒时，木桶收不回来。</li>
+</ul>
+<h3 id="醉意">私房醉意 0–10</h3>
+<p>喝私房酒会涨<strong>私房醉意</strong>（和工坊的茶屋酒分开算）。醉意每过 <strong>1 分钟降 1 点</strong>，最高 10 点。</p>
+<div class="table-wrap"><table>
+<tr><th>醉意</th><th>状态</th><th>会怎样</th></tr>
+<tr><td>1–3</td><td>微醺</td><td>喝的时候很安逸；说话常带个颜文字</td></tr>
+<tr><td>4–6</td><td>上头</td><td>喝的时候力气变大 1 分钟；说话常带「嗝~」</td></tr>
+<tr><td>7–8</td><td>大醉</td><td>喝的时候再加抗性；之后一直走不快，时不时反胃、视角晃一下、打嗝</td></tr>
+<tr><td>9–10</td><td>醉倒</td><td>眼前一黑，趴下睡 10 秒（Zzz），醒来<strong>宿醉 1 分钟</strong>（挖得慢、走得慢），醉意回到 6</td></tr>
+</table></div>
+<h3 id="醉倒保护">醉倒保护</h3>
+<p>在这些地方不会醉倒，只会<strong>晕 20 秒</strong>，醉意回到 7：</p>
+<ul>
+  <li>在水里、岩浆里，或者脚下 3 格都是空的；</li>
+  <li>10 秒内挨过打；</li>
+  <li>8 格内有敌对怪；</li>
+  <li>在能 PVP 的地方。</li>
+</ul>
+<h3 id="醒酒">醒酒</h3>
+<ul>
+  <li><strong>喝一杯泡的茶</strong>（竹席茶台做的）：私房醉意<strong>一下子全醒</strong>，工坊茶屋酒的醉意也一起醒。</li>
+  <li>喝一桶<strong>牛奶</strong>：私房醉意全醒。</li>
+  <li>吃一道<strong>米面为主的菜</strong>：醉意 −1。</li>
+</ul>
+<h3 id="干杯">干杯</h3>
+<p>两个人<strong>10 秒内、5 格以内</strong>都喝了私房酒 = 碰杯！两人都得 1 分钟伤害吸收（多一层黄心）。</p>
+<h3 id="晕动开关">觉得晃得难受？</h3>
+<p>输 <code class="cmd">/sifang yun</code>：关掉画面晕动。之后反胃改成「走不快 + 动作栏提示」，大醉时也不晃视角。再输一次打开。</p>
+</section>
+
+<section class="sec">
+<h2 id="摆盘"><img class="px" src="images/items/pd_square_table_icon.png" alt=""> 摆盘请客 · 投喂搭子</h2>
+<figure class="menu-shot"><img src="images/menus/pd_plate_bites.png" alt="摆盘剩 3 口、2 口、1 口" loading="lazy"><figcaption>一盘菜：剩 3 口 → 2 口 → 1 口（模型渲染）</figcaption></figure>
+<h3 id="怎么摆">怎么摆</h3>
+<ul>
+  <li><strong>摆在桌上</strong>：拿着私房菜右键<strong>八仙桌</strong>或<strong>小茶几</strong>的桌面（能摆宴席的茶桌之类也行）。</li>
+  <li><strong>摆在地上</strong>：拿着私房菜，<strong>按住 Shift 右键</strong>一个方块的顶面（上面要空着）。</li>
+  <li>要在你能建造的地方才能摆。</li>
+  <li>一盘 = <strong>3 口</strong>，从手上拿走 3 份（手上不够 3 份就摆几口）。</li>
+  <li>一个区块最多 16 盘，一格只能摆一盘。</li>
+</ul>
+<h3 id="谁能吃">谁能吃，怎么收回</h3>
+<ul>
+  <li><strong>谁都能右键尝一口</strong>，每口都按一份算效果。吃完 3 口盘子就没了。</li>
+  <li><strong>摆盘的人和他的搭子</strong>，左键盘子 = 把剩下的收回背包。别人左键没用。</li>
+  <li>几个人围着一盘吃，最容易凑出「同桌 +20%」。</li>
+  <li>当然，也最适合坑人。</li>
+  <li>桌上还有盘子时，桌子收不回来。</li>
+</ul>
+<h3 id="投喂">投喂搭子</h3>
+<p>主手拿着私房菜，<strong>按住 Shift 右键你的搭子</strong>，就喂 ta 吃一份。只能喂搭子，别人喂不了。效果按被喂的人当时的情况算。</p>
+</section>
+
+<section class="sec">
+<h2 id="配方本"><img class="px" src="images/items/ui_pd_book.png" alt=""> 配方本</h2>
+<figure class="menu-shot"><a href="images/menus/full/pd_book.png"><img src="images/menus/pd_book.png" alt="私房配方本" loading="lazy"></a><figcaption>配方本（<code class="cmd">/sifang</code>）</figcaption></figure>
+<ul>
+  <li>输 <code class="cmd">/sifang</code> 打开。每道菜前面有个<strong>编号</strong>（#1、#2……），下面的指令都用这个编号。</li>
+  <li>第一次做出一道新菜，它就自动进本子，先给个默认名（比如「葱香牛肉小炒」）。</li>
+  <li>本子里能看到每道菜的完整效果和毒性（只有你自己看得到）。点一道菜进<a href="#定制页">定制页</a>。</li>
+</ul>
+<h3 id="格子">格子数</h3>
+<div class="table-wrap"><table>
+<tr><th>身份</th><th>私房菜</th><th>私房饮</th></tr>
+<tr><td>普通玩家</td><td>6 道</td><td>6 道</td></tr>
+<tr><td>茶友会员</td><td>10 道</td><td>10 道</td></tr>
+<tr><td>掌柜会员</td><td>16 道</td><td>16 道</td></tr>
+</table></div>
+<ul>
+  <li>本子满了，就做不了新配方。用 <code class="cmd">/sifang tui 编号</code> <strong>退役</strong>一道，空出一格。退役的配方做好的菜照样能吃、能送人。想要回来用 <code class="cmd">/sifang fuyuan 编号</code>。</li>
+  <li>会员到期格子变少时，多出来的配方会<strong>封存</strong>（不会删！做好的照吃）。格子够了自动解封。封存的配方暂时不能做。</li>
+  <li>会员只多格子和外观，<strong>不会让效果更强</strong>。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="定制页"><img class="px" src="images/items/ui_pd_brush.png" alt=""> 定制页：起名字、写介绍、换样子</h2>
+<div class="shots">
+<figure class="menu-shot"><a href="images/menus/full/pd_custom.png"><img src="images/menus/pd_custom.png" alt="定制页 · 菜" loading="lazy"></a><figcaption>定制页 · 菜</figcaption></figure>
+<figure class="menu-shot"><a href="images/menus/full/pd_custom_drink.png"><img src="images/menus/pd_custom_drink.png" alt="定制页 · 饮品" loading="lazy"></a><figcaption>定制页 · 饮品</figcaption></figure>
+</div>
+<p><strong>怎么进来</strong>（三种都行）：做菜页右上角的<strong>青色丝带</strong>；配方本里<strong>点一道菜</strong>；或者输 <code class="cmd">/sifang waiguan 编号</code>。从做菜页过来时，格子里的原料会帮你先收着，切回去还在；直接关掉的话原料还给你。</p>
+<p>定制页改的是<strong>配方</strong>：只影响<strong>以后</strong>做出来的，已经做好的不变。</p>
+<div class="table-wrap"><table>
+<tr><th>位置</th><th>是什么</th><th>怎么用</th></tr>
+<tr><td>左上「改名」毛笔</td><td>改配方名</td><td>点一下弹出输入框，写好点「确定」。不合规会带着红字原因再弹一次。</td></tr>
+<tr><td>左边三排左右箭头</td><td>菜：容器 / 摆盘样子 / 酱色<br>饮品：容器 / 酒水颜色</td><td>点左右箭头换；点中间那格：左键下一个、右键上一个</td></tr>
+<tr><td>中间大盘子</td><td>放大预览做出来的样子</td><td>按住 Shift 点它 = 外观全部恢复默认</td></tr>
+<tr><td>右边眼睛</td><td>点缀露不露出来</td><td>点一下切换（藏起来效果照样有）</td></tr>
+<tr><td>右边小招牌</td><td>上 / 下<a href="#私房小馆">菜单</a></td><td>点一下切换</td></tr>
+<tr><td>右边两张纸</td><td>抄一张<a href="#配方卡">配方卡</a></td><td>点一下</td></tr>
+<tr><td>下面的长纸条</td><td>配方默认介绍</td><td>鼠标移上去看现在的介绍，点一下写新的</td></tr>
+</table></div>
+<p>游戏版本太老（1.21.6 以前）弹不出输入框的，会改成<strong>在聊天栏打字</strong>：60 秒内打完发送；打「取消」放弃；写介绍时打「清空」= 删掉介绍。</p>
+<h3 id="名字">名字和介绍的规则</h3>
+<div class="table-wrap"><table>
+<tr><th>改什么</th><th>最长</th><th>入口</th><th>备注</th></tr>
+<tr><td>配方名</td><td>12 个字</td><td>定制页毛笔，或 <code class="cmd">/sifang ming 编号 名字</code></td><td><strong>全服不能重名</strong>。改掉的旧名字给你留 30 天。</td></tr>
+<tr><td>配方默认介绍</td><td>60 个字</td><td>定制页纸条，或 <code class="cmd">/sifang shuoming 编号 介绍</code></td><td>以后做的每一份自动带上。不写介绍 = 清空。</td></tr>
+<tr><td><strong>手上这一份</strong>的菜名</td><td>16 个字</td><td>主手拿着，<code class="cmd">/sifang caiming 菜名</code></td><td>只改手上这一组。不写 = 恢复默认名。可以和别人重名。</td></tr>
+<tr><td><strong>手上这一份</strong>的介绍</td><td>60 个字</td><td>主手拿着，<code class="cmd">/sifang jieshao 介绍</code></td><td>不写 = 清空。</td></tr>
+</table></div>
+<ul>
+  <li>菜名、介绍、馆名：汉字算 1 个字，英文、数字算半个字。配方名每个字符都算 1 个字。</li>
+  <li>不能有颜色符号和这些符号：<code>§ &amp; &lt; &gt; { } % \</code>。不合适的词会被拒。</li>
+  <li>改得太快要歇 <strong>15 秒</strong>。</li>
+  <li><strong>只有主厨本人</strong>能改自己做的菜。别人拿着改不了，铁砧也改不了私房菜。</li>
+  <li>介绍里写什么都行（写个假效果骗人也算玩法），真效果还是要吃了才知道。</li>
+</ul>
+<h3 id="外观">外观能挑什么</h3>
+<div class="table-wrap"><table>
+<tr><th>项目</th><th>菜</th><th>饮品</th></tr>
+<tr><td>容器</td><td>白瓷圆盘、竹编小笼、迷你砂锅、竹签托盘、油纸包、粗陶碗；会员多一个<strong>漆木食盒</strong></td><td>盖碗、木杯、玻璃杯、小酒坛、方酒瓶、葫芦；会员多一个<strong>琉璃盏</strong></td></tr>
+<tr><td>摆盘样子 / 酒水颜色</td><td>11 种：红烧肉块、烤鸡、整条鱼、米饭、青菜、香菇、草莓、夹层蛋糕、抹茶麻薯、豆腐、黑暗料理</td><td>11 色：橙红、茶绿、奶白、米黄、樱粉、青绿、酒红、栗褐、琥珀、金黄、海蓝</td></tr>
+<tr><td>酱色</td><td>10 种（每个味型一种颜色）</td><td>没有</td></tr>
+<tr><td>点缀</td><td colspan="2">露出来 / 藏起来</td></tr>
+</table></div>
+<div class="model-grid">
+<figure class="model"><img src="images/models/food/pdd_plate_stir.webp" alt="白瓷圆盘 炒菜" loading="lazy"><figcaption><b>白瓷圆盘</b><span>炒菜默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_basket_steam.webp" alt="竹编小笼 蒸菜" loading="lazy"><figcaption><b>竹编小笼</b><span>蒸菜默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_claypot_stew.webp" alt="迷你砂锅 炖菜" loading="lazy"><figcaption><b>迷你砂锅</b><span>炖菜默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_skewer_grill.webp" alt="竹签托盘 烤串" loading="lazy"><figcaption><b>竹签托盘</b><span>烤菜默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_paper_bake.webp" alt="油纸包 烘焙" loading="lazy"><figcaption><b>油纸包</b><span>烘焙默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_bowl_pickle.webp" alt="粗陶碗 腌菜" loading="lazy"><figcaption><b>粗陶碗</b><span>腌菜默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_lacquer.webp" alt="漆木食盒" loading="lazy"><figcaption><b>漆木食盒</b><span>会员</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_gaiwan_tea.webp" alt="盖碗 茶" loading="lazy"><figcaption><b>盖碗</b><span>泡茶默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_woodcup.webp" alt="木杯" loading="lazy"><figcaption><b>木杯</b><span>磨默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_glass_juice.webp" alt="玻璃杯 果汁" loading="lazy"><figcaption><b>玻璃杯</b><span>榨汁默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_jar_ferment.webp" alt="小酒坛" loading="lazy"><figcaption><b>小酒坛</b><span>酿酒默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_bottle_distill.webp" alt="方酒瓶" loading="lazy"><figcaption><b>方酒瓶</b><span>烧酒默认</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_gourd_aged.webp" alt="葫芦" loading="lazy"><figcaption><b>葫芦</b><span>饮品可选</span></figcaption></figure>
+<figure class="model"><img src="images/models/food/pdd_glaze.webp" alt="琉璃盏" loading="lazy"><figcaption><b>琉璃盏</b><span>会员</span></figcaption></figure>
+</div>
+<ul>
+  <li>外观、名字、介绍<strong>只改样子和文字</strong>，味道、效果、毒性一点不变。</li>
+  <li>星级、做糊了的焦黑色、酒精度、主厨署名<strong>改不掉</strong>。</li>
+  <li>所以——<strong>毒菜也能装成一盘草莓蛋糕</strong>。（不过吃过的人拿起来，会看到自己上次吃出了什么。）</li>
+  <li>会员容器：在定制页里直接选；或者输 <code class="cmd">/sifang hezi</code>，以后做的菜默认都装漆木食盒 / 琉璃盏。会员到期后做的菜回到普通容器。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="配方卡"><img class="px" src="images/items/ui_pd_card_copy.png" alt=""> 配方卡：把配方送给别人</h2>
+<h3 id="抄卡">抄卡</h3>
+<ul>
+  <li>输 <code class="cmd">/sifang ka 编号</code>，或者在定制页点「抄一张配方卡」。</li>
+  <li>要求：这道菜你<strong>亲手做过至少一次</strong>；背包里有 <strong>1 张普通的纸</strong>（会用掉）。</li>
+  <li>卡上写着：配方名、原创是谁、做法、原料、味型、点缀、介绍。<strong>不写效果。</strong></li>
+</ul>
+<h3 id="学卡">学卡</h3>
+<ul>
+  <li>主手拿着卡，输 <code class="cmd">/sifang xue</code>。或者拿着卡右键空气，聊天栏会出现「[点这里学会]」，点它。</li>
+  <li>学会后卡用掉，配方本占一格。名字、介绍、外观都跟卡上一样。</li>
+  <li>学不了的情况：这是你自己的配方；本子里已经有这道；本子满了。</li>
+</ul>
+<h3 id="署名">署名永远清楚</h3>
+<ul>
+  <li>你用学来的配方做菜，<strong>主厨写你的名字</strong>，下面另起一行写「配方原创：xx」。</li>
+  <li>卡抄了又抄、传了又传，原创还是最早那个人，谁也改不掉。</li>
+  <li>学来的配方<strong>不算你研发的</strong>，不能拿来解锁厨具。</li>
+</ul>
+<p>配方卡能送人、交易、摆在箱子商店里卖（菜谱也是一门生意），但不能卖给系统。</p>
+</section>
+
+<section class="sec">
+<h2 id="私房小馆"><img class="px" src="images/items/ui_menu_board.png" alt=""> 开一家私房小馆</h2>
+<figure class="menu-shot"><a href="images/menus/full/pd_menu.png"><img src="images/menus/pd_menu.png" alt="私房小馆菜单" loading="lazy"></a><figcaption>私房小馆菜单（<code class="cmd">/sifang caidan</code>）</figcaption></figure>
+<ol class="steps">
+  <li><strong>起个馆名</strong>：<code class="cmd">/sifang guan 馆名</code>（最多 12 个字，可以和别人重名）。以后你做的菜会多一行「出自：馆名」。不起名的话，菜单上显示「你的名字 的私房小馆」。</li>
+  <li><strong>把菜放上菜单</strong>：<code class="cmd">/sifang shangcai 编号</code>（再输一次 = 拿下菜单），或者在定制页点小招牌。你在自己的<a href="land.html">箱子商店</a>里正在卖的、你亲手做的私房菜，会<strong>自动</strong>出现在菜单上。</li>
+  <li><strong>看菜单</strong>：<code class="cmd">/sifang caidan</code> 看自己的，<code class="cmd">/sifang caidan 玩家名</code> 看别人的。</li>
+  <li><strong>做一块菜单牌</strong>：<code class="cmd">/sifang caidanpai</code>（用掉 1 张纸，本子里得有配方）。</li>
+</ol>
+<h3 id="菜单上有什么">菜单上有什么</h3>
+<ul>
+  <li>客人能看到：每道菜的样子、名字、介绍、做法、味型。</li>
+  <li>在箱子商店里卖着的菜，会写<strong>价格和还剩几份</strong>，点一下就传送到店门口去买。还没摆上货架的写「还没摆上货架」。</li>
+  <li>客人<strong>看不到原料，也看不到效果</strong>。</li>
+  <li>价格就是你箱子商店的标价，自己定。买卖还是走原来的箱子商店，商街税照旧。</li>
+</ul>
+<h3 id="菜单牌">菜单牌怎么用</h3>
+<ul>
+  <li>拿在手上右键 = 翻菜单。</li>
+  <li><strong>放进展示框</strong>挂在店门口：路过的人右键就能翻菜单（不会把牌子转歪）。</li>
+  <li>你自己（或能在这里建造的人）<strong>按住 Shift 右键</strong>，可以照常转动、取下来。</li>
+  <li>菜单内容会跟着你的配方本和箱子商店<strong>实时更新</strong>，不用重做牌子。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="不生效的地方">哪些地方不生效</h2>
+<div class="table-wrap"><table>
+<tr><th>地方</th><th>私房菜 / 饮会怎样</th></tr>
+<tr><td><a href="games.html">茶屋游园会</a>的小游戏里</td><td>吃不出任何效果（全部暂停）。之前吃下的毒在这里也先停着，出来再接着发。</td></tr>
+<tr><td><a href="arena.html">茶屋刷怪场</a></td><td>同上，全部暂停。</td></tr>
+<tr><td><a href="abyss.html">星渊秘境</a></td><td>只留好的药水效果（力量、速度、抗性这类）。没有毒、不变身形、没有点缀特效、不发光、没有安逸；醉意条照样涨，但不会有醉的效果，也不会醉倒。私房菜不是打星渊的便当。</td></tr>
+<tr><td>能 PVP 的地方</td><td>不变大变小、不乱传送、不会醉倒（改成晕一下）。</td></tr>
+<tr><td>主世界以外</td><td>不变大变小。</td></tr>
+</table></div>
+</section>
+
+<section class="sec">
+<h2 id="能卖吗">能卖给系统吗</h2>
+<p><strong>不能。</strong>私房菜、私房饮、配方卡、菜单牌都不能 <code class="cmd">/sell</code>、不能出货、不进<a href="market.html">行情</a>。它们只能在玩家之间送、交易、摆进箱子商店卖。私房菜也不能当纸拿去合成。</p>
+<p>私房厨具只在家具馆卖，盲盒、礼盒里开不出来。</p>
+</section>
+
+<section class="sec">
+<h2 id="指令">指令速查</h2>
+<div class="table-wrap"><table>
+<tr><th>指令</th><th>作用</th></tr>
+<tr><td><code class="cmd">/sifang</code></td><td>打开配方本（点一道菜进定制页）</td></tr>
+<tr><td><code class="cmd">/sifang ming 编号 名字</code></td><td>改配方名（12 个字，全服不重名）</td></tr>
+<tr><td><code class="cmd">/sifang shuoming 编号 介绍</code></td><td>写配方默认介绍（不写 = 清空）</td></tr>
+<tr><td><code class="cmd">/sifang waiguan 编号</code></td><td>打开定制页</td></tr>
+<tr><td><code class="cmd">/sifang caiming 菜名</code></td><td>给手上这份起菜名（不写 = 恢复默认）</td></tr>
+<tr><td><code class="cmd">/sifang jieshao 介绍</code></td><td>给手上这份写介绍（不写 = 清空）</td></tr>
+<tr><td><code class="cmd">/sifang ka 编号</code></td><td>抄配方卡（做过一次 + 1 张纸）</td></tr>
+<tr><td><code class="cmd">/sifang xue</code></td><td>学主手上的配方卡</td></tr>
+<tr><td><code class="cmd">/sifang tui 编号</code></td><td>退役一道配方（空出一格）</td></tr>
+<tr><td><code class="cmd">/sifang fuyuan 编号</code></td><td>把退役的配方要回来</td></tr>
+<tr><td><code class="cmd">/sifang guan 馆名</code></td><td>起私房小馆的名字（不写 = 清空）</td></tr>
+<tr><td><code class="cmd">/sifang shangcai 编号</code></td><td>上菜单 / 下菜单</td></tr>
+<tr><td><code class="cmd">/sifang caidan [玩家名]</code></td><td>看菜单（不写名字 = 看自己的）</td></tr>
+<tr><td><code class="cmd">/sifang caidanpai</code></td><td>做一块菜单牌（1 张纸）</td></tr>
+<tr><td><code class="cmd">/sifang biji</code></td><td>尝过笔记</td></tr>
+<tr><td><code class="cmd">/sifang yun</code></td><td>开 / 关画面晕动</td></tr>
+<tr><td><code class="cmd">/sifang hezi</code></td><td>会员：以后默认装漆木食盒 / 琉璃盏</td></tr>
+</table></div>
+</section>
+
+<section class="sec">
+<h2 id="常见问题">常见问题</h2>
+<ul class="qa">
+  <li><strong>为什么开不了火？</strong> 把鼠标移到灰掉的开火牌上看原因。常见的：没放原料；放了认不出的东西；调料格 / 点缀格放的东西不能用；锅里上一锅还没取（右键厨具先出锅）；配方本满了（退役一道）；这道配方被封存或退役了；蒸馏甑没放酒底；酿酒缸里没有水果、米面或甜品。</li>
+  <li><strong>同样的菜，我把原料换了个格子放，算新菜吗？</strong> 不算。厨具、原料、调料、点缀都一样，就是同一道菜。</li>
+  <li><strong>改了名字或外观，效果会变吗？</strong> 不会。效果只看原料、调料、做法、点缀和火候。</li>
+  <li><strong>别人能改我做的菜名吗？</strong> 不能。只有主厨本人能改，铁砧也改不了。</li>
+  <li><strong>主厨改了名字再给我吃，我认得出来吗？</strong> 认得出。拿起来时动作栏会提示你上次吃这道吃出了什么（只有你看得到）。</li>
+  <li><strong>被毒死会掉东西吗？</strong> 被别人做的毒菜毒死不掉；吃自己做的毒菜、或者死前 10 秒内挨过玩家打，照常掉。</li>
+  <li><strong>下线能躲掉毒和醉吗？</strong> 躲不掉，上线接着来。</li>
+  <li><strong>学了配方卡，算我研发的吗？</strong> 不算，不能拿来解锁厨具。做出来的菜也会写清楚原创是谁。</li>
+  <li><strong>我的菜单上为什么没有价格？</strong> 价格读的是你箱子商店的标价，这道菜还没摆进箱子商店卖，就写「还没摆上货架」。</li>
+  <li><strong>会员能做出更强的菜吗？</strong> 不能。会员只多配方格子和两个容器样子。</li>
+  <li><strong>能卖给系统换钱吗？</strong> 不能，只能卖给玩家。</li>
+</ul>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.141 / CozyAbyss 0.12.4 / CozyFish 1.5.16 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.16）<br>
+  玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
+  图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染 · 数值以游戏内菜单为准
+</footer>
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

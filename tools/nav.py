@@ -33,6 +33,7 @@ PAGES = [
     ("signin.html", "每月签到日历", "images/items/signin_day_done.png", "累计签到大礼、连签、补签卡", "新手入门"),
     ("farming.html", "农耕与牧场", "images/art/harvest.png", "17 种作物、温室、肥料、牧场", "日常玩法"),
     ("homestyle.html", "农耕扩容 · 家常菜", "images/items/home_onion_diced.png", "做菜料、砧板菜刀、稻草帆布堆肥、36 道家常菜", "日常玩法"),
+    ("sifang.html", "私房菜 · 私房饮", "images/items/pd_stove_icon.png", "即将上线：自己配菜酿酒、起名换样子、配方卡、私房小馆", "日常玩法"),
     ("fishing.html", "钓鱼、图鉴与捕虫", "images/art/creel.png", "75 种鱼、十大钓区、诱饵、昆虫", "日常玩法"),
     ("crafts.html", "工坊 · 料理 · 锻造", "images/art/kettle.png", "酿造台做菜酿酒、宴席、锻造升星、符文", "日常玩法"),
     ("recipes.html", "配方与道具图鉴", "images/art/journal.png", "工作台合成格、灶台菜单、家常菜、小吃、宴席、神器", "日常玩法"),
