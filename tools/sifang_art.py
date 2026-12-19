@@ -176,7 +176,7 @@ def gui_shots():
     out = []
     # 1 空的做菜页 + 编号
     sc = cook_scene('empty')
-    for n, (r, c, ctr) in enumerate([(0, 2, 1), (0, 5, 1), (0, 6, 1), (0, 8, 0), (1, 0, 1), (2, 0, 1), (1, 2, 0), (1, 6, 1), (3, 4, 1), (4, 4, 0),
+    for n, (r, c, ctr) in enumerate([(0, 2, 1), (0, 5, 1), (0, 6, 1), (0, 8, 1), (1, 0, 1), (2, 0, 1), (1, 2, 0), (1, 6, 1), (3, 4, 1), (4, 4, 0),
                                       (5, 1, 0), (5, 7, 0)], 1):
         sc.badge(r, c, n, center=bool(ctr))
     out.append(save(sc.crop(), 'gui_1_empty.png'))
