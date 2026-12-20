@@ -63,6 +63,7 @@ images/items/       材质包 assets/shumc/textures/item/ 里的物品、鱼、�
 images/models/      3D 模型渲染图（furniture/ 家具（含扭蛋机）、plush/ 扭蛋玩偶、monsters/ 星渊怪物，取自材质包 furniture_preview 与 monsters/preview 的 3/4 视角，webp 透明底；pets/ 19 个萌宠 BetterModel 模型、xmas/ 走失的驯鹿）
 images/xmas/        暖冬铃铛节：f_*.webp 家具 / 摆件模型渲染（取自仓库 docs/xmas-2026/preview 的 v10 家具图与 v4 圣诞树图）、outfits.webp 与 head_*.webp 四套时装渲染、menu_home.png 主菜单示意（暖冬菜单底图 + 材质包图标拼的）
 images/newbie/      新人任务：学徒手帐 / 补领子页菜单渲染（SHUMC docs/previews/newbie-chain/render.py，用材质包底图和图标）、/yindao wild 落点示意图
+images/diagrams/    route / town / land / economy / fishing 五页的自绘示意图（主城方位图按 CozySpawn 坐标、圈地 / 合并 / 箱子商店步骤、出货额度曲线按 market.sell-curve、钓鱼大赛领奖台、成长路线；图标取自材质包；生成脚本不在仓库）
 images/cinema/      放映屏示意图（自绘：砌墙、选角、聊天栏、菜单、播放模式、装 mod；不是游戏截图）
 images/menus/       游戏菜单渲染图（只保留箱子部分，网页内嵌用）
 images/menus/full/  同一菜单的完整渲染图（带每个按钮的悬停说明，点图时在灯箱里打开）
@@ -145,7 +146,7 @@ python3 -m http.server 8000
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v32），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v33），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 
@@ -184,3 +185,4 @@ python3 -m http.server 8000
 - **2026-12-17 同步 rel-1141**（站长要求同步百科；数值依据 SHUMC aa0f73a2：CozyLife 1.9.141 / CozyGames 0.2.3 / CozyAbyss 0.12.4）：补 12-14 rel-1132 / rel-1133 与 12-17 rel-1141 已上线的内容——茶屋行情（出货额度 6.5 万→10 万封顶、无结转、波动 60%–145% / ±25%、全服卖压、出货价平衡倍率，经济 / 农耕 / 工坊 / 配方 / 常见问题 / 成长路线同步）、桌游新增鼠鼠爆竹轮盘、狼人杀默认板子与屠边 / 屠城 / 语音隔离、幸运之柱重做 + 第二轮、额度满交小镇 / 公会订单、子领地翻页与 /town plot give、繁荣度奖励 30 天防重复、衣橱特效页（首领拖尾 / 会员尾迹 / 拖尾一次一条 / 界面三档）、主世界不再自然刷怪；页脚版本号、首页最近更新、搜索索引 v28。小镇扶持、暖冬铃铛节开关关着，没写。
 - **2026-12-20 百科整理**（站长「你按照合理的来，把百科全书梳理一下」）：新页 xmas.html（暖冬铃铛节整页，日期按线上 config：config 里没写 xmas.start/end，用代码缺省 12-24 → 01-03、兑换到 01-10、预热 12-20）；seasons.html 驯鹿段并进 xmas.html；补上线内容：商街税起征线（线上 free-max 19）、问卷 A 组（磁吸吸晶洞、盲盒连开 10、紫水晶块、整块涂蜡铜、出货提示一天一次）、右键木桶 / 营火不再开灶台、出货价第二版（market / farming / recipes / crafts / economy 的平衡倍率改成 v2）；新菜单示意 images/menus/pet_care.png（两个可见性开关）、images/xmas/menu_home.png；指令速查补 /xmas、/fuli、/trash；FAQ 补商街税、暖冬、隐藏宠物；搜索缓存 v32。
 - **2026-12-20 同步 rel-1149**（站长「更新一下百科全书」「重点是图文的形式去展示，像 mcwiki 的感觉」；数值依据 SHUMC b87543ef：CozyLife 1.9.149 / CozySpawn 1.1.17 / 材质包 1.9.146 / Dream Displays 1.10.12 config）：私房菜页去掉「即将上线」改为已上线（家具页、指令页、导航同步）；新页 `newbie.html` 新人任务 · 十件小事（三章十件、14 份礼物逐项对 config `newbie-guide.quest.rewards`、学徒毕业 5 件、补领 100 币、/yindao 与一键野外 1500–6000 / 150 格 / 首次免费后 100 币 / 5 分钟 / 每天 3 次）；新页 `cinema.html` 放映屏（每人 2 块、只放支持的平台、广播和自定义链接只有 OP、Local / Synced、指令）；社交页萌宠加 3D 模型画廊（9 只 + 5 种鹦鹉毛色 + 6 只幼年 + 3 个坐姿）和两个可见性开关；四季页加暖冬铃铛节「走失的驯鹿」（只写玩法，不写谜底）；首页最近更新、本次更新卡片、前 10 分钟；页脚版本号；sitemap；搜索索引 v31。
+- **2026-12-20 下午 五页图文化**（站长「可以」）：route / town / land / economy / fishing 改成 MC 百科式图文——信息框、物品格、交易卡、7 张自绘示意图（images/diagrams/），文字一条不少；顺手按代码 / 线上 config 改数：钓鱼大赛奖励（成长路线写的前三 200 / 120 / 80 → CozyFish 前 5 名 1,000 / 600 / 400 / 200 / 200 + 参与奖 150）、晶洞币 15–140 → 17–154（GeodeManager ×1.10）、转职卡每周 1 张 → 不限购（线上 job-change-card.weekly-limit: 0；jobs 页同步）、鱼 / 昆虫卖价改按出货价第二版、homestyle / recipes 卷心菜 6–12 → 9–18（PriceTableV2 ×1.5）与做菜料保底价、家常作物行情 0.7–1.3 → 0.6–1.45；搜索缓存 v33。

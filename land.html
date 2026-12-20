@@ -42,6 +42,7 @@
 <header class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">这页讲在哪安家：租庄园或商铺，或者出城免费圈地；你能把家圈好、设好传送点、开箱子商店。</p></div></header>
 <section class="sec">
 <h2 id="三种安家方式">三种安家方式</h2>
+<aside class="infobox float" aria-label="领地与家 信息框"><div class="ib-title">领地与家</div><div class="ib-img"><span class="slot big" tabindex="0" data-tip="金铲圈地杖" data-lore="右键两个对角圈地"><img src="images/items/claim_wand.png" alt="金铲圈地杖" loading="lazy"></span></div><dl><dt>推荐</dt><dd>城外 116 格外<strong>免费圈地</strong>，永久</dd><dt>领地额度</dt><dd>新玩家 400 格，在线每小时 +150</dd><dt>环城庄园</dt><dd>30 币 / 7 天，12 块 31×31</dd><dt>商业街商铺</dt><dd>50 币 / 7 天，8 间 15×15</dd><dt>家</dt><dd><code class="cmd">/sethome</code> 默认最多 3 个</dd><dt>箱子商店</dt><dd><code class="cmd">/cshop</code>，普通 16 个</dd></dl></aside>
 <div class="table-wrap stack-wrap"><table class="stack">
 <thead><tr><th></th><th><img class="px" src="images/art/cottage.png" alt=""> 环城庄园</th><th><img class="px" src="images/art/market.png" alt=""> 商业街商铺</th><th><img class="px" src="images/art/map.png" alt=""> 城外自己圈地</th></tr></thead><tbody>
 <tr><td data-label="">大小</td><td data-label="环城庄园">31×31，带一栋木屋</td><td data-label="商业街商铺">15×15 两层临街店</td><td data-label="城外自己圈地">想圈多大圈多大</td></tr>
@@ -76,11 +77,12 @@
 <section class="sec">
 <h2 id="圈地">城外圈地</h2>
 <p>离中心 116 格外随便建，永不重置。圈了地别人就不能拆你的东西、开你的箱子。</p>
+<figure class="shot"><img src="images/diagrams/land_claim.png" alt="示意图：拿金铲右键第 1 个角和第 2 个角，框住 12×9 = 108 格" loading="lazy" width="672" height="384"><figcaption>示意图（不是游戏截图）：两个对角之间的长方形就是领地，面积要 100 格以上，用多少格扣多少额度。</figcaption></figure>
 <div class="table-wrap"><table>
 <tr><th>怎么圈</th><th>说明</th></tr>
-<tr><td>金铲子 / <img class="px" src="images/items/claim_wand.png" alt=""> 金铲圈地杖</td><td>右键两个对角，至少 100 格</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="金铲圈地杖"><img src="images/items/claim_wand.png" alt="金铲圈地杖" loading="lazy"></span> 金铲子 / 金铲圈地杖</td><td>右键两个对角，至少 100 格</td></tr>
 <tr><td>放第一个箱子</td><td>野外放下的第一个箱子会自动圈 9×9</td></tr>
-<tr><td><code class="cmd">/lingdi</code> 一键圈地</td><td>以脚下为中心圈 11 / 15 / 21 / 25 见方；也能一键扩 3 / 5 / 10 / 20 格</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="一键圈地"><img src="images/items/ui_claim.png" alt="一键圈地" loading="lazy"></span> <code class="cmd">/lingdi</code> 一键圈地</td><td>以脚下为中心圈 11 / 15 / 21 / 25 见方；也能一键扩 3 / 5 / 10 / 20 格</td></tr>
 <tr><td>拿木棍右键</td><td>看附近领地边界</td></tr>
 </table></div>
 <p><strong>领地额度</strong>：每格地面用 1 格额度。新玩家有 400 格，在线每小时 +150。<code class="cmd">/abandonclaim</code> 放弃领地会退回额度。</p>
@@ -94,6 +96,7 @@
 </table></div>
 <figure class="menu-shot"><a href="images/menus/full/claim_quick.png"><img src="images/menus/claim_quick.png" alt="一键圈地（/lingdi）" loading="lazy"></a><figcaption>一键圈地（/lingdi） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 <h3 id="圈新地并合并">合并 / 圈成长方形 /lingdi merge</h3>
+<figure class="shot"><img src="images/diagrams/land_merge.png" alt="示意图：旧领地和新框住的范围合成一块长方形，只扣斜线那部分额度" loading="lazy" width="900" height="390"><figcaption>示意图（不是游戏截图）。</figcaption></figure>
 <ol class="steps">
   <li><code class="cmd">/lingdi</code> → 圈新地并合并，分别站到两个对角点，点「角点 1」「角点 2」。</li>
   <li>看方案（范围、扣多少额度），可以先点「预览范围」。</li>
@@ -170,6 +173,7 @@
   <li>放箱子 / 木桶装货。</li>
   <li>准星对着箱子输 <code class="cmd">/cshop 单价</code>（或挂一个第一行写 <code>[商店]</code>、第二行写单价的告示牌）。</li>
 </ol>
+<figure class="shot"><img src="images/diagrams/land_cshop.png" alt="示意图：① 放箱子装货 ② 准星对着箱子输 /cshop 120 ③ 顾客右键箱子或告示牌买" loading="lazy" width="936" height="378"><figcaption>示意图（不是游戏截图）：告示牌第一行 [商店]、第二行单价，效果和输指令一样。</figcaption></figure>
 <div class="table-wrap"><table>
 <tr><th>项目</th><th>规则</th></tr>
 <tr><td>单价</td><td>1–100,000 币</td></tr>

@@ -42,6 +42,7 @@
 <header class="page-head"><img class="px" src="images/art/creel.png" alt=""><div><h1>钓鱼、图鉴与捕虫</h1><p class="lead">这页讲钓鱼和捕虫；你能知道去哪钓什么鱼、怎么用诱饵，把图鉴一格格填满。</p></div></header>
 <section class="sec">
 <h2 id="怎么钓">怎么钓</h2>
+<aside class="infobox float" aria-label="钓鱼 信息框"><div class="ib-title">钓鱼</div><div class="ib-img"><span class="slot big" tabindex="0" data-tip="传奇钓竿" data-lore="鱼类图鉴集齐 32 种送"><img src="images/items/legendary_rod.png" alt="传奇钓竿" loading="lazy"></span></div><dl><dt>图鉴</dt><dd>75 种（67 种鱼 + 8 种奇物）</dd><dt>钓区</dt><dd>10 片，当地的鱼更爱咬钩</dd><dt>星级</dt><dd><i class="g g-star" title="星"></i> / 银星 / 金星 / <i class="g g-crown" title="珍品"></i> 鱼王</dd><dt>大赛</dt><dd>每天 13:00、20:30</dd><dt>指令</dt><dd><code class="cmd">/fish</code> · <code class="cmd">/spawn fish</code></dd><dt>捕虫</dt><dd><a href="#捕虫">/bug</a>，24 种</dd></dl></aside>
 <p>普通钓竿在水边甩杆就行。每条鱼有<strong>尺寸</strong>和<strong>星级</strong>（<i class="g g-star" title="星"></i> / 银星 / 金星 / <i class="g g-crown" title="珍品"></i> 鱼王）。大多数鱼只在对应的钓区出；天气、白天黑夜、季节都会影响。<code class="cmd">/spawn fish</code> 直接去主城钓鱼栈道。想钓得更好买<a href="tools.html#rods">专精鱼竿</a>。</p>
 <div class="table-wrap"><table>
 <tr><th>指令</th><th>说明</th></tr>
@@ -73,27 +74,29 @@
   <li>偶尔能捞到<strong>漂流宝箱</strong>（币 + 小礼物）。</li>
 </ul>
 <h3 id="卖鱼">卖鱼</h3>
-<p>底价 × 尺寸，<code class="cmd">/sell</code> 卖（算<a href="economy.html#出货额度">出货额度</a>）：</p>
+<p>星级底价 × 体型，再乘这种鱼自己的<a href="market.html#平衡倍率">平衡倍率</a>，<code class="cmd">/sell</code> 卖（算<a href="economy.html#出货额度">出货额度</a>）：</p>
 <div class="table-wrap stack-wrap"><table class="stack">
 <thead><tr><th>星级</th><th><i class="g g-star" title="星"></i></th><th><i class="g g-star" title="星"></i><i class="g g-star" title="星"></i> 银星</th><th><i class="g g-star" title="星"></i><i class="g g-star" title="星"></i><i class="g g-star" title="星"></i> 金星</th><th><i class="g g-crown" title="珍品"></i> 鱼王</th></tr></thead><tbody>
 <tr><td data-label="星级">底价</td><td data-label="星">6 币</td><td data-label="星星 银星">14 币</td><td data-label="星星星 金星">32 币</td><td data-label="珍品 鱼王">90 币</td></tr>
 </tbody></table></div>
+<p>12-20 起（出货价第二版）每种鱼按稀有度再乘一个倍率：常见的鱼略降、稀有的略涨，<i class="g g-star" title="星"></i> 中号一条约 <strong>4–10 币</strong>（鲜活溪鳕最便宜，皇带鱼最贵），行情、卖压另算；星级之间的比例不变（鱼王是 <i class="g g-star" title="星"></i> 的 15 倍）。</p>
 </section>
 <section class="sec">
 <h2 id="图鉴奖励">图鉴奖励</h2>
 <div class="table-wrap"><table>
 <tr><th>收集</th><th>奖励</th></tr>
-<tr><td>5 种</td><td>150 币 + 饵钓 II 附魔书</td></tr>
-<tr><td>15 种</td><td>300 币 + 海之眷顾 III 附魔书 + 金苹果 ×2</td></tr>
-<tr><td>25 种</td><td>500 币 + 经验修补附魔书 + 绿宝石 ×8</td></tr>
-<tr><td>32 种</td><td><img class="px" src="images/items/legendary_rod.png" alt=""> <strong>传奇钓竿</strong> + 800 币</td></tr>
-<tr><td>50 种</td><td>1,000 币 + 绿宝石 ×16 + 金苹果 ×3</td></tr>
-<tr><td>75 种</td><td>2,000 币 + 附魔金苹果 ×2 + 钻石 ×12，全服播报【四海鱼圣】</td></tr>
+<tr><td>5 种</td><td><div class="ing"><span class="slots"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="150 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">150</b></span><span class="slot" tabindex="0" data-tip="饵钓 II 附魔书"><img src="images/mc/item/enchanted_book.png" alt="饵钓 II 附魔书" loading="lazy"></span></span><span class="ing-txt">150 币 + 饵钓 II 附魔书</span></div></td></tr>
+<tr><td>15 种</td><td><div class="ing"><span class="slots"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="300 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">300</b></span><span class="slot" tabindex="0" data-tip="海之眷顾 III 附魔书"><img src="images/mc/item/enchanted_book.png" alt="海之眷顾 III 附魔书" loading="lazy"></span><span class="slot" tabindex="0" data-tip="金苹果"><img src="images/mc/item/golden_apple.png" alt="金苹果" loading="lazy"><b class="ct">2</b></span></span><span class="ing-txt">300 币 + 海之眷顾 III 附魔书 + 金苹果 ×2</span></div></td></tr>
+<tr><td>25 种</td><td><div class="ing"><span class="slots"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="500 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">500</b></span><span class="slot" tabindex="0" data-tip="经验修补附魔书"><img src="images/mc/item/enchanted_book.png" alt="经验修补附魔书" loading="lazy"></span></span><span class="ing-txt">500 币 + 经验修补附魔书 + 绿宝石 ×8</span></div></td></tr>
+<tr><td>32 种</td><td><div class="ing"><span class="slots"><span class="slot" tabindex="0" data-tip="传奇钓竿"><img src="images/items/legendary_rod.png" alt="传奇钓竿" loading="lazy"></span><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="800 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">800</b></span></span><span class="ing-txt"><strong>传奇钓竿</strong> + 800 币</span></div></td></tr>
+<tr><td>50 种</td><td><div class="ing"><span class="slots"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="1,000 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">1k</b></span><span class="slot" tabindex="0" data-tip="金苹果"><img src="images/mc/item/golden_apple.png" alt="金苹果" loading="lazy"><b class="ct">3</b></span></span><span class="ing-txt">1,000 币 + 绿宝石 ×16 + 金苹果 ×3</span></div></td></tr>
+<tr><td>75 种</td><td><div class="ing"><span class="slots"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="2,000 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">2k</b></span><span class="slot" tabindex="0" data-tip="钻石"><img src="images/mc/item/diamond.png" alt="钻石" loading="lazy"><b class="ct">12</b></span></span><span class="ing-txt">2,000 币 + 附魔金苹果 ×2 + 钻石 ×12，全服播报【四海鱼圣】</span></div></td></tr>
 </table></div>
 </section>
 <section class="sec">
 <h2 id="钓鱼大赛">钓鱼大赛</h2>
 <p>每天 <strong>13:00、20:30（北京时间）</strong>各一场，8 分钟，至少 2 人在线才开。比谁钓的鱼最大：<strong>前 5 名 1,000 / 600 / 400 / 200 / 200 币</strong>，冠军再加金苹果 ×3、亚军金苹果 ×1；没进前 5 但钓满 3 次的有 <strong>150 币参与奖</strong>。</p>
+<figure class="shot"><img src="images/diagrams/contest_podium.png" alt="钓鱼大赛领奖台示意：冠军 1000 币加金苹果 ×3，亚军 600 加金苹果 ×1，季军 400，第 4、5 名各 200，参与奖 150" loading="lazy" width="780" height="420"><figcaption>示意图（不是游戏截图）：奖励按插件里的数。</figcaption></figure>
 <figure class="menu-shot"><a href="images/menus/full/fish_top.png"><img src="images/menus/fish_top.png" alt="全服尺寸排行榜（/fish top）" loading="lazy"></a><figcaption>全服尺寸排行榜（/fish top） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 </section>
 <section class="sec">
@@ -221,7 +224,7 @@
 </section>
 <section class="sec">
 <h2 id="捕虫">捕虫 /bug</h2>
-<aside class="infobox float" aria-label="昆虫 信息框"><div class="ib-title">昆虫</div><div class="ib-img"><span class="slot big" tabindex="0" data-tip="虹彩吉丁虫" data-lore="全图鉴最稀有的七彩宝石甲虫！" data-id="shumc:bug_jewel_beetle"><img src="images/items/bug_jewel_beetle.png" alt="虹彩吉丁虫" loading="lazy"></span></div><dl><dt>图鉴</dt><dd>24 种，看地形和白天黑夜；体长 8–168 mm</dd><dt>卖价</dt><dd>基准 5（菜粉蝶）~ 48 币（虹彩吉丁虫）；出货 ×1.15，只在夜里出现的 ×1.25（<a href="market.html#平衡倍率">平衡倍率</a>）</dd><dt>当鱼饵</dt><dd>副手放活虫（没拿普通诱饵时）：鱼大 4–16%，看虫的星级；珍品虫要 Shift 起竿才会用掉</dd><dt>对口区</dt><dd>虫是哪片地形的就对哪片钓区：那里的鱼 ×2.2（溶洞 / 高山 ×2.5）</dd><dt>稀有饵</dt><dd>茶香小绿蝉、夏夜萤火虫、月光长尾蛾：稀有鱼和奇物 ×1.8；虹彩吉丁虫 ×2.4</dd></dl></aside>
+<aside class="infobox float" aria-label="昆虫 信息框"><div class="ib-title">昆虫</div><div class="ib-img"><span class="slot big" tabindex="0" data-tip="虹彩吉丁虫" data-lore="全图鉴最稀有的七彩宝石甲虫！" data-id="shumc:bug_jewel_beetle"><img src="images/items/bug_jewel_beetle.png" alt="虹彩吉丁虫" loading="lazy"></span></div><dl><dt>图鉴</dt><dd>24 种，看地形和白天黑夜；体长 8–168 mm</dd><dt>卖价</dt><dd><i class="g g-star" title="星"></i> 一只约 13（菜粉蝶）~ 65 币（极光冰蝶），越难抓、只在夜里出的越贵（12-20 起<a href="market.html#平衡倍率">出货价第二版</a>）</dd><dt>当鱼饵</dt><dd>副手放活虫（没拿普通诱饵时）：鱼大 4–16%，看虫的星级；珍品虫要 Shift 起竿才会用掉</dd><dt>对口区</dt><dd>虫是哪片地形的就对哪片钓区：那里的鱼 ×2.2（溶洞 / 高山 ×2.5）</dd><dt>稀有饵</dt><dd>茶香小绿蝉、夏夜萤火虫、月光长尾蛾：稀有鱼和奇物 ×1.8；虹彩吉丁虫 ×2.4</dd></dl></aside>
 <p><code class="cmd">/bug</code>（<code class="cmd">/捕虫</code>）：拿<strong>捕虫网</strong>右键野外的花草、树叶抓虫（同一处 25 秒一次）。24 种，看地形和白天黑夜。</p>
 <ul>
   <li>图鉴集齐 6 / 12 / 18 / 24 种有奖；满 12 种送家具萌宠藤编小窝。</li>
