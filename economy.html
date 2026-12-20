@@ -51,7 +51,7 @@
 <tr><td><code class="cmd">/order</code> 委托板</td><td>NPC 每天收购 + 玩家互相挂的求购</td></tr>
 <tr><td><img class="px" src="images/items/mochi_coin.png" alt=""> <code class="cmd">/qiandao</code> 签到</td><td>每天 50 币，每满 7 天再给 100 币；<a href="signin.html">每月签到日历</a>累计 3 / 7 / 14 / 21 / 28 天另发大礼</td></tr>
 <tr><td>钓鱼、冒险、晶洞</td><td>图鉴里程碑、钓鱼大赛、<a href="adventure.html">冒险公会</a>悬赏、晶洞敲出 15–140 币</td></tr>
-<tr><td>开店</td><td>用 <code class="cmd">/cshop</code> 开<a href="land.html#箱子商店">箱子商店</a>卖给别人</td></tr>
+<tr><td>开店</td><td>用 <code class="cmd">/cshop</code> 开<a href="land.html#箱子商店">箱子商店</a>卖给别人（单笔 19 币以内免商街税，20 币起收 5%）</td></tr>
 </table></div>
 </section>
 <section class="sec">
@@ -59,7 +59,7 @@
 <p><code class="cmd">/sell</code>（<code class="cmd">/出货</code>）卖掉<strong>主背包</strong>里能收的东西，不碰盔甲栏和副手；原版石头、木头不收。</p>
 <div class="callout info"><p><strong>12-13 起按<a href="market.html">茶屋行情</a>收</strong>：每样东西每天 0 点调一次价（原价的 60%–145%），全服刚卖了很多的会暂时便宜一点（卖压），物产说明里不再写价格；每人每天一份出货额度，<strong>所有玩法共用</strong>（到手 6.5 万内全价，之后递减，10 万封顶）。<code class="cmd">/hangqing</code> 看今天的价，手账「一键出货」右键也能打开。</p></div>
 <ul>
-  <li>卖价 = 原价 × <a href="market.html#平衡倍率">平衡倍率</a> × 星级（鱼按体型：小 ×0.8 / 中 ×1.0 / 大 ×1.3 / 巨物 ×2.0）× 今天行情 × <a href="market.html#卖压">卖压</a> × 专精 / 天赋加成（合计最多 +35%）× 「财运大吉」+12% / 秋季庆典 +10%。</li>
+  <li>卖价 = <a href="market.html#平衡倍率">出货底价</a> × 星级（鱼按体型：小 ×0.8 / 中 ×1.0 / 大 ×1.3 / 巨物 ×2.0）× 今天行情 × <a href="market.html#卖压">卖压</a> × 专精 / 天赋加成（合计最多 +35%）× 「财运大吉」+12% / 秋季庆典 +10%。</li>
   <li>每天涨得最多的 3 样是热门、跌得最多的 3 样是滞销（取代以前的「今日热卖」），0 点全服播报。</li>
   <li>卖完多一行「今天已卖 X · 还能卖 Y · 当前 Z%」；手里拿着能卖的东西，动作栏提示今天大概多少钱一个。</li>
 </ul>
@@ -188,6 +188,11 @@
 <div class="trade"><div class="t-row"><span class="t-cost"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="128 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">128</b></span></span><i class="t-arrow" aria-hidden="true"></i><span class="slot" tabindex="0" data-tip="浮冰" data-id="minecraft:packed_ice"><img src="images/mc/block/packed_ice.png" alt="浮冰" loading="lazy"><b class="ct">32</b></span></div><div class="t-info"><div class="t-name">浮冰 ×32</div><div class="t-price">128 币</div></div></div>
 <div class="trade"><div class="t-row"><span class="t-cost"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="160 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct long">160</b></span></span><i class="t-arrow" aria-hidden="true"></i><span class="slot" tabindex="0" data-tip="蓝冰" data-id="minecraft:blue_ice"><img src="images/mc/block/blue_ice.png" alt="蓝冰" loading="lazy"><b class="ct">16</b></span></div><div class="t-info"><div class="t-name">蓝冰 ×16</div><div class="t-price">160 币</div></div></div>
 </div>
+<div class="table-wrap"><table>
+<tr><th>还有这两样</th><th>在哪页</th><th>一份</th><th>说明</th></tr>
+<tr><td>紫水晶块</td><td>砂岩与石英</td><td>8 个 480 币</td><td>纯装饰：拆不回碎片，系统不收。不卖紫水晶簇 / 芽</td></tr>
+<tr><td>整块涂蜡铜（四种锈色）</td><td>铜饰</td><td>16 个 720 币</td><td>大面积墙面 / 屋顶。/sell、订单、回收站都不收铜锭，拆了只亏；没涂蜡的铜块不卖</td></tr>
+</table></div>
 <h3 id="新上架建材">12-12 新上架</h3>
 <div class="mc-trades"><div class="t-head">建材百货 · 12-12 新上架</div>
 <div class="trade"><div class="t-row"><span class="t-cost"><span class="slot" tabindex="0" data-tip="茶屋币" data-lore="48 币"><img src="images/mc/coin.png" alt="茶屋币" loading="lazy"><b class="ct">48</b></span></span><i class="t-arrow" aria-hidden="true"></i><span class="slot" tabindex="0" data-tip="小花 14 种（庭院与室内 → 花）" data-lore="蒲公英、虞美人、兰花、郁金香 4 色、矢车菊、铃兰、粉红色花簇、野花簇等" data-id="minecraft:poppy"><img src="images/mc/item/poppy.png" alt="小花 14 种（庭院与室内 → 花）" loading="lazy"><b class="ct">16</b></span></div><div class="t-info"><div class="t-name">小花 14 种（庭院与室内 → 花） ×16</div><div class="t-price">48 币</div><div class="t-note">蒲公英、虞美人、兰花、郁金香 4 色、矢车菊、铃兰、粉红色花簇、野花簇等</div></div></div>
