@@ -42,6 +42,7 @@
 <header class="page-head"><img class="px" src="images/art/torii.png" alt=""><div><h1>主城与新手引导</h1><p class="lead">这页讲主城茶屋镇有什么、商店在哪；看完你能自己找到 NPC、商店和资源世界入口。</p></div></header>
 <section class="sec">
 <h2 id="茶屋镇">茶屋镇</h2>
+<aside class="infobox float" aria-label="茶屋镇（主城） 信息框"><div class="ib-title">茶屋镇（主城）</div><div class="ib-img"><span class="slot big" tabindex="0" data-tip="茶屋镇" data-lore="樱花主城"><img src="images/art/torii.png" alt="茶屋镇" loading="lazy"></span></div><dl><dt>回主城</dt><dd><code class="cmd">/spawn</code>（<code class="cmd">/主城</code>）</dd><dt>保护范围</dt><dd>中心约 116 格内，只能在租的地里建</dd><dt>庄园</dt><dd>12 块 31×31（H01–H12），<a href="land.html#环城庄园-/dipi">/dipi</a></dd><dt>商铺</dt><dd>商业大街 8 间，<a href="land.html#商业街商铺-/playershop">/playershop</a></dd><dt>钓鱼</dt><dd><code class="cmd">/spawn fish</code> 东岸栈道</dd><dt>资源世界</dt><dd><code class="cmd">/ziyuan</code> · <code class="cmd">/rtp</code></dd></dl></aside>
 <p>主城在主世界正中间，<code class="cmd">/spawn</code>（<code class="cmd">/主城</code>）回中央广场。</p>
 <ul>
   <li>主城和周围一圈（离中心约 116 格内）受保护，只能在自己租的<strong>庄园</strong>、<strong>商铺</strong>里建东西；这里也打不了架。</li>
@@ -49,6 +50,7 @@
   <li>主世界不刷幻翼，下雨比原版少很多。资源世界、下界、末地照原版。</li>
 </ul>
 <h3 id="各个方向">各个方向</h3>
+<figure class="shot"><img src="images/diagrams/town_map.png" alt="茶屋镇方位示意图：中央广场，北边车站，南边商业大街和 8 间商铺，东西两区，H01–H12 庄园围成一圈，116 格虚线外是自由区" loading="lazy" width="900" height="804"><figcaption>方位示意图（不是游戏截图）：庄园、商铺按插件里的坐标画，建筑没画。北在上面；进服面朝南边的商业大街。</figcaption></figure>
 <div class="table-wrap"><table>
 <tr><th>方向</th><th>有什么</th><th>指令</th></tr>
 <tr><td>中央广场</td><td>钟塔、喷泉；北边是委托板和箱子商店名录</td><td><code class="cmd">/order</code> <code class="cmd">/cshop</code></td></tr>
@@ -78,14 +80,14 @@
 <p><code class="cmd">/npcshop</code>（<code class="cmd">/商铺</code>）打开商业街，所有商店都从这里进：<strong>左键</strong>打开商店，<strong>右键</strong>传送到店门口。</p>
 <div class="table-wrap"><table>
 <tr><th>店铺</th><th>卖什么</th></tr>
-<tr><td>渔具行 <code>tackle</code></td><td>诱饵、钓竿、船、指南针</td></tr>
-<tr><td>花店 <code>florist</code></td><td>树苗、竹子、小麦种子、骨粉、蜂箱、花盆</td></tr>
-<tr><td>锻造补给 <code>blacksmith</code></td><td>煤、铁、金、紫水晶、星露精铁锭、淬火石、铁砧</td></tr>
-<tr><td>烘焙坊 <code>bakery</code></td><td>面包、蛋糕、派、曲奇、蜂蜜、招牌松饼和奶昔</td></tr>
-<tr><td>柚子家具馆 <code>furniture</code></td><td>所有 3D 家具（见<a href="furniture.html">茶屋家具</a>）</td></tr>
-<tr><td>建材百货 <code>building</code></td><td>615 种建材，含海洋（见<a href="economy.html#建材百货">建材百货</a>）</td></tr>
-<tr><td>专精工具铺 <code>tools</code></td><td><a href="tools.html">专精工具</a>和传奇工具</td></tr>
-<tr><td>茶屋杂货铺</td><td><code class="cmd">/shop</code> 神器、礼盒（见<a href="economy.html#杂货铺">杂货铺</a>）</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="渔具行"><img src="images/items/rod_bamboo.png" alt="渔具行" loading="lazy"></span> 渔具行 <code>tackle</code></td><td>诱饵、钓竿、船、指南针</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="花店"><img src="images/items/ui_farm.png" alt="花店" loading="lazy"></span> 花店 <code>florist</code></td><td>树苗、竹子、小麦种子、骨粉、蜂箱、花盆</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="锻造补给"><img src="images/items/star_iron_ingot.png" alt="锻造补给" loading="lazy"></span> 锻造补给 <code>blacksmith</code></td><td>煤、铁、金、紫水晶、星露精铁锭、淬火石、铁砧</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="烘焙坊"><img src="images/items/honey_pancake.png" alt="烘焙坊" loading="lazy"></span> 烘焙坊 <code>bakery</code></td><td>面包、蛋糕、派、曲奇、蜂蜜、招牌松饼和奶昔</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="柚子家具馆"><img src="images/items/ui_shop_furniture.png" alt="柚子家具馆" loading="lazy"></span> 柚子家具馆 <code>furniture</code></td><td>所有 3D 家具（见<a href="furniture.html">茶屋家具</a>）</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="建材百货"><img src="images/items/ui_store_wood.png" alt="建材百货" loading="lazy"></span> 建材百货 <code>building</code></td><td>615 种建材，含海洋（见<a href="economy.html#建材百货">建材百货</a>）</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="专精工具铺"><img src="images/items/hoe_field.png" alt="专精工具铺" loading="lazy"></span> 专精工具铺 <code>tools</code></td><td><a href="tools.html">专精工具</a>和传奇工具</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="茶屋杂货铺"><img src="images/items/ui_shop_gifts.png" alt="茶屋杂货铺" loading="lazy"></span> 茶屋杂货铺</td><td><code class="cmd">/shop</code> 神器、礼盒（见<a href="economy.html#杂货铺">杂货铺</a>）</td></tr>
 </table></div>
 <p>帮工在茶屋职介所（见<a href="helpers.html">领地帮工</a>）。</p>
 <figure class="menu-shot"><a href="images/menus/full/store_directory.png"><img src="images/menus/store_directory.png" alt="商业街（/npcshop）" loading="lazy"></a><figcaption>商业街（/npcshop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
@@ -95,26 +97,26 @@
 <p>点一下 NPC 就打开对应菜单（和输指令一样）。</p>
 <div class="table-wrap"><table>
 <tr><th>NPC</th><th>在哪</th><th>打开</th></tr>
-<tr><td>栗子</td><td>中央广场北</td><td>委托板 <code class="cmd">/order</code></td></tr>
-<tr><td>铃铛</td><td>中央广场北</td><td>箱子商店名录 <code class="cmd">/cshop</code></td></tr>
-<tr><td>星见</td><td>东岸栈道</td><td>今日运势 <code class="cmd">/fortune</code></td></tr>
-<tr><td>团子</td><td>商业大街西</td><td>杂货铺 <code class="cmd">/shop</code></td></tr>
-<tr><td>柚子</td><td>商业大街西</td><td>家具馆</td></tr>
-<tr><td>桃桃</td><td>商业大街东</td><td>花店</td></tr>
-<tr><td>麻薯</td><td>商业大街东</td><td>烘焙坊</td></tr>
-<tr><td>奶糖</td><td>北边萌宠园</td><td>萌宠 <code class="cmd">/pet</code></td></tr>
-<tr><td>仓鼠</td><td>北边车站</td><td>一键出货 <code class="cmd">/sell</code></td></tr>
-<tr><td>可可</td><td>西大道茶屋</td><td>茶屋灶台 <code class="cmd">/brew</code></td></tr>
-<tr><td>墨白</td><td>西大道工地</td><td>主城奇观 <code class="cmd">/wonder</code></td></tr>
-<tr><td>巴尔</td><td>西南工匠区</td><td>锻造坊 <code class="cmd">/forge</code></td></tr>
-<tr><td>琥珀</td><td>西南工匠区</td><td>饰品 <code class="cmd">/accessory</code></td></tr>
-<tr><td>小锤</td><td>西南工匠区</td><td>锻造补给</td></tr>
-<tr><td>锦鲤仙子</td><td>西南温泉旁</td><td>许愿池 <code class="cmd">/pool</code></td></tr>
-<tr><td>苍岚</td><td>西南冒险公会</td><td>冒险公会 <code class="cmd">/adventure</code></td></tr>
-<tr><td>祝尼魔使者</td><td>东南水边</td><td>社区献祭 <code class="cmd">/bundle</code></td></tr>
-<tr><td>青禾</td><td>东南水边</td><td>生活专精 <code class="cmd">/job</code></td></tr>
-<tr><td>紫苏</td><td>东岸栈道</td><td>晶洞 <code class="cmd">/geode</code></td></tr>
-<tr><td>姜太公</td><td>东岸栈道</td><td>渔具行</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="委托板"><img src="images/items/ui_menu_board.png" alt="委托板" loading="lazy"></span> 栗子</td><td>中央广场北</td><td>委托板 <code class="cmd">/order</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="箱子商店名录"><img src="images/items/ui_market_map.png" alt="箱子商店名录" loading="lazy"></span> 铃铛</td><td>中央广场北</td><td>箱子商店名录 <code class="cmd">/cshop</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="今日运势"><img src="images/art/fortune.png" alt="今日运势" loading="lazy"></span> 星见</td><td>东岸栈道</td><td>今日运势 <code class="cmd">/fortune</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="杂货铺"><img src="images/items/ui_shop_gifts.png" alt="杂货铺" loading="lazy"></span> 团子</td><td>商业大街西</td><td>杂货铺 <code class="cmd">/shop</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="家具馆"><img src="images/items/ui_shop_furniture.png" alt="家具馆" loading="lazy"></span> 柚子</td><td>商业大街西</td><td>家具馆</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="花店"><img src="images/items/ui_farm.png" alt="花店" loading="lazy"></span> 桃桃</td><td>商业大街东</td><td>花店</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="烘焙坊"><img src="images/items/honey_pancake.png" alt="烘焙坊" loading="lazy"></span> 麻薯</td><td>商业大街东</td><td>烘焙坊</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="萌宠"><img src="images/items/ui_pet_paw.png" alt="萌宠" loading="lazy"></span> 奶糖</td><td>北边萌宠园</td><td>萌宠 <code class="cmd">/pet</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="一键出货"><img src="images/items/ui_shipping_bin.png" alt="一键出货" loading="lazy"></span> 仓鼠</td><td>北边车站</td><td>一键出货 <code class="cmd">/sell</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="茶屋灶台"><img src="images/items/brew_station.png" alt="茶屋灶台" loading="lazy"></span> 可可</td><td>西大道茶屋</td><td>茶屋灶台 <code class="cmd">/brew</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="主城奇观"><img src="images/items/ui_town_hall.png" alt="主城奇观" loading="lazy"></span> 墨白</td><td>西大道工地</td><td>主城奇观 <code class="cmd">/wonder</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="锻造坊"><img src="images/items/star_iron_ingot.png" alt="锻造坊" loading="lazy"></span> 巴尔</td><td>西南工匠区</td><td>锻造坊 <code class="cmd">/forge</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="饰品"><img src="images/items/koi_clover_charm.png" alt="饰品" loading="lazy"></span> 琥珀</td><td>西南工匠区</td><td>饰品 <code class="cmd">/accessory</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="锻造补给"><img src="images/items/ui_repair.png" alt="锻造补给" loading="lazy"></span> 小锤</td><td>西南工匠区</td><td>锻造补给</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="许愿池"><img src="images/items/ui_koi_pool.png" alt="许愿池" loading="lazy"></span> 锦鲤仙子</td><td>西南温泉旁</td><td>许愿池 <code class="cmd">/pool</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="冒险公会"><img src="images/items/ui_guild_sword.png" alt="冒险公会" loading="lazy"></span> 苍岚</td><td>西南冒险公会</td><td>冒险公会 <code class="cmd">/adventure</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="社区献祭"><img src="images/items/ui_bundle2.png" alt="社区献祭" loading="lazy"></span> 祝尼魔使者</td><td>东南水边</td><td>社区献祭 <code class="cmd">/bundle</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="生活专精"><img src="images/items/ui_helper_job.png" alt="生活专精" loading="lazy"></span> 青禾</td><td>东南水边</td><td>生活专精 <code class="cmd">/job</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="晶洞"><img src="images/items/geode_amethyst.png" alt="晶洞" loading="lazy"></span> 紫苏</td><td>东岸栈道</td><td>晶洞 <code class="cmd">/geode</code></td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="渔具行"><img src="images/items/lure_river.png" alt="渔具行" loading="lazy"></span> 姜太公</td><td>东岸栈道</td><td>渔具行</td></tr>
 </table></div>
 <p>（北 = 出生点身后，南 = 正前方的商业大街。）</p>
 </section>
@@ -124,7 +126,7 @@
 <div class="table-wrap"><table>
 <tr><th>入口</th><th>说明</th></tr>
 <tr><td>资源世界</td><td>和主世界一样的地形，随便挖</td></tr>
-<tr><td>随机野外 <code class="cmd">/rtp</code></td><td>传到资源世界随机安全点，冷却 15 秒。<strong>优先挑还没人来过的地方</strong>（越传越往外，最远约 6000 格），不再老落在别人挖过的坑边；附近都被走遍了会提示「这一圈都有人来过了」，照旧随机落点。不会落在水里、树顶、别人的领地里</td></tr>
+<tr><td><span class="slot" tabindex="0" data-tip="随机野外"><img src="images/items/ui_rtp_compass.png" alt="随机野外" loading="lazy"></span> 随机野外 <code class="cmd">/rtp</code></td><td>传到资源世界随机安全点，冷却 15 秒。<strong>优先挑还没人来过的地方</strong>（越传越往外，最远约 6000 格），不再老落在别人挖过的坑边；附近都被走遍了会提示「这一圈都有人来过了」，照旧随机落点。不会落在水里、树顶、别人的领地里</td></tr>
 <tr><td>下界 / 末地</td><td>下界合金、末影龙、鞘翅</td></tr>
 <tr><td>刷怪场</td><td>见<a href="arena.html">茶屋刷怪场</a></td></tr>
 </table></div>
