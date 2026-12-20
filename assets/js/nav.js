@@ -35,6 +35,7 @@ window.SHUMC_NAV = [
   {"href": "explore.html", "title": "资源世界探险", "icon": "images/art/map.png", "desc": "结构箱子、原版怪多掉", "group": "冒险与战斗"},
   {"href": "pvp.html", "title": "PVP 与安全区", "icon": "images/items/galaxy_sword.png", "desc": "哪里能打、安全区、新手保护", "group": "冒险与战斗"},
   {"href": "seasons.html", "title": "四季与庆典", "icon": "images/art/wreath.png", "desc": "换季、庆典、疯狂星期四、连锁挖矿", "group": "活动与小游戏"},
+  {"href": "xmas.html", "title": "暖冬铃铛节", "icon": "images/items/xmas/xmas_icon_bell.png", "desc": "12-24 – 01-03：铃铛、日历、委托、大雪松、兑换铺、驯鹿、派对", "group": "活动与小游戏"},
   {"href": "games.html", "title": "茶屋游园会", "icon": "images/items/ui_game_prophunt.png", "desc": "躲猫猫、碎茶盘、跑酷、幸运之柱，自己开局", "group": "活动与小游戏"},
   {"href": "tabletop.html", "title": "茶屋桌游", "icon": "images/items/wolf/wolf.png", "desc": "骗子酒馆、爆竹轮盘、斗地主、UNO、狼人杀圆桌", "group": "活动与小游戏"},
   {"href": "toys.html", "title": "野外玩具与乐器", "icon": "images/items/ins_guitar.png", "desc": "咸鱼大棒、竹蜻蜓、星钩爪、乐器", "group": "活动与小游戏"},
