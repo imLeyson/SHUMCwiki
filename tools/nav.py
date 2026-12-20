@@ -62,6 +62,7 @@ PAGES = [
     ("explore.html", "资源世界探险", "images/art/map.png", "结构箱子、原版怪多掉", "冒险与战斗"),
     ("pvp.html", "PVP 与安全区", "images/items/galaxy_sword.png", "哪里能打、安全区、新手保护", "冒险与战斗"),
     ("seasons.html", "四季与庆典", "images/art/wreath.png", "换季、庆典、疯狂星期四、连锁挖矿", "活动与小游戏"),
+    ("xmas.html", "暖冬铃铛节", "images/items/xmas/xmas_icon_bell.png", "12-24 – 01-03：铃铛、日历、委托、大雪松、兑换铺、驯鹿、派对", "活动与小游戏"),
     ("games.html", "茶屋游园会", "images/items/ui_game_prophunt.png", "躲猫猫、碎茶盘、跑酷、幸运之柱，自己开局", "活动与小游戏"),
     ("tabletop.html", "茶屋桌游", "images/items/wolf/wolf.png", "骗子酒馆、爆竹轮盘、斗地主、UNO、狼人杀圆桌", "活动与小游戏"),
     ("toys.html", "野外玩具与乐器", "images/items/ins_guitar.png", "咸鱼大棒、竹蜻蜓、星钩爪、乐器", "活动与小游戏"),
