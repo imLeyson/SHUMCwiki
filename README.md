@@ -146,7 +146,7 @@ python3 -m http.server 8000
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v33），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v34），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 
@@ -186,3 +186,4 @@ python3 -m http.server 8000
 - **2026-12-20 百科整理**（站长「你按照合理的来，把百科全书梳理一下」）：新页 xmas.html（暖冬铃铛节整页，日期按线上 config：config 里没写 xmas.start/end，用代码缺省 12-24 → 01-03、兑换到 01-10、预热 12-20）；seasons.html 驯鹿段并进 xmas.html；补上线内容：商街税起征线（线上 free-max 19）、问卷 A 组（磁吸吸晶洞、盲盒连开 10、紫水晶块、整块涂蜡铜、出货提示一天一次）、右键木桶 / 营火不再开灶台、出货价第二版（market / farming / recipes / crafts / economy 的平衡倍率改成 v2）；新菜单示意 images/menus/pet_care.png（两个可见性开关）、images/xmas/menu_home.png；指令速查补 /xmas、/fuli、/trash；FAQ 补商街税、暖冬、隐藏宠物；搜索缓存 v32。
 - **2026-12-20 同步 rel-1149**（站长「更新一下百科全书」「重点是图文的形式去展示，像 mcwiki 的感觉」；数值依据 SHUMC b87543ef：CozyLife 1.9.149 / CozySpawn 1.1.17 / 材质包 1.9.146 / Dream Displays 1.10.12 config）：私房菜页去掉「即将上线」改为已上线（家具页、指令页、导航同步）；新页 `newbie.html` 新人任务 · 十件小事（三章十件、14 份礼物逐项对 config `newbie-guide.quest.rewards`、学徒毕业 5 件、补领 100 币、/yindao 与一键野外 1500–6000 / 150 格 / 首次免费后 100 币 / 5 分钟 / 每天 3 次）；新页 `cinema.html` 放映屏（每人 2 块、只放支持的平台、广播和自定义链接只有 OP、Local / Synced、指令）；社交页萌宠加 3D 模型画廊（9 只 + 5 种鹦鹉毛色 + 6 只幼年 + 3 个坐姿）和两个可见性开关；四季页加暖冬铃铛节「走失的驯鹿」（只写玩法，不写谜底）；首页最近更新、本次更新卡片、前 10 分钟；页脚版本号；sitemap；搜索索引 v31。
 - **2026-12-20 下午 五页图文化**（站长「可以」）：route / town / land / economy / fishing 改成 MC 百科式图文——信息框、物品格、交易卡、7 张自绘示意图（images/diagrams/），文字一条不少；顺手按代码 / 线上 config 改数：钓鱼大赛奖励（成长路线写的前三 200 / 120 / 80 → CozyFish 前 5 名 1,000 / 600 / 400 / 200 / 200 + 参与奖 150）、晶洞币 15–140 → 17–154（GeodeManager ×1.10）、转职卡每周 1 张 → 不限购（线上 job-change-card.weekly-limit: 0；jobs 页同步）、鱼 / 昆虫卖价改按出货价第二版、homestyle / recipes 卷心菜 6–12 → 9–18（PriceTableV2 ×1.5）与做菜料保底价、家常作物行情 0.7–1.3 → 0.6–1.45；搜索缓存 v33。
+- **2026-12-20 傍晚 卖价按出货价第二版**（站长同意；数值依据 SHUMC b87543ef：`econ/PriceTableV2` + `MarketManager.computeBalance` 保底，对照 `docs/prices-before-after-v2.txt`，线上 CozyLife 1.9.149 config 无 `market.price-mult` 覆盖、`price-balance.rules` 用缺省 v2）：farming 12 种特色作物 / 原版作物 / 牧场加工品、recipes 灶台 34 道 / 家常菜 36 道 / 老 17 道 / 宴席一份 / 做菜料、crafts 茶饮、homestyle 做菜料与「家常菜是赚钱菜」，全部写成出货底价（星级 / 体型、行情前；作物写普通 ~ 珍品并附行情 0.6–1.45 后的范围，工坊行情 0.7–1.35）；建材百货 town「615 种」/ economy「600 多种」统一成线上开服日志的 687 种商品；cinema 加「屏幕是红色进度条？」FFmpeg 排查、mod 1.10.12 或更新

@@ -41,7 +41,7 @@
 <main class="content">
 <header class="page-head"><img class="px" src="images/items/ui_pd_preview.png" alt=""><div><h1>放映屏 · 一起看</h1><p class="lead">自己砌一块屏幕，放 B 站等网站的视频，和朋友一起看。这一页讲要装什么 mod、怎么做屏幕、怎么让大家看到同一个画面。</p></div></header>
 <section class="sec sec-top">
-<aside class="infobox float" aria-label="放映屏 信息框"><div class="ib-title">放映屏 · 一起看</div><div class="ib-img"><img class="ib-hero-img" src="images/cinema/hero.png" alt="示意图：一面大屏幕在放片，四个小人坐在下面看" width="672" height="360"></div><dl><dt>是什么</dt><dd>用黑色混凝土砌屏幕，在游戏里放视频，大家一起看</dd><dt>谁能建</dt><dd>所有玩家，每人最多 <strong>2 块</strong></dd><dt>能放</dt><dd>B 站、YouTube、Twitch、Kick、Vimeo 的链接</dd><dt>要装</dt><dd>客户端 mod <strong>Dream Displays</strong>（26.3 · Fabric / NeoForge）</dd><dt>大小</dt><dd>1×1 到 32 宽 × 24 高</dd><dt>指令</dt><dd><code class="cmd">/display</code></dd><dt>上线</dt><dd>12-20（Dream Displays 1.10.12）</dd></dl></aside>
+<aside class="infobox float" aria-label="放映屏 信息框"><div class="ib-title">放映屏 · 一起看</div><div class="ib-img"><img class="ib-hero-img" src="images/cinema/hero.png" alt="示意图：一面大屏幕在放片，四个小人坐在下面看" width="672" height="360"></div><dl><dt>是什么</dt><dd>用黑色混凝土砌屏幕，在游戏里放视频，大家一起看</dd><dt>谁能建</dt><dd>所有玩家，每人最多 <strong>2 块</strong></dd><dt>能放</dt><dd>B 站、YouTube、Twitch、Kick、Vimeo 的链接</dd><dt>要装</dt><dd>客户端 mod <strong>Dream Displays</strong> 1.10.12 或更新（26.3 · Fabric / NeoForge）</dd><dt>大小</dt><dd>1×1 到 32 宽 × 24 高</dd><dt>指令</dt><dd><code class="cmd">/display</code></dd><dt>上线</dt><dd>12-20（Dream Displays 1.10.12）</dd></dl></aside>
 <p>在家里、小镇广场砌一面<strong>黑色混凝土墙</strong>，把它变成一块屏幕，贴上 B 站等视频链接，和朋友坐在一起看。</p>
 <p>视频是<strong>每个人自己的电脑</strong>去视频网站拉的，服务器只同步「放到哪了」，所以不卡服。也因为这样，<strong>想看到画面，自己得装 Dream Displays 这个 mod</strong>，没装的人只看到一面黑墙。</p>
 <div class="callout tip"><img class="px" src="images/items/ui_pd_help.png" alt=""><div><p class="c-title">最常见的两个问题</p><p>别人看不到你放的片？把屏幕菜单里的播放模式从 <strong>Local</strong> 改成 <strong>Synced</strong>。<br>有声音没画面？先<strong>关掉光影</strong>，再试试更新显卡驱动。</p></div></div>
@@ -50,14 +50,15 @@
 <section class="sec">
 <h2 id="装-mod"><img class="px" src="images/items/ui_pd_preview.png" alt=""> 先装 mod</h2>
 <figure class="shot"><img src="images/cinema/install.png" alt="示意图：启动器选 26.3，装 Fabric 或 NeoForge，把 mod 放进 mods 文件夹，进服" loading="lazy" width="672" height="336"><figcaption>示意图。</figcaption></figure>
-<div class="table-wrap"><table><tr><th>你的启动器</th><th>要放进 mods 文件夹的</th></tr>
+<div class="table-wrap"><table><tr><th>你的启动器</th><th>要放进 mods 文件夹的（1.10.12 或更新）</th></tr>
 <tr><td>Fabric（推荐，和<a href="voice.html">游戏内语音</a>同一套）</td><td><code>dreamdisplays-fabric-26.3-1.10.12.jar</code> + Fabric API</td></tr>
 <tr><td>NeoForge</td><td><code>dreamdisplays-neoforge-26.3-1.10.12.jar</code></td></tr>
 </table></div>
-<p>去 Modrinth（modrinth.com/plugin/dreamdisplays）选 26.3 下载，别用来路不明的网盘。用 PCL2 / HMCL 的话，装 Fabric 时勾上 Fabric API，再在 mod 下载里搜「Dream Displays」。</p>
+<p>去 Modrinth（modrinth.com/plugin/dreamdisplays）选 26.3、<strong>1.10.12 或更新</strong>的版本下载（1.10.13 也行），别用来路不明的网盘；换新版时把 mods 里旧的 <code>dreamdisplays-*.jar</code> 删掉。用 PCL2 / HMCL 的话，装 Fabric 时勾上 Fabric API，再在 mod 下载里搜「Dream Displays」。</p>
 <ul class="qa">
 <li><strong>不装行不行？</strong> 能照常进服、照常玩，只是屏幕在你眼里就是黑色混凝土。</li>
 <li><strong>手机 / 基岩版呢？</strong> 看不了，这个 mod 只有电脑上的 Java 版。</li>
+<li><strong>第一次放片要等一会儿？</strong> 第一次播放时 mod 会自己下载 FFmpeg（约 200 MB），下完才出画面，以后不用再下。下不动、屏幕变红看<a href="#常见问题">屏幕是红色进度条？</a></li>
 <li><strong>YouTube、Twitch 打不开？</strong> 视频是你自己的网络去拉的，你的网络打不开那个网站，屏幕上也放不出来。B 站一般没问题。</li>
 </ul>
 </section>
@@ -110,6 +111,19 @@
 <tr><td><code class="cmd">/display off</code> · <code class="cmd">on</code></td><td>自己先不显示所有屏幕 / 恢复显示</td></tr>
 <tr><td><code class="cmd">/display help</code></td><td>全部指令</td></tr>
 </table></div>
+</section>
+
+<section class="sec">
+<h2 id="常见问题">常见问题</h2>
+<ul class="qa">
+<li><strong>屏幕是红色进度条？</strong> <strong>红色 = 播放出错</strong>（蓝色来回扫 = 还在加载，等一会儿就好）。最常见的原因：第一次放片时 mod 要下载 FFmpeg（约 195 MB，GitHub 上 BtbN/FFmpeg-Builds 发布页的 <code>ffmpeg-n9.1-latest-win64-gpl-9.1.zip</code>），国内网络经常下不下来。按顺序试：
+<ol>
+<li><strong>先更新 mod</strong>：换成 <strong>1.10.12 或更新</strong>（1.10.13 也行），并把 mods 文件夹里旧的 <code>dreamdisplays-*.jar</code> 删掉。1.10.9 有个问题会直接导致红条。</li>
+<li><strong>开加速器 / 代理下一次</strong>：用<strong>全局</strong>或 <strong>TUN</strong> 模式，进游戏放一个 B 站视频，等它把 FFmpeg 下完。下好一次就不用再下。</li>
+<li><strong>或者手动放</strong>：从上面那个 zip 里取出 <code>bin\ffmpeg.exe</code>，放到 <code>放 mods 的那个游戏文件夹\dreamdisplays\ffmpeg\windows-x64-9.1\ffmpeg.exe</code>（PCL2 / HMCL 开了版本隔离的话，游戏文件夹是 <code>.minecraft\versions\&lt;版本名&gt;\</code>），然后重启游戏。电脑上本来就装了 FFmpeg、并且加进了 PATH 的也行。</li>
+<li><strong>还是红</strong>：对着屏幕 <strong>Shift + 右键</strong>看错误类型。YouTube / Twitch 报网络错误或超时 = 你的网络打不开这个网站，换 B 站的视频；Windows「智能应用控制」拦了 <code>ffmpeg.exe</code> 的话，在 Windows 安全中心里放行它。</li>
+</ol></li>
+</ul>
 </section>
 
 <section class="sec">
