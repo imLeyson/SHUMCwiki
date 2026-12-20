@@ -28,12 +28,13 @@ GROUPS = [
 
 PAGES = [
     ("index.html", "首页 · 快速上手", "images/art/teahouse.png", "前 10 分钟做什么、最近更新", "新手入门"),
+    ("newbie.html", "新人任务 · 十件小事", "images/items/apprentice_journal.png", "学徒手帐三章十件、吃的礼物、学徒毕业、一键去野外", "新手入门"),
     ("route.html", "新手成长路线", "images/art/signpost.png", "第一天、第一周做什么，每日每周清单", "新手入门"),
     ("town.html", "主城与新手引导", "images/art/torii.png", "茶屋镇、商业街、NPC、资源世界", "新手入门"),
     ("signin.html", "每月签到日历", "images/items/signin_day_done.png", "累计签到大礼、连签、补签卡", "新手入门"),
     ("farming.html", "农耕与牧场", "images/art/harvest.png", "17 种作物、温室、肥料、牧场", "日常玩法"),
     ("homestyle.html", "农耕扩容 · 家常菜", "images/items/home_onion_diced.png", "做菜料、砧板菜刀、稻草帆布堆肥、36 道家常菜", "日常玩法"),
-    ("sifang.html", "私房菜 · 私房饮", "images/items/pd_stove_icon.png", "即将上线：自己配菜酿酒、起名换样子、配方卡、私房小馆", "日常玩法"),
+    ("sifang.html", "私房菜 · 私房饮", "images/items/pd_stove_icon.png", "自己配菜酿酒、起名换样子、配方卡、私房小馆", "日常玩法"),
     ("fishing.html", "钓鱼、图鉴与捕虫", "images/art/creel.png", "75 种鱼、十大钓区、诱饵、昆虫", "日常玩法"),
     ("crafts.html", "工坊 · 料理 · 锻造", "images/art/kettle.png", "酿造台做菜酿酒、宴席、锻造升星、符文", "日常玩法"),
     ("recipes.html", "配方与道具图鉴", "images/art/journal.png", "工作台合成格、灶台菜单、家常菜、小吃、宴席、神器", "日常玩法"),
@@ -52,6 +53,7 @@ PAGES = [
     ("social.html", "社交 · 萌宠 · 许愿池", "images/art/mice.png", "搭子、红包、聊天、头颅、地图画、萌宠", "家园与社交"),
     ("bond.html", "结茶缘", "images/items/ui_bond_home.png", "求缘、定婚期、喜宴、随份子、礼簿", "家园与社交"),
     ("voice.html", "游戏内语音", "images/art/cheers.png", "附近语音、小队频道、mod 安装", "家园与社交"),
+    ("cinema.html", "放映屏 · 一起看", "images/items/ui_pd_preview.png", "自己做屏幕放 B 站视频，大家同步看", "家园与社交"),
     ("abyss.html", "星渊秘境 1–30 层", "images/art/abyss_well.png", "怎么进、怎么打、第一章 6 区、军械、兑换所", "星渊秘境"),
     ("abyss2.html", "星渊第二章 31–60 层", "images/items/ui_abyss_chapter.png", "四季 6 区怪物与首领、渊阶、渊器、刻印", "星渊秘境"),
     ("models.html", "模型展示", "images/art/crate.png", "家具与星渊 60 层怪物、首领的 3D 模型", "星渊秘境"),

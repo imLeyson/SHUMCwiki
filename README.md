@@ -8,6 +8,7 @@ SHUMC鼠鼠茶屋 Minecraft 服务器的中文新手百科。纯静态网站（H
 
 ```
 index.html          首页 · 前 10 分钟快速上手
+newbie.html         新人任务 · 十件小事：学徒手帐三章十件、14 份吃的礼物、学徒毕业（任意 5 件）、补领学徒装备、/yindao 新人引导卡与一键去野外
 route.html          新手成长路线：第一天 / 第一周 / 之后、每日每周清单、前期赚钱
 signin.html         每月签到日历：每天签到、累计 3 / 7 / 14 / 21 / 28 天大礼、满签主题、连签、补签与补签卡
 town.html           主城与新手引导
@@ -17,14 +18,14 @@ market.html         茶屋行情 /hangqing：每天 0 点调价（60%–145%，�
 jobs.html           职业专精与天赋
 farming.html        农耕与牧场
 homestyle.html      农耕扩容 · 家常菜：4 种做菜料（洋葱 / 番茄搭架 / 水田稻谷 / 卷心菜）、料理台砧板与五档菜刀、13 种切法、稻草 / 麻绳 / 帆布 / 有机堆肥 / 面团、平底煎锅、沃土与蘑菇菌落、安逸、家常菜与家常宴席总览
-sifang.html         私房菜 · 私房饮（即将上线）：15 件私房厨具与价格解锁、做菜页每格、火候小游戏（蓝 / 黄橙 / 亮绿 / 暗红）、原料大类 / 味型 / 做法 / 点缀、吃了才知道与尝过笔记、吃腻吃撑辣哭相克黑暗料理、毒与解药、变大变小、酿酒蒸馏陈酿与醉意、摆盘投喂、配方本、定制页（起名 / 介绍 / 外观）、配方卡、私房小馆与菜单牌、/sifang 指令
+sifang.html         私房菜 · 私房饮（12-20 上线）：15 件私房厨具与价格解锁、做菜页每格、火候小游戏（蓝 / 黄橙 / 亮绿 / 暗红）、原料大类 / 味型 / 做法 / 点缀、吃了才知道与尝过笔记、吃腻吃撑辣哭相克黑暗料理、毒与解药、变大变小、酿酒蒸馏陈酿与醉意、摆盘投喂、配方本、定制页（起名 / 介绍 / 外观）、配方卡、私房小馆与菜单牌、/sifang 指令
 fishing.html        钓鱼、图鉴与捕虫
 tools.html          专精工具：鱼竿、捕虫网、锄头、牧场与工坊器具、矿灯、熟练度、传奇工具
-seasons.html        四季与庆典 · 休闲手感 · 连锁挖矿与连锁砍树
+seasons.html        四季与庆典 · 暖冬铃铛节走失的驯鹿（玩法，不写谜底）· 休闲手感 · 连锁挖矿与连锁砍树
 crafts.html         工坊 · 料理 · 锻造 · 饰品与饰品升星（每件 星0–星3 数值）
 recipes.html        配方与道具图鉴（工作台合成格：麻绳 / 帆布 / 有机堆肥 / 面团 / 菜刀 / 煎锅；家常材料与砧板切法；灶台菜单与 36 道家常菜；工坊 17 配方、随身小吃 7 道、宴席与家常宴席、特产香料、合金、神器、家具速查）
 adventure.html      冒险公会
-social.html         社交 · 红包与聊天小功能 · 萌宠（含宠物照料、坐坐垫与亲密度）· 许愿池
+social.html         社交 · 红包与聊天小功能 · 萌宠（含 12-20 起的 3D 整体模型、幼年 / 鹦鹉毛色、宠物照料、坐坐垫与亲密度）· 许愿池
 games.html          茶屋游园会：小游戏（家具躲猫猫 / 碎茶盘 / 樱花跑酷 / 幸运之柱（45 样 4 档发放、真伤害、云下平台、随机事件、缩圈））、玩家自己开局 /youxi host、奖励与奖杯、背包安全、指令
 tabletop.html       茶屋桌游：鼠鼠骗子酒馆（规则、六杯茶、夜场、押币、第一人称）、鼠鼠爆竹轮盘（真炮 / 哑炮、5 种道具、炮仗鼠老板与连胜称号、玩家间押币）、斗地主 / UNO（押茶屋币档位、每日 ±10 万、旁观看手牌）、狼人杀圆桌（默认板子、屠边 / 屠城、房主改板子、语音隔离）
 member.html         茶屋会员：茶友 / 掌柜两档、身形、开通方式、到期规则
@@ -42,6 +43,7 @@ helpers.html        领地帮工：四种工作、契约与日薪、熟练度、
 items.html          衣橱与新道具：试衣间衣橱（帽饰 / 套装 / 背饰 / 特效 / 武器皮肤 / 护甲 / 收藏 7 页；特效页含星渊首领拖尾与会员尾迹、拖尾一次一条；界面三档大小）、搭配方案、方块帽、登山大背包与挂失补领、星渊新装备与补给、生活工具、宠物项圈与零食、社交道具
 gacha.html          茶屋扭蛋机：怎么开、茶签来源（签到绑定茶签 / 茶屋币 / 盲盒 / 福签）、概率与保底、碎片商店、44 件奖品（16 帽饰 / 10 背饰 / 18 玩偶，玩偶模型渲染图）
 toys.html           野外玩具与乐器：咸鱼大棒 / 平底锅 / 竹蜻蜓 / 纸飞机 / 星钩爪 / 加油鞭，木吉他 / 小竖琴（怎么买、怎么弹），能用的地方
+cinema.html         放映屏 · 一起看（Dream Displays）：装 mod、黑色混凝土 + 钻石斧建屏、/display create、贴链接、Local / Synced、定时开播、每人 2 块
 furniture.html      茶屋家具 · 柚子家具馆：分类与价格、摆放规则、家具联动玩法、免费拿家具
 models.html         模型展示：家具与星渊怪物 / 首领的 3D 模型渲染图画廊
 commands.html       常用指令速查（只收玩家指令）
@@ -57,7 +59,9 @@ assets/js/site.js   侧边栏、页内目录、上一页/下一页、页底导�
 images/brand/       pack.png（站点 logo 与 favicon）、og-card.png（分享链接时的预览图 1200×630）
 images/art/         材质包 resource-pack/menu-art/ 里的菜单插画（侧边栏和卡片图标）
 images/items/       材质包 assets/shumc/textures/item/ 里的物品、鱼、作物、昆虫贴图（32×32）
-images/models/      3D 模型渲染图（furniture/ 家具（含扭蛋机）、plush/ 扭蛋玩偶、monsters/ 星渊怪物，取自材质包 furniture_preview 与 monsters/preview 的 3/4 视角，webp 透明底）
+images/models/      3D 模型渲染图（furniture/ 家具（含扭蛋机）、plush/ 扭蛋玩偶、monsters/ 星渊怪物，取自材质包 furniture_preview 与 monsters/preview 的 3/4 视角，webp 透明底；pets/ 19 个萌宠 BetterModel 模型、xmas/ 走失的驯鹿）
+images/newbie/      新人任务：学徒手帐 / 补领子页菜单渲染（SHUMC docs/previews/newbie-chain/render.py，用材质包底图和图标）、/yindao wild 落点示意图
+images/cinema/      放映屏示意图（自绘：砌墙、选角、聊天栏、菜单、播放模式、装 mod；不是游戏截图）
 images/menus/       游戏菜单渲染图（只保留箱子部分，网页内嵌用）
 images/menus/full/  同一菜单的完整渲染图（带每个按钮的悬停说明，点图时在灯箱里打开）
 images/mc/          界面小图：星级 / 星尘 / 皇冠 / 爱心 / 钱包、合成箭头、交易箭头、火焰、木板底纹；item/ 原版物品贴图、block/ 原版方块等轴图（Minecraft 26.3 客户端贴图，tools/mc_icons.py 生成）
@@ -139,7 +143,7 @@ python3 -m http.server 8000
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v29），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v31），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 
@@ -150,6 +154,9 @@ python3 -m http.server 8000
 - **物品 / 鱼 / 作物 / 昆虫贴图**：复制自 SHUMC 仓库 `resource-pack/assets/shumc/textures/item/`，文件名和 `shumc:` 模型 id 一致（例如 `fish_koi.png`）。要加新图标，从那里复制到 `images/items/` 即可。
 - **衣橱背饰模型图**：`images/models/wardrobe/wings_*.webp` 裁自 SHUMC 仓库 `插件指令与玩法文档/img/wardrobe/wings_preview.png`（`resource-pack/wardrobe_v5/preview_wings.py` 的模型渲染）。
 - **菜单插画**：复制自 `resource-pack/menu-art/`。
+- **萌宠模型图**：`images/models/pets/*.webp` 裁自 SHUMC 仓库 `docs/previews/pet-models/overview.png`（`resource-pack/pets/render_pets.py` 的模型渲染，3/4 视角戴项圈 + 坐下），抠掉底色。
+- **驯鹿模型图**：`images/models/xmas/lost_deer.webp` 裁自 `docs/xmas-2026/preview/v10/v10_xmas_lost_deer.png`。
+- **放映屏示意图**：`images/cinema/*.png` 是自己画的示意（脚本思路：224 宽小画布 + zpix 像素字，×3 放大），没有用原版贴图，也不是游戏截图；Dream Displays 的菜单是 mod 自带界面，图里只画了大概布局。
 - **星渊怪物模型图**：`images/models/monsters/*.webp` 取自 SHUMC 仓库 `resource-pack/monsters/preview/<id>_combat.gif` 的第一帧（待机姿势），抠掉背景和地面阴影后裁边（2026-12-12 按当前 60 层模型全部重做，73 个）。
 - **菜单底图预览**：`images/menus/tg_*.png` 复制自 SHUMC 仓库 `resource-pack/towns_guilds_preview/`（小镇 / 公会 / 公开地点 / 主菜单新布局的底图 4 倍预览，图里的名字只是示例，没有悬停说明）。
 - **菜单渲染图**：用 SHUMC 仓库的 `plugin-src/tools/menu-preview`（本地 Paper 26.3 测试服 + 4 个插件 + MenuHarness 导出 `/tmp/menus.json`，再用 `render_menus.py` 画成 PNG）生成。渲染时的测试玩家是虚拟存档，所以图里的余额、等级、进度只是示例。插件菜单改版后，重新跑一遍工具，把对应 PNG 覆盖到 `images/menus/full/`；`images/menus/` 里的是裁掉右侧说明栏和下方空背包后的版本（宽 672 像素）。
@@ -173,3 +180,4 @@ python3 -m http.server 8000
 - **2026-12-13 MC 百科风改版**（分支 `restyle-mcwiki`，站长 12-13 19:42「不要有 emoji，更贴合 mcwiki 的感觉，合成表、兑换内容、图片做好看」）：全站去 emoji（3,551 → 0）；新样式（木板底、茶屋菜单纸色面板、像素标题字、表格 wikitable 式）；6 个工作台合成格改成 MC 3×3 物品格；灶台菜 / 家常菜 / 宴席 / 工坊 / 军械 / 渊器 / 刻印 161 个原料格换成物品格；星辉兑换所（两章）和特产兑换改成村民交易式；配方图鉴 7 个信息框；物品格紫边悬停提示（带游戏内说明）；页底导航框；预生成搜索索引（搜物品名带图）；18 处「实机截图待补」占位 + 拍摄清单。审查见 `docs/audit-2026-12-13.md`。
 - **2026-12-13 夜 二次打磨**（分支 `polish-2`，站长 12-13 20:40「你自由发挥，按照合理的来」）：撤掉 18 个「实机截图待补」占位（5 处换成模型渲染 / 菜单示意，13 处去掉，`tools/shot_todo.py --fill` 仍可插真图）；剩下 12 张商店 / 商人表约 110 行改成村民交易式并逐行对代码（`tools/shops_p2.py`）；25 个 MC 百科式信息框（`tools/infobox_p3.py`：特色作物、洒水器、做菜料、钓区与昆虫、传奇工具、玩法家具、星渊第二章首领、扭蛋机）；去 emoji 后的空格 / 断句约 40 句；电脑上表格首列带物品格时给够宽度；全站链接复核（2,995 个站内链接 / 图片 / 锚点 0 坏，外链只有本站 canonical，全部 200）。
 - **2026-12-17 同步 rel-1141**（站长要求同步百科；数值依据 SHUMC aa0f73a2：CozyLife 1.9.141 / CozyGames 0.2.3 / CozyAbyss 0.12.4）：补 12-14 rel-1132 / rel-1133 与 12-17 rel-1141 已上线的内容——茶屋行情（出货额度 6.5 万→10 万封顶、无结转、波动 60%–145% / ±25%、全服卖压、出货价平衡倍率，经济 / 农耕 / 工坊 / 配方 / 常见问题 / 成长路线同步）、桌游新增鼠鼠爆竹轮盘、狼人杀默认板子与屠边 / 屠城 / 语音隔离、幸运之柱重做 + 第二轮、额度满交小镇 / 公会订单、子领地翻页与 /town plot give、繁荣度奖励 30 天防重复、衣橱特效页（首领拖尾 / 会员尾迹 / 拖尾一次一条 / 界面三档）、主世界不再自然刷怪；页脚版本号、首页最近更新、搜索索引 v28。小镇扶持、暖冬铃铛节开关关着，没写。
+- **2026-12-20 同步 rel-1149**（站长「更新一下百科全书」「重点是图文的形式去展示，像 mcwiki 的感觉」；数值依据 SHUMC b87543ef：CozyLife 1.9.149 / CozySpawn 1.1.17 / 材质包 1.9.146 / Dream Displays 1.10.12 config）：私房菜页去掉「即将上线」改为已上线（家具页、指令页、导航同步）；新页 `newbie.html` 新人任务 · 十件小事（三章十件、14 份礼物逐项对 config `newbie-guide.quest.rewards`、学徒毕业 5 件、补领 100 币、/yindao 与一键野外 1500–6000 / 150 格 / 首次免费后 100 币 / 5 分钟 / 每天 3 次）；新页 `cinema.html` 放映屏（每人 2 块、只放支持的平台、广播和自定义链接只有 OP、Local / Synced、指令）；社交页萌宠加 3D 模型画廊（9 只 + 5 种鹦鹉毛色 + 6 只幼年 + 3 个坐姿）和两个可见性开关；四季页加暖冬铃铛节「走失的驯鹿」（只写玩法，不写谜底）；首页最近更新、本次更新卡片、前 10 分钟；页脚版本号；sitemap；搜索索引 v31。

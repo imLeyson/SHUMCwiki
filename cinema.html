@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>放映屏 · 一起看 · SHUMC鼠鼠茶屋 新手百科</title>
+<meta name="description" content="放映屏 / 一起看电影：装 Dream Displays mod，用黑色混凝土和钻石斧做屏幕，贴 B 站等视频链接，Synced 模式大家同步看，定时开播，每人最多 2 块">
+<link rel="icon" href="images/brand/pack.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- meta:start -->
+<meta name="theme-color" content="#603e31">
+<link rel="apple-touch-icon" href="images/brand/pack.png">
+<link rel="canonical" href="https://imleyson.github.io/SHUMCwiki/cinema.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="放映屏 · 一起看 · SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:description" content="放映屏 / 一起看电影：装 Dream Displays mod，用黑色混凝土和钻石斧做屏幕，贴 B 站等视频链接，Synced 模式大家同步看，定时开播，每人最多 2 块">
+<meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/cinema.html">
+<meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- meta:end -->
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-toggle" type="button" aria-label="打开目录">目录</button>
+  <a class="brand" href="index.html">
+    <img class="logo px" src="images/brand/pack.png" alt="SHUMC">
+    <span class="brand-text"><span class="brand-name">SHUMC鼠鼠茶屋</span><span class="brand-sub">新手百科 · Wiki</span></span>
+  </a>
+  <div class="search-wrap">
+    <img class="search-icon px" src="images/art/journal.png" alt="">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+</header>
+<div class="layout">
+<nav id="sidebar" aria-label="目录"></nav>
+<main class="content">
+<header class="page-head"><img class="px" src="images/items/ui_pd_preview.png" alt=""><div><h1>放映屏 · 一起看</h1><p class="lead">自己砌一块屏幕，放 B 站等网站的视频，和朋友一起看。这一页讲要装什么 mod、怎么做屏幕、怎么让大家看到同一个画面。</p></div></header>
+<section class="sec sec-top">
+<aside class="infobox float" aria-label="放映屏 信息框"><div class="ib-title">放映屏 · 一起看</div><div class="ib-img"><img class="ib-hero-img" src="images/cinema/hero.png" alt="示意图：一面大屏幕在放片，四个小人坐在下面看" width="672" height="360"></div><dl><dt>是什么</dt><dd>用黑色混凝土砌屏幕，在游戏里放视频，大家一起看</dd><dt>谁能建</dt><dd>所有玩家，每人最多 <strong>2 块</strong></dd><dt>能放</dt><dd>B 站、YouTube、Twitch、Kick、Vimeo 的链接</dd><dt>要装</dt><dd>客户端 mod <strong>Dream Displays</strong>（26.3 · Fabric / NeoForge）</dd><dt>大小</dt><dd>1×1 到 32 宽 × 24 高</dd><dt>指令</dt><dd><code class="cmd">/display</code></dd><dt>上线</dt><dd>12-20（Dream Displays 1.10.12）</dd></dl></aside>
+<p>在家里、小镇广场砌一面<strong>黑色混凝土墙</strong>，把它变成一块屏幕，贴上 B 站等视频链接，和朋友坐在一起看。</p>
+<p>视频是<strong>每个人自己的电脑</strong>去视频网站拉的，服务器只同步「放到哪了」，所以不卡服。也因为这样，<strong>想看到画面，自己得装 Dream Displays 这个 mod</strong>，没装的人只看到一面黑墙。</p>
+<div class="callout tip"><img class="px" src="images/items/ui_pd_help.png" alt=""><div><p class="c-title">最常见的两个问题</p><p>别人看不到你放的片？把屏幕菜单里的播放模式从 <strong>Local</strong> 改成 <strong>Synced</strong>。<br>有声音没画面？先<strong>关掉光影</strong>，再试试更新显卡驱动。</p></div></div>
+</section>
+
+<section class="sec">
+<h2 id="装-mod"><img class="px" src="images/items/ui_pd_preview.png" alt=""> 先装 mod</h2>
+<figure class="shot"><img src="images/cinema/install.png" alt="示意图：启动器选 26.3，装 Fabric 或 NeoForge，把 mod 放进 mods 文件夹，进服" loading="lazy" width="672" height="336"><figcaption>示意图。</figcaption></figure>
+<div class="table-wrap"><table><tr><th>你的启动器</th><th>要放进 mods 文件夹的</th></tr>
+<tr><td>Fabric（推荐，和<a href="voice.html">游戏内语音</a>同一套）</td><td><code>dreamdisplays-fabric-26.3-1.10.12.jar</code> + Fabric API</td></tr>
+<tr><td>NeoForge</td><td><code>dreamdisplays-neoforge-26.3-1.10.12.jar</code></td></tr>
+</table></div>
+<p>去 Modrinth（modrinth.com/plugin/dreamdisplays）选 26.3 下载，别用来路不明的网盘。用 PCL2 / HMCL 的话，装 Fabric 时勾上 Fabric API，再在 mod 下载里搜「Dream Displays」。</p>
+<ul class="qa">
+<li><strong>不装行不行？</strong> 能照常进服、照常玩，只是屏幕在你眼里就是黑色混凝土。</li>
+<li><strong>手机 / 基岩版呢？</strong> 看不了，这个 mod 只有电脑上的 Java 版。</li>
+<li><strong>YouTube、Twitch 打不开？</strong> 视频是你自己的网络去拉的，你的网络打不开那个网站，屏幕上也放不出来。B 站一般没问题。</li>
+</ul>
+</section>
+
+<section class="sec">
+<h2 id="做一块屏"><img class="px" src="images/items/ui_pd_brush.png" alt=""> 做一块屏幕</h2>
+<ol class="shot-steps">
+<li><h4>砌一面黑色混凝土墙</h4>
+<figure class="shot"><img src="images/cinema/step_build.png" alt="示意图：一面 10 格宽 5 格高的黑色混凝土墙" loading="lazy" width="672" height="348"></figure>
+<p>要在你能建造的地方（自己的领地、小镇里有建造权限的地方）。最小 1×1，最大 32 宽 × 24 高。黑色混凝土的<strong>台阶、楼梯</strong>也行，砌成台阶形就是一块弯屏。</p></li>
+<li><h4>拿钻石斧点两个对角</h4>
+<figure class="shot"><img src="images/cinema/step_select.png" alt="示意图：左上角左键、右下角右键，墙外出现青色粒子框" loading="lazy" width="672" height="336"></figure>
+<p>手拿<strong>钻石斧</strong>：左键点墙的一个角，右键点对面的角。墙边出现青色粒子框，就是选中了。</p></li>
+<li><h4>看着墙输入 /display create</h4>
+<figure class="shot"><img src="images/cinema/step_create.png" alt="聊天栏示意：第一个点已选定、第二个点已选定、显示屏已创建" loading="lazy" width="672" height="306"></figure>
+<p>聊天栏说「显示屏已创建！」就好了。超过 2 块会提示到上限，先删一块旧的。</p></li>
+<li><h4>Shift + 右键屏幕，贴链接</h4>
+<figure class="shot"><img src="images/cinema/menu.png" alt="菜单示意：左边预览和播放控制，中间设置，右边搜索框贴链接" loading="lazy" width="672" height="396"></figure>
+<ol class="callouts">
+<li><span class="n">1</span><span><b>右边搜索框</b>：把视频链接贴进去，回车就开始放。</span></li>
+<li><span class="n">2</span><span><b>左边预览</b>：播放 / 暂停、进度条（鼠标移上去看缩略图）、音量 0–200%；还能弹出成单独窗口、画中画或全屏，只影响你自己。</span></li>
+<li><span class="n">3</span><span><b>中间设置</b>：画质、亮度、3D 音效（离远了变小声、隔墙变闷）、<b>播放模式</b>、谁能改。</span></li>
+</ol>
+<p class="cap">这是 mod 自带的界面，图是照着它画的示意，按钮文字以你游戏里看到的为准。</p></li>
+</ol>
+</section>
+
+<section class="sec">
+<h2 id="播放模式"><img class="px" src="images/items/ui_pd_eye_on.png" alt=""> 播放模式：要大家一起看就选 Synced</h2>
+<figure class="shot"><img src="images/cinema/modes.png" alt="示意图：Local 模式两个人看到的进度不一样，Synced 模式两个人都在 1:05" loading="lazy" width="672" height="360"><figcaption>示意图。</figcaption></figure>
+<div class="table-wrap"><table><tr><th>模式</th><th>效果</th><th>谁能用</th></tr>
+<tr><td><strong>Local</strong></td><td>各看各的：每个人自己暂停、拖进度，互不影响</td><td>所有人</td></tr>
+<tr><td><strong>Synced</strong></td><td>大家同步：一个人暂停，所有人都暂停，进度一样</td><td>所有人</td></tr>
+<tr><td>一起看（Watch Party）</td><td>一个人发起，附近的人点准备，倒数后一起开播（以 mod 菜单里的选项为准）</td><td>所有人</td></tr>
+<tr><td>Broadcast</td><td>一直循环、谁都停不了的广播屏</td><td>只有管理员</td></tr>
+</table></div>
+<p><strong>谁能改</strong>设成锁定（Locked）后，别人就不能换片、改设置了；只有屏幕主人能锁、能删。</p>
+</section>
+
+<section class="sec">
+<h2 id="指令">指令</h2>
+<p>带 <code>this</code> 的指令要<strong>看着那块屏幕</strong>输入。</p>
+<div class="table-wrap"><table><tr><th>指令</th><th>作用</th></tr>
+<tr><td><code class="cmd">/display create</code></td><td>把选中的墙变成屏幕</td></tr>
+<tr><td><code class="cmd">/display video 链接</code></td><td>给你看着的屏幕换片（和菜单里贴链接一样）</td></tr>
+<tr><td><code class="cmd">/display name this 名字</code></td><td>给屏幕起个名字：最多 32 个字母、数字、- 或 _，不能有空格，不能和别的屏幕重名</td></tr>
+<tr><td><code class="cmd">/display schedule this play 20:00</code></td><td>定时开播（<code>pause</code> = 定时暂停，<code>cancel</code> = 取消）。时间按<strong>你电脑上的时间</strong>，24 小时制</td></tr>
+<tr><td><code class="cmd">/display info</code></td><td>看这块屏幕是谁的、在放什么</td></tr>
+<tr><td><code class="cmd">/display delete</code></td><td>删掉你看着的屏幕（只能删自己的）</td></tr>
+<tr><td><code class="cmd">/display off</code> · <code class="cmd">on</code></td><td>自己先不显示所有屏幕 / 恢复显示</td></tr>
+<tr><td><code class="cmd">/display help</code></td><td>全部指令</td></tr>
+</table></div>
+</section>
+
+<section class="sec">
+<h2 id="规则">规则</h2>
+<ul>
+<li>每人最多 <strong>2 块</strong>屏幕。</li>
+<li>只能放 B 站、YouTube、Twitch、Kick、Vimeo 这些支持的网站。自己贴的视频文件直链、网盘链接不能放（提示「此服务器已禁用自定义视频链接」）。</li>
+<li>全屏推送、Broadcast 广播屏只有管理员能用；不会有人强制给你全屏放片。</li>
+<li>屏幕 96 格外就不显示了。</li>
+<li>放的内容也要守服规，别放不合适的东西。</li>
+</ul>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.149 / CozyAbyss 0.12.4 / CozyFish 1.5.16 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.17 / Dream Displays 1.10.12）<br>
+  玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
+  图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染，示意图为自绘 · 数值以游戏内菜单为准
+</footer>
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

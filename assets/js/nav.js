@@ -1,12 +1,13 @@
 /* 侧边栏导航 + 站内搜索的页面清单（由 tools/nav.py 生成，按分组排序；要改请改 nav.py 再运行）。 */
 window.SHUMC_NAV = [
   {"href": "index.html", "title": "首页 · 快速上手", "icon": "images/art/teahouse.png", "desc": "前 10 分钟做什么、最近更新", "group": "新手入门"},
+  {"href": "newbie.html", "title": "新人任务 · 十件小事", "icon": "images/items/apprentice_journal.png", "desc": "学徒手帐三章十件、吃的礼物、学徒毕业、一键去野外", "group": "新手入门"},
   {"href": "route.html", "title": "新手成长路线", "icon": "images/art/signpost.png", "desc": "第一天、第一周做什么，每日每周清单", "group": "新手入门"},
   {"href": "town.html", "title": "主城与新手引导", "icon": "images/art/torii.png", "desc": "茶屋镇、商业街、NPC、资源世界", "group": "新手入门"},
   {"href": "signin.html", "title": "每月签到日历", "icon": "images/items/signin_day_done.png", "desc": "累计签到大礼、连签、补签卡", "group": "新手入门"},
   {"href": "farming.html", "title": "农耕与牧场", "icon": "images/art/harvest.png", "desc": "17 种作物、温室、肥料、牧场", "group": "日常玩法"},
   {"href": "homestyle.html", "title": "农耕扩容 · 家常菜", "icon": "images/items/home_onion_diced.png", "desc": "做菜料、砧板菜刀、稻草帆布堆肥、36 道家常菜", "group": "日常玩法"},
-  {"href": "sifang.html", "title": "私房菜 · 私房饮", "icon": "images/items/pd_stove_icon.png", "desc": "即将上线：自己配菜酿酒、起名换样子、配方卡、私房小馆", "group": "日常玩法"},
+  {"href": "sifang.html", "title": "私房菜 · 私房饮", "icon": "images/items/pd_stove_icon.png", "desc": "自己配菜酿酒、起名换样子、配方卡、私房小馆", "group": "日常玩法"},
   {"href": "fishing.html", "title": "钓鱼、图鉴与捕虫", "icon": "images/art/creel.png", "desc": "75 种鱼、十大钓区、诱饵、昆虫", "group": "日常玩法"},
   {"href": "crafts.html", "title": "工坊 · 料理 · 锻造", "icon": "images/art/kettle.png", "desc": "酿造台做菜酿酒、宴席、锻造升星、符文", "group": "日常玩法"},
   {"href": "recipes.html", "title": "配方与道具图鉴", "icon": "images/art/journal.png", "desc": "工作台合成格、灶台菜单、家常菜、小吃、宴席、神器", "group": "日常玩法"},
@@ -25,6 +26,7 @@ window.SHUMC_NAV = [
   {"href": "social.html", "title": "社交 · 萌宠 · 许愿池", "icon": "images/art/mice.png", "desc": "搭子、红包、聊天、头颅、地图画、萌宠", "group": "家园与社交"},
   {"href": "bond.html", "title": "结茶缘", "icon": "images/items/ui_bond_home.png", "desc": "求缘、定婚期、喜宴、随份子、礼簿", "group": "家园与社交"},
   {"href": "voice.html", "title": "游戏内语音", "icon": "images/art/cheers.png", "desc": "附近语音、小队频道、mod 安装", "group": "家园与社交"},
+  {"href": "cinema.html", "title": "放映屏 · 一起看", "icon": "images/items/ui_pd_preview.png", "desc": "自己做屏幕放 B 站视频，大家同步看", "group": "家园与社交"},
   {"href": "abyss.html", "title": "星渊秘境 1–30 层", "icon": "images/art/abyss_well.png", "desc": "怎么进、怎么打、第一章 6 区、军械、兑换所", "group": "星渊秘境"},
   {"href": "abyss2.html", "title": "星渊第二章 31–60 层", "icon": "images/items/ui_abyss_chapter.png", "desc": "四季 6 区怪物与首领、渊阶、渊器、刻印", "group": "星渊秘境"},
   {"href": "models.html", "title": "模型展示", "icon": "images/art/crate.png", "desc": "家具与星渊 60 层怪物、首领的 3D 模型", "group": "星渊秘境"},
