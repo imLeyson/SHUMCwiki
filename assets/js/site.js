@@ -163,7 +163,7 @@
   var input = document.getElementById("search");
   var box = document.getElementById("search-results");
   var index = null, loading = null, activeIdx = -1;
-  var CACHE = "shumc-search-v36";
+  var CACHE = "shumc-search-v37";
 
   function crawl() {
     return Promise.all(NAV.map(function (p) {
@@ -207,9 +207,33 @@
     if (!q) { closeResults(); return; }
     var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
     buildIndex().then(function (d) {
-      var html = "", n = 0;
+      var html = "", n = 0, seenName = {};
+      /* 物品查询：名字 / 别名 / 全拼 / 首字母，最多 5 件，链到 items-db.html#id */
+      var qq = terms.join(""), dbHits = [];
+      (d.db || []).forEach(function (it, i) {
+        var name = it.n.toLowerCase(), sc = 0;
+        if (name === qq) sc = 100;
+        else if (name.indexOf(qq) === 0) sc = 85;
+        else if (terms.every(function (t) { return name.indexOf(t) >= 0; })) sc = 70;
+        (it.a || []).forEach(function (a) { a = a.toLowerCase(); if (a === qq) sc = Math.max(sc, 75); else if (a.indexOf(qq) >= 0) sc = Math.max(sc, 55); });
+        if (/^[a-z0-9]+$/.test(qq) && it.py) {
+          if (it.py === qq || it.pi === qq) sc = Math.max(sc, 80);
+          else if (it.py.indexOf(qq) === 0) sc = Math.max(sc, 60);
+          else if (qq.length >= 2 && it.pi.indexOf(qq) === 0) sc = Math.max(sc, 58);
+        }
+        if (sc) dbHits.push({ it: it, sc: sc, i: i });
+      });
+      dbHits.sort(function (a, b) { return b.sc - a.sc || a.i - b.i; });
+      dbHits.slice(0, 5).forEach(function (h) {
+        var it = h.it;
+        seenName[it.n] = 1;
+        html += '<a href="' + it.h + '"><span class="slot"><img src="' + it.i + '" alt=""></span><span class="r-body"><span class="r-title"><span class="r-kind">物品</span>' +
+          highlight(it.n, terms) + '</span><span class="r-page">' + esc(it.p) + "</span>" + (it.d ? '<div class="r-snip">' + esc(it.d) + "</div>" : "") + "</span></a>";
+      });
+      if (dbHits.length > 5) html += '<a href="items-db.html?q=' + encodeURIComponent(q) + '"><span class="r-body"><span class="r-title">在物品查询里看全部 ' + dbHits.length + ' 件</span></span></a>';
+      n = dbHits.length ? 2 : 0;
       (d.items || []).forEach(function (it) {
-        if (n >= 4) return;
+        if (n >= 4 || seenName[it.n]) return;
         var name = it.n.toLowerCase();
         if (terms.every(function (t) { return name.indexOf(t) >= 0; })) {
           n++;

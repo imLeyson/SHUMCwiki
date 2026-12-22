@@ -1,0 +1,6 @@
+name: ItemDump
+version: 1.0
+main: shumc.itemdump.ItemDump
+api-version: '26.3'
+depend: [CozyLife]
+softdepend: [CozyFish, CozyAbyss, CozyGames, CozySpawn, CozySeasons]

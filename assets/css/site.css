@@ -762,3 +762,58 @@ figure.sheet img { display: block; max-width: 100%; height: auto; image-renderin
 @media (min-width: 960px) { figure.sheet img { width: 620px; max-width: 100%; } }
 .sauce .pc-facts { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
 .sauce .chip { white-space: normal; }
+
+/* ---------- 物品查询 items-db.html（2026-12-22） ---------- */
+.idb-search { display: flex; gap: 8px; align-items: center; margin: 4px 0 10px; }
+.idb-search input { flex: 1 1 auto; min-width: 0; font: inherit; font-size: 17px; padding: 9px 12px; color: var(--ink); background: var(--paper-hi);
+  border: 2px solid var(--wood); box-shadow: inset 2px 2px 0 #e6d3b3; outline: none; }
+.idb-search input:focus { border-color: var(--wood-dk); background: #fff; }
+.idb-cats { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 10px; }
+.idb-cats .chip { cursor: pointer; font-size: 13.5px; padding: 2px 8px; font-family: inherit; }
+.idb-cats .chip small { font-weight: 400; color: var(--muted); }
+.idb-cats .chip.on { background: var(--wood); border-color: var(--wood-dk); color: var(--paper-hi); }
+.idb-cats .chip.on small { color: var(--paper-2); }
+.idb-count { font-size: 13px; color: var(--muted); margin: 0 0 6px; }
+.idb-list { display: grid; grid-template-columns: 1fr; gap: 6px; }
+.idb-card { display: flex; gap: 10px; align-items: center; padding: 6px 8px; background: var(--paper-3); border: 2px solid var(--line); color: var(--ink); text-decoration: none; min-width: 0; }
+.idb-card:hover, .idb-card:focus-visible { border-color: var(--wood); background: var(--paper-hi); color: var(--ink); }
+.idb-card .slot { cursor: pointer; }
+.idb-card.notopen { opacity: .78; }
+.idb-cb { display: flex; flex-direction: column; min-width: 0; }
+.idb-cn { font-weight: 800; color: var(--ink-2); line-height: 1.35; }
+.idb-cs { font-size: 12.5px; color: var(--wood); line-height: 1.4; }
+.idb-ce { font-size: 13px; color: var(--muted); line-height: 1.45; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.idb-empty { padding: 12px; background: var(--paper-3); border: 2px dashed var(--line-2); color: var(--muted); }
+.idb-moreb { display: block; width: 100%; margin: 10px 0 0; padding: 8px; font: inherit; font-weight: 700; color: var(--paper-hi); background: var(--wood); border: 2px solid var(--wood-dk); cursor: pointer; }
+.tag.t-closed { color: var(--rose); background: var(--rose-bg); border-color: #ebb9ab; margin-left: 6px; vertical-align: 1px; }
+.idb-back { margin: 0 0 8px; }
+.idb-back a::before { content: ""; display: inline-block; width: 7px; height: 10px; margin-right: 6px; background: var(--wood-2); clip-path: polygon(100% 0, 0 50%, 100% 100%); }
+.idb-top { display: grid; grid-template-columns: 1fr; gap: 12px; align-items: start; }
+.idb-ib { margin: 0; }
+.infobox .ib-title.idb-title { font-family: var(--font); font-weight: 800; font-size: 19px; line-height: 1.35; }
+.idb-h { margin-top: 16px; }
+.idb-top .idb-h { margin-top: 0; }
+.idb-ul { margin: 6px 0; padding-left: 1.3em; }
+.idb-ul li { margin: 3px 0; }
+.idb-more-l { font-size: 13px; white-space: nowrap; }
+.idb-note { font-size: 12px; color: var(--muted); line-height: 1.4; }
+.idb-wiki { padding: 6px 10px; background: var(--sky-bg); border-left: 4px solid var(--sky); }
+.idb-sub { margin: 10px 0 4px; font-weight: 700; color: var(--ink-2); }
+.idb-into { display: grid; grid-template-columns: 1fr; gap: 5px; }
+.idb-card.mini { padding: 4px 6px; }
+li.idb-rc { list-style: none; margin: 8px 0 8px -1.3em; padding: 6px 8px; background: var(--paper-3); border: 2px solid var(--line); }
+.idb-rc-h { font-weight: 800; font-size: 13.5px; margin-bottom: 4px; }
+.idb-rc-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.idb-rc-row .plus { color: var(--wood); font-weight: 800; }
+.idb-rc-row .slots { gap: 3px; flex-wrap: wrap; align-items: center; }
+.idb-rc-row a.slot { text-decoration: none; cursor: pointer; }
+.idb-arr { width: 28px; height: 20px; flex: 0 0 28px; background: url("../../images/mc/arrow.png") center / 28px 20px no-repeat; image-rendering: pixelated; }
+.idb-rc-t { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+.idb-ver { font-size: 12.5px; color: var(--muted); }
+@media (min-width: 640px) {
+  .idb-list { grid-template-columns: 1fr 1fr; }
+  .idb-into { grid-template-columns: 1fr 1fr; }
+  .idb-top { grid-template-columns: minmax(0, 1fr) 280px; }
+  .idb-top .idb-ib { order: 2; }
+}
+@media (min-width: 1100px) { .idb-list { grid-template-columns: 1fr 1fr 1fr; } }

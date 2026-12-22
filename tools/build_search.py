@@ -3,6 +3,7 @@
 
   sections：每页按 h2 / h3 分段的纯文字（和以前 site.js 现场抓页面建的索引一样）
   items：物品名 → 图标、所在页面和小标题（搜物品名时带图显示在最前面）
+  db：物品查询的每件物品（名字 / 别名 / 拼音 → items-db.html#id），先跑 gen_items.py
 手机上第一次搜索只下载这一个文件，不用再把 39 页全抓一遍。改了页面内容后重跑。
 """
 import html
@@ -54,9 +55,23 @@ def main():
         sections.append(cur)
     for sec in sections:
         sec['x'] = re.sub(r'\s+', ' ', sec['x']).strip()
+    # 物品查询（assets/items-db.json，tools/gen_items.py 生成）：每件物品一条，链到 items-db.html#id
+    db = []
+    dbf = os.path.join(ROOT, 'assets/items-db.json')
+    if os.path.exists(dbf):
+        d = json.load(open(dbf, encoding='utf-8'))
+        cat = {c['k']: c['n'] for c in d['cats']}
+        for it in d['items']:
+            e = {'n': it['n'], 'i': it['i'], 'h': 'items-db.html#' + it['id'], 'p': '物品查询 · ' + cat.get(it['c'], ''),
+                 'd': ('尚未开放 · ' if it.get('x') else '') + (it['e'][0] if it.get('e') else '')[:40]}
+            if it.get('a'):
+                e['a'] = it['a']
+            if it.get('py'):
+                e['py'], e['pi'] = it['py'], it.get('pi', '')
+            db.append(e)
     out = os.path.join(ROOT, 'assets/search-index.json')
-    json.dump({'v': 25, 'sections': sections, 'items': items}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    print(len(sections), '段', len(items), '个物品 →', out, os.path.getsize(out), '字节')
+    json.dump({'v': 37, 'sections': sections, 'items': items, 'db': db}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print(len(sections), '段', len(items), '个页面物品', len(db), '件物品查询 →', out, os.path.getsize(out), '字节')
 
 
 if __name__ == '__main__':
