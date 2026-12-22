@@ -129,6 +129,22 @@
   <li>买过的再从扭蛋抽到，会换成茶屋碎片。</li>
   <li>静态背饰不扇动，跟着身体转；蹲下、抬头低头会自动挪开不穿模；穿胸甲时往外挪一点；<strong>穿鞘翅时收起</strong>。游泳、睡觉时也收起。</li>
   <li>默认自己看不到（F5 也看不到），背饰页最后一格可以打开「自己也看得到」。</li>
+  <li><strong>12-22 起</strong>：上下坐骑、传送、换世界、复活后背饰会马上重新贴回背上（以前偶尔飘在原地）；转身跟着身体朝向转。</li>
+</ul>
+<h4 id="着色器背饰">着色器背饰（可选） <span class="tag any">12-22 新</span></h4>
+<figure class="menu-shot wide"><a href="images/models/wardrobe/shader_cat_pack.webp"><img src="images/models/wardrobe/shader_cat_pack.webp" alt="着色器背饰：橘猫背包四个角度" loading="lazy"></a><figcaption>着色器背饰：橘猫背包，背饰直接画在身上（离线渲染示意，不是游戏截图）</figcaption></figure>
+<p>想让别人的背饰<strong>紧紧贴在身上</strong>、少一些 3D 模型，可以自己打开着色器背饰：</p>
+<div class="table-wrap"><table>
+<tr><th>指令</th><th>作用</th></tr>
+<tr><td><code class="cmd">/yichu shader on</code></td><td>打开：服务器另发一个约 1 MB 的小材质包</td></tr>
+<tr><td><code class="cmd">/yichu shader off</code></td><td>关掉，回到 3D 背饰</td></tr>
+<tr><td><code class="cmd">/yichu shader status</code></td><td>看现在是开还是关</td></tr>
+</table></div>
+<ul>
+  <li>别名：<code class="cmd">/zhuangban</code>、<code class="cmd">/着色器</code>。只影响<strong>你自己看到的画面</strong>，别人看你不变。</li>
+  <li>10 件扭蛋 / 试衣间背饰会画在身上；<strong>樱瓣羽翼、墨骨龙翼照旧是 3D</strong>（有动画）。F5 看自己也还是 3D。</li>
+  <li>要显卡支持 subgroup：建议在 视频设置 里把图形接口换成 <strong>Vulkan</strong>。</li>
+  <li>加载失败会<strong>自动关掉、换回 3D</strong>，并告诉你；这时可能顺手把你自己的资源包取消勾选一次，去资源包设置里勾回来就好。</li>
 </ul>
 <h4>两副翅膀（已下架）</h4>
 <p>樱瓣羽翼、墨骨龙翼<strong>已经不能再领或用福气换</strong>，扭蛋里也没有。以前领到 / 换到的照常在背饰页显示、能穿能脱，不回收。</p>
@@ -255,6 +271,7 @@
 <tr><th>指令</th><th>作用</th></tr>
 <tr><td><code class="cmd">/yichu</code></td><td>衣橱 / 试衣间</td></tr>
 <tr><td><code class="cmd">/yichu back</code></td><td>背饰页</td></tr>
+<tr><td><code class="cmd">/yichu shader on|off|status</code></td><td><a href="#着色器背饰">着色器背饰</a>开 / 关 / 看状态</td></tr>
 <tr><td><code class="cmd">/hidearmor</code></td><td>隐藏防具</td></tr>
 <tr><td><code class="cmd">/xinjian 玩家 话</code> · <code class="cmd">/xinxia</code></td><td>写信笺 · 信匣</td></tr>
 <tr><td><code class="cmd">/accessory</code></td><td>饰品匣</td></tr>
@@ -272,7 +289,7 @@
 </main>
 </div>
 <footer class="site-footer">
-  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.149 / CozyAbyss 0.12.4 / CozyFish 1.5.16 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.17 / Dream Displays 1.10.12）<br>
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.160 / CozyAbyss 0.12.6 / CozyFish 1.5.17 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.17 / Dream Displays 1.10.12）<br>
   玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
   图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染，示意图为自绘 · 数值以游戏内菜单为准
 </footer>
