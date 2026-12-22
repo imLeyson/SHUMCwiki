@@ -68,6 +68,7 @@ PAGES = [
     ("toys.html", "野外玩具与乐器", "images/items/ins_guitar.png", "咸鱼大棒、竹蜻蜓、星钩爪、乐器", "活动与小游戏"),
     ("items.html", "衣橱与新道具", "images/art/ringbox.png", "试衣间、特效与拖尾、搭配、方块帽、背饰、背包挂失", "装扮"),
     ("gacha.html", "茶屋扭蛋机", "images/items/gacha_key.png", "茶签、概率保底、44 件帽饰背饰玩偶", "装扮"),
+    ("items-db.html", "物品查询", "images/items/crystal_lens.png", "搜任意物品：作用、获取方式、用途反查、出售价", "速查"),
     ("commands.html", "常用指令速查", "images/art/scrolls.png", "玩家能用的指令和别名", "速查"),
     ("faq.html", "常见问题与术语", "images/art/corkboard.png", "常见问题、术语表、星级对照", "速查"),
 ]

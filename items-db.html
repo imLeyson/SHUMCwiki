@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>物品查询 · SHUMC鼠鼠茶屋 新手百科</title>
+<meta name="description" content="SHUMC鼠鼠茶屋全部插件物品一页查：输入中文名、别名或拼音首字母，看每件东西的作用、怎么拿到、能拿来做什么（反查配方）、卖给系统多少钱，以及百科里讲它的地方。">
+<link rel="icon" href="images/brand/pack.png">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- meta:start -->
+<meta name="theme-color" content="#603e31">
+<link rel="apple-touch-icon" href="images/brand/pack.png">
+<link rel="canonical" href="https://imleyson.github.io/SHUMCwiki/items-db.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="物品查询 · SHUMC鼠鼠茶屋 新手百科">
+<meta property="og:description" content="SHUMC鼠鼠茶屋全部插件物品一页查：输入中文名、别名或拼音首字母，看每件东西的作用、怎么拿到、能拿来做什么（反查配方）、卖给系统多少钱，以及百科里讲它的地方。">
+<meta property="og:url" content="https://imleyson.github.io/SHUMCwiki/items-db.html">
+<meta property="og:image" content="https://imleyson.github.io/SHUMCwiki/images/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- meta:end -->
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-toggle" type="button" aria-label="打开目录">目录</button>
+  <a class="brand" href="index.html">
+    <img class="logo px" src="images/brand/pack.png" alt="SHUMC">
+    <span class="brand-text"><span class="brand-name">SHUMC鼠鼠茶屋</span><span class="brand-sub">新手百科 · Wiki</span></span>
+  </a>
+  <div class="search-wrap">
+    <img class="search-icon px" src="images/art/journal.png" alt="">
+    <input id="search" type="search" placeholder="搜索玩法、指令、物品…" autocomplete="off" aria-label="站内搜索">
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+</header>
+<div class="layout">
+<nav id="sidebar" aria-label="目录"></nav>
+<main class="content">
+<header class="page-head"><img class="px" src="images/items/crystal_lens.png" alt=""><div><h1>物品查询</h1><p class="lead">查任何一件服务器物品：它有什么用、从哪拿、还能拿来做什么、卖给系统多少钱。</p></div></header>
+<section class="sec sec-top">
+<div class="idb-search"><input id="idb-q" type="search" placeholder="输入物品名、别名或拼音，如 茶签 / cq / huochong" autocomplete="off" aria-label="搜索物品"></div>
+<div id="idb-cats" class="idb-cats" role="group" aria-label="按分类筛选"></div>
+<div id="idb-browse">
+<p id="idb-count" class="idb-count">正在加载物品数据…</p>
+<div id="idb-list" class="idb-list"></div>
+<button id="idb-more" class="idb-moreb" type="button" hidden>再显示更多</button>
+</div>
+<div id="idb-detail" hidden></div>
+<noscript><p>物品查询需要打开浏览器的 JavaScript。也可以用顶上的全站搜索，或看<a href="recipes.html">配方与道具图鉴</a>。</p></noscript>
+</section>
+<section class="sec">
+<h2 id="说明">怎么看这些数据</h2>
+<ul>
+<li><strong>搜索</strong>：中文名、别名（比如「扭蛋券」能找到茶签）、全拼（chaqian）和首字母（cq）都行；回车直接打开第一个结果。</li>
+<li><strong>获取方式</strong>里带物品格的是配方：点格子里的物品能跳过去看它从哪来。</li>
+<li><strong>用途</strong>是反查：列出所有拿它当材料的配方和兑换。</li>
+<li><strong>出售价</strong>是茶屋行情的底价（普通品质到最高品质），每天随行情上下浮动，实际以游戏里 <code class="cmd">/hangqing</code> 为准；写「不能卖给系统」的只能玩家之间交易。</li>
+<li>标<span class="tag t-closed">尚未开放</span>的东西已经在插件里，但线上服还没打开这个功能，现在拿不到；仍然能搜到，方便提前了解。</li>
+<li>数据每次插件发版后从游戏代码和线上配置重新导出；和游戏内菜单不一样时以游戏内为准，欢迎在群里反馈。</li>
+</ul>
+<p id="idb-ver" class="idb-ver"></p>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+  SHUMC鼠鼠茶屋 新手百科 · 内容依据服务器当前版本整理（CozyLife 1.9.160 / CozyAbyss 0.12.6 / CozyFish 1.5.17 / CozyGames 0.2.3 / CozySeasons 1.0.4 / CozySpawn 1.1.17 / Dream Displays 1.10.12）<br>
+  玩家 QQ 群：<strong>666974391</strong> · <a class="qq-join" href="mqqapi://card/show_pslcard?src_type=internal&amp;version=1&amp;uin=666974391&amp;card_type=group&amp;source=qrcode" data-qq="666974391">一键加群</a><br>
+  图片均来自 SHUMC 材质包、菜单预览渲染与模型渲染，示意图为自绘 · 数值以游戏内菜单为准
+</footer>
+<script src="assets/js/nav.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/items-db.js"></script>
+</body>
+</html>

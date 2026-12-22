@@ -1,0 +1,39 @@
+# 道具总览（ItemBrowser）没收的物品工厂：插件 全类名 方法名 [字符串参数：a,b,c 或 @静态Map字段]
+# 参数里的枚举会自动取全部值；记录类型取声明类静态 List / Map 里的全部；int=1，Player=假玩家
+CozyLife com.leyson.cozylife.NewItems create bug_frame,sakura_can,ranch_tag,gather_gloves,crystal_lens,chime_charm,firework_tube,photo_board,tea_letter,share_dango
+CozyLife com.leyson.cozylife.NewItems lure
+CozyLife com.leyson.cozylife.PetCollars snack
+CozyLife com.leyson.cozylife.Homestyle item
+CozyLife com.leyson.cozylife.Homestyle knife
+CozyLife com.leyson.cozylife.Homestyle skillet
+CozyLife com.leyson.cozylife.Homestyle portion
+CozyLife com.leyson.cozylife.LoopP2 create
+CozyLife com.leyson.cozylife.LoopCookware create
+CozyLife com.leyson.cozylife.ForgeCrafts createTray
+CozyLife com.leyson.cozylife.BrewPacks create
+CozyLife com.leyson.cozylife.HelperManager contract
+CozyLife com.leyson.cozylife.ApprenticeKit create
+CozyLife com.leyson.cozylife.CrazyThursday make
+CozyLife com.leyson.cozylife.CrazyThursday makeHat
+CozyLife com.leyson.cozylife.CheerWhip create
+CozyLife com.leyson.cozylife.Instruments create
+CozyLife com.leyson.cozylife.BondManager token
+CozyLife com.leyson.cozylife.BuildWand create
+CozyLife com.leyson.cozylife.SigninCalendar createCard
+CozyLife com.leyson.cozylife.JobChangeCard create
+CozyLife com.leyson.cozylife.Elevators create
+CozyLife com.leyson.cozylife.FarmManager createGiantCropItem
+CozyLife com.leyson.cozylife.XmasFun item @BY_ID
+CozyLife com.leyson.cozylife.XmasLimited fishItem
+CozyLife com.leyson.cozylife.XmasLimited dishItem
+CozyLife com.leyson.cozylife.XmasLimited saplingItem
+CozyLife com.leyson.cozylife.UpdateGift keepsake @KEEPSAKES
+CozyLife com.leyson.cozylife.GachaManager makeFuqian
+CozyLife com.leyson.cozylife.TutorialManager tool shovel,stick
+CozyLife com.leyson.cozylife.CozyLifePlugin createCompass
+CozyAbyss com.leyson.cozyabyss.AbyssArmory$Weapon createItem
+CozyAbyss com.leyson.cozyabyss.AbyssArmory$Gadget createItem
+CozyAbyss com.leyson.cozyabyss.floor.Stardust product
+CozyAbyss com.leyson.cozyabyss.AbyssTools incense
+CozyAbyss com.leyson.cozyabyss.AbyssTools spoon
+CozyAbyss com.leyson.cozyabyss.Gear whiskItem

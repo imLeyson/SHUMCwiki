@@ -12,6 +12,7 @@ newbie.html         新人任务 · 十件小事：学徒手帐三章十件、14
 route.html          新手成长路线：第一天 / 第一周 / 之后、每日每周清单、前期赚钱
 signin.html         每月签到日历：每天签到、累计 3 / 7 / 14 / 21 / 28 天大礼、满签主题、连签、补签与补签卡
 town.html           主城与新手引导
+items-db.html       物品查询：757 件物品一页搜（中文 / 别名 / 拼音 / 首字母），作用、获取方式、用途反查、出售价；数据 assets/items-db.json 由 tools/gen_items.py 生成
 explore.html        资源世界探险：结构箱子按主题奖励、原版怪物掉落
 economy.html        经济 · 茶屋币
 market.html         茶屋行情 /hangqing：每天 0 点调价（60%–145%，一天最多 ±25%）、全服卖压、出货价平衡倍率、热门 / 滞销、所有玩法共用的出货额度（到手 6.5 万内全价 → 递减 → 10 万封顶、没有结转、新人减半）、物产不写价格、鱼只写体型
@@ -93,6 +94,22 @@ tools/mcui.py       把配方 / 兑换表格转成物品格（一次性转换用
 - 「最近更新」用 `<div class="updates">`：最新两条展开，旧的折叠在 `<details>` 里。
 - 改了页面内容记得运行 `python3 tools/build_search.py`，并把 `site.js` 里的搜索缓存键（`shumc-search-vNN`）加 1。
 
+## 物品查询（items-db.html）：每次插件发版后重新生成
+
+`items-db.html` 是一页能搜的物品数据库（作用 / 获取方式 / 用途反查 / 出售价 / 百科链接），数据全在 `assets/items-db.json`，由脚本从游戏代码和线上配置导出，**不要手改 JSON**。新版本插件上线后按下面重跑：
+
+1. **导出物品**（要 JDK 25 和一个装了线上同版本 Cozy* JAR 的本地 Paper 测试服）：
+   `bash tools/item_dump/run.sh <测试服目录> <JDK 目录>` → 写 `tools/items-dump.json`（每件真物品的名字、说明、模型、PDC 和行情底价）和 `tools/registries-dump.json`（各插件的枚举和静态表：配方、商店价、鱼区、家具价……）。插件新加了物品表就在 `tools/item_dump/src` 里补一行导出。
+2. **拷线上配置**（只读，不改服务器）：`python3 tools/fetch_live_config.py <SSH 私钥>`（连接信息见游戏仓库 `ops/接管服务器.md`）→ `tools/live-config/`。这个目录在 `.gitignore` 里，**不要提交**。没有它脚本照样能跑，只是价格 / 限购按代码缺省、也不会标「尚未开放」。
+3. **生成数据**：`python3 tools/gen_items.py /path/to/SHUMC` → `assets/items-db.json`，缺的图标自动补进 `images/items/`（平面贴图直接拷材质包；3D 模型用 `tools/model_icon.py` 渲成 `images/items/3d/*.png`）。看最后几行输出：
+   - `没图标 / 没来源 / 没作用` 都应该是 0；不是 0 就在 `tools/items_extra.json` 的 `patch` 里补（文字里可以写 `{cfg:配置路径=缺省}`，会换成线上值）。
+   - `线上配置 … 和代码缺省不同 N 项` 列出站长在线上改过的价格 / 限购，页面上用的是线上值。
+   - `尚未开放` 列出线上没开的功能带的物品（`loop.moon-bait`、`loop.abyss-kitchen` 等开关），页面上照样能搜到，但标「尚未开放」。新功能开关在 `gen_items.py` 的 `NOT_OPEN` 那段加。
+4. **全站搜索**：`python3 tools/build_search.py`（搜索索引带上每件物品，链到 `items-db.html#物品id`）。
+5. 把 `site.js` 的 `shumc-search-vN` 和 `items-db.js` 的 `shumc-items-vN` 一起 +1，跑 `python3 tools/strip_emoji.py --check`，本地打开 `items-db.html` 搜几样东西（如 茶签、cq、活虫）看一眼再提交。
+
+页面链接：`items-db.html#物品id` 直接打开某件物品的详情，`items-db.html?q=关键词` 打开时带上搜索词。
+
 ## 本地预览
 
 搜索功能会用 `fetch` 读取 `assets/search-index.json`（读不到时再抓各页面），所以请用本地服务器打开（直接双击 html 也能看，只是搜索不可用）：
@@ -146,7 +163,7 @@ python3 -m http.server 8000
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v36），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v37；`assets/js/items-db.js` 里的 `shumc-items-vN` 跟着一起改），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 

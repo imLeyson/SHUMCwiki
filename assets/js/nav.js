@@ -41,6 +41,7 @@ window.SHUMC_NAV = [
   {"href": "toys.html", "title": "野外玩具与乐器", "icon": "images/items/ins_guitar.png", "desc": "咸鱼大棒、竹蜻蜓、星钩爪、乐器", "group": "活动与小游戏"},
   {"href": "items.html", "title": "衣橱与新道具", "icon": "images/art/ringbox.png", "desc": "试衣间、特效与拖尾、搭配、方块帽、背饰、背包挂失", "group": "装扮"},
   {"href": "gacha.html", "title": "茶屋扭蛋机", "icon": "images/items/gacha_key.png", "desc": "茶签、概率保底、44 件帽饰背饰玩偶", "group": "装扮"},
+  {"href": "items-db.html", "title": "物品查询", "icon": "images/items/crystal_lens.png", "desc": "搜任意物品：作用、获取方式、用途反查、出售价", "group": "速查"},
   {"href": "commands.html", "title": "常用指令速查", "icon": "images/art/scrolls.png", "desc": "玩家能用的指令和别名", "group": "速查"},
   {"href": "faq.html", "title": "常见问题与术语", "icon": "images/art/corkboard.png", "desc": "常见问题、术语表、星级对照", "group": "速查"}
 ];
