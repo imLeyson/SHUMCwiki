@@ -1,7 +1,7 @@
 /* 物品查询（items-db.html）：读 assets/items-db.json（tools/gen_items.py 生成）。
    搜索：中文名 / 别名 / 全拼 / 首字母；分类筛选；#物品id 打开详情（全站搜索也链到这里）。不用 emoji。 */
 (function () {
-  var CACHE = "shumc-items-v37";
+  var CACHE = "shumc-items-v39";
   var $ = function (id) { return document.getElementById(id); };
   var qEl = $("idb-q"), catsEl = $("idb-cats"), listEl = $("idb-list"), countEl = $("idb-count"), detEl = $("idb-detail"), wrapEl = $("idb-browse");
   if (!qEl || !listEl) return;

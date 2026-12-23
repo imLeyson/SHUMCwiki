@@ -163,7 +163,7 @@
   var input = document.getElementById("search");
   var box = document.getElementById("search-results");
   var index = null, loading = null, activeIdx = -1;
-  var CACHE = "shumc-search-v37";
+  var CACHE = "shumc-search-v39";
 
   function crawl() {
     return Promise.all(NAV.map(function (p) {
