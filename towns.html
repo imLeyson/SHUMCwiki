@@ -40,6 +40,7 @@
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
 <header class="page-head"><img class="px" src="images/art/townhall.png" alt=""><div><h1>私人领地与小镇</h1><p class="lead">这页讲和朋友一起建小镇；你能邀请居民、分权限、划子领地，让小镇越来越繁荣。</p></div></header>
+<!-- entry:start --><p class="entry"><span class="en-k">入口</span>Shift+F <span class="path"><b>茶屋手账</b><i>›</i><b>家园</b><i>›</i><b>私人领地 / 小镇</b></span><span class="or">或</span><code class="cmd">/town</code></p><!-- entry:end -->
 <section class="sec sec-top">
 <p>把自己的领地升级成可以和朋友一起住的地方。不收税、不收维护费。</p>
 </section>
@@ -67,7 +68,6 @@
   <li>邀请：在邀请页点人（能翻页），或 <code class="cmd">/town invite 玩家名</code>。对方 5 分钟内接受。</li>
 </ol>
 <div class="callout tip"><p>先建免费的私人领地，地扩到 4,096 格后 <code class="cmd">/town upgrade</code> 补 500 币升小镇，成员和设置都保留。</p></div>
-<figure class="menu-shot"><a href="images/menus/tg_town_main.png"><img src="images/menus/tg_town_main.png" alt="小镇主页（/town）· 名字只是示例" loading="lazy"></a><figcaption>小镇主页（/town）· 名字只是示例</figcaption></figure>
 </section>
 <section class="sec">
 <h2 id="加入别人的">加入别人的</h2>
@@ -88,12 +88,11 @@
 <tr><td><i class="g g-crown" title="珍品"></i> 副镇长（小镇，最多 2 个）</td><td>几乎和镇长一样，但不能解散、转让、任免副镇长</td></tr>
 <tr><td>领主 / 镇长</td><td>全部</td></tr>
 </table></div>
-<p>成员管理：<strong>左键升职、右键降职</strong>、Shift+右键移出；Shift+左键转让给别人。</p>
+<p>成员管理：<strong>左键升职、右键降职</strong>、潜行+右键移出；潜行+左键转让给别人。</p>
 <ul>
   <li><strong>职位</strong>（小镇，最多 5 个）：自己起名（最多 6 字），勾上权限（开公共箱子 / 公共区建造 / 邀请 / 管成员 / 管子领地），挂给居民。<code class="cmd">/town position …</code></li>
   <li><strong>被移出的人</strong>不能再公开传送过来，也看不到这里；成员管理里可以「解除」。</li>
 </ul>
-<figure class="menu-shot"><a href="images/menus/tg_town_members.png"><img src="images/menus/tg_town_members.png" alt="成员管理" loading="lazy"></a><figcaption>成员管理</figcaption></figure>
 <h3 id="小镇权限分层">小镇公共区权限</h3>
 <p>只管小镇。没分出去的地（公共区）里的箱子和建造归镇长。</p>
 <div class="table-wrap"><table>
@@ -115,15 +114,11 @@
 <p>在镇里划给某个居民的一小块地，只有主人和主人信任的人能动。数量上限看<a href="#繁荣度">繁荣度</a>。</p>
 <ul>
   <li><strong>划</strong>：子领地（<code class="cmd">/town plot</code>），两个对角点，创建（从底到顶全高）。</li>
-  <li><strong>分 / 卖</strong>：列表里左键分给一位居民（不在线的居民也能分，访客要先改成居民）；Shift+左键标价出售（钱给镇长）。也可以打 <code class="cmd">/town plot give 编号 玩家</code>。</li>
-  <li><strong>收回</strong>：右键收回（建筑不动）；Shift+右键删除。买来的子领地只有镇长能收回，而且要按买价退钱。</li>
+  <li><strong>分 / 卖</strong>：列表里左键分给一位居民（不在线的居民也能分，访客要先改成居民）；潜行+左键标价出售（钱给镇长）。也可以打 <code class="cmd">/town plot give 编号 玩家</code>。</li>
+  <li><strong>收回</strong>：右键收回（建筑不动）；潜行+右键删除。买来的子领地只有镇长能收回，而且要按买价退钱。</li>
 </ul>
 <p>子领地多了列表会<strong>翻页</strong>，新划的那块会直接翻到它那一页。</p>
 <p><strong>我的子领地</strong>（<code class="cmd">/town plot mine</code>）：给好友权限、让外人开门 / 开箱（开小店用）、设刷怪 / 火 / PVP / 飞行（只能比小镇更严）、进入提示（40 字内）、放弃。</p>
-<div class="shots">
-<figure class="menu-shot"><a href="images/menus/tg_town_plots.png"><img src="images/menus/tg_town_plots.png" alt="子领地" loading="lazy"></a><figcaption>子领地</figcaption></figure>
-<figure class="menu-shot"><a href="images/menus/tg_town_plot_owner.png"><img src="images/menus/tg_town_plot_owner.png" alt="我的子领地" loading="lazy"></a><figcaption>我的子领地</figcaption></figure>
-</div>
 <h3 id="公共子领地"><img class="px" src="images/items/ui_plot_share.png" alt=""> 公共子领地 / 公共仓库</h3>
 <p>还没分出去的子领地，镇长可以设成大家一起用的：子领地列表里<strong>右键</strong>那一块 → 公共设置。</p>
 <div class="table-wrap"><table>
@@ -133,7 +128,7 @@
 <tr><td>外人开门 / 开箱</td><td>让所有人都能用</td></tr>
 <tr><td>一键设成公共仓库</td><td>居民能开箱、外人不行，关掉爆炸 / 刷怪 / 火，进入时提示「公共仓库」</td></tr>
 </table></div>
-<p>想单独让某个人在公共仓库里<strong>建造</strong>：镇长站在这块子领地里，打开领地菜单「👥 好友信任」，<strong>左键</strong>点 TA 给建筑信任。这样给的权限一直有效（下线、离开再回来都还在），比居民共享的「开箱」高一级，之后怎么切公共设置都不会被降回开箱。</p>
+<p>想单独让某个人在公共仓库里<strong>建造</strong>：镇长站在这块子领地里，打开领地菜单「好友信任」，<strong>左键</strong>点 TA 给建筑信任。这样给的权限一直有效（下线、离开再回来都还在），比居民共享的「开箱」高一级，之后怎么切公共设置都不会被降回开箱。</p>
 <p>把这块分给某个人时，这些公共设置会自动清掉（单独给的信任保留）。</p>
 </section>
 <section class="sec">
@@ -149,7 +144,6 @@
 <tr><td>开放申请</td><td>关</td><td>小镇才有</td></tr>
 <tr><td>飞行</td><td>关</td><td>关 / 只给成员 / 所有人。飞出范围会慢慢落地不摔</td></tr>
 </table></div>
-<figure class="menu-shot"><a href="images/menus/tg_town_flags.png"><img src="images/menus/tg_town_flags.png" alt="小镇规则" loading="lazy"></a><figcaption>小镇规则</figcaption></figure>
 </section>
 <section class="sec">
 <h2 id="个性设置">个性设置</h2>
@@ -247,7 +241,6 @@
 <section class="sec">
 <h2 id="公开地点">公开地点 /places</h2>
 <p><code class="cmd">/places</code>（<code class="cmd">/公开地点</code>）：全服对外开放的领地、私人领地、小镇、公会，<strong>左键免费传送</strong>。<br>想上榜：普通领地见<a href="land.html#领地名字与传送点">领地名字与传送点</a>；私人领地 / 小镇打开公开传送并设传送点；公会见<a href="guilds.html#公会传送点">公会传送点</a>。</p>
-<figure class="menu-shot"><a href="images/menus/tg_warps_places.png"><img src="images/menus/tg_warps_places.png" alt="公开地点（/places）" loading="lazy"></a><figcaption>公开地点（/places）</figcaption></figure>
 </section>
 <section class="sec">
 <h2 id="常用指令">常用指令</h2>

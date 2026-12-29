@@ -40,6 +40,7 @@
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
 <header class="page-head"><img class="px" src="images/art/cottage.png" alt=""><div><h1>领地与家</h1><p class="lead">这页讲在哪安家：租庄园或商铺，或者出城免费圈地；你能把家圈好、设好传送点、开箱子商店。</p></div></header>
+<!-- entry:start --><p class="entry"><span class="en-k">入口</span>Shift+F <span class="path"><b>茶屋手账</b><i>›</i><b>家园</b><i>›</i><b>我的领地 / 环城庄园 / 商业街铺位</b></span><span class="or">或</span><code class="cmd">/lingdi</code> <code class="cmd">/dipi</code> <code class="cmd">/playershop</code></p><!-- entry:end -->
 <section class="sec">
 <h2 id="三种安家方式">三种安家方式</h2>
 <aside class="infobox float" aria-label="领地与家 信息框"><div class="ib-title">领地与家</div><div class="ib-img"><span class="slot big" tabindex="0" data-tip="金铲圈地杖" data-lore="右键两个对角圈地"><img src="images/items/claim_wand.png" alt="金铲圈地杖" loading="lazy"></span></div><dl><dt>推荐</dt><dd>城外 116 格外<strong>免费圈地</strong>，永久</dd><dt>领地额度</dt><dd>新玩家 400 格，在线每小时 +150</dd><dt>环城庄园</dt><dd>30 币 / 7 天，12 块 31×31</dd><dt>商业街商铺</dt><dd>50 币 / 7 天，8 间 15×15</dd><dt>家</dt><dd><code class="cmd">/sethome</code> 默认最多 3 个</dd><dt>箱子商店</dt><dd><code class="cmd">/cshop</code>，普通 16 个</dd></dl></aside>
@@ -67,12 +68,10 @@
 <tr><td><code class="cmd">/dipi unrent</code></td><td>退租</td></tr>
 </table></div>
 <div class="callout warn"><p>换装修会把这块地上方<strong>一直到天顶</strong>都清空，先把高处的东西收好。退租不动方块。</p></div>
-<figure class="menu-shot"><a href="images/menus/full/home_plots.png"><img src="images/menus/home_plots.png" alt="庄园租赁 H01–H12（/dipi）" loading="lazy"></a><figcaption>庄园租赁 H01–H12（/dipi） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 </section>
 <section class="sec">
 <h2 id="商业街商铺-/playershop">商业街商铺 /playershop</h2>
 <p>商业大街上 8 间两层店铺，可以改建、开<a href="#箱子商店">箱子商店</a>。用法和庄园一样（<code>rent 01</code> / <code>renew</code> / <code>tp</code> / <code>unrent</code> / <code>trust</code>）；装修 <code class="cmd">/playershop style teashop|blacksmith|florist|empty</code>。</p>
-<figure class="menu-shot"><a href="images/menus/full/shop_plots.png"><img src="images/menus/shop_plots.png" alt="铺位租赁 01–08（/playershop）" loading="lazy"></a><figcaption>铺位租赁 01–08（/playershop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 </section>
 <section class="sec">
 <h2 id="圈地">城外圈地</h2>
@@ -94,7 +93,6 @@
 <tr><td><code class="cmd">/lingdi</code> → 好友领地权限</td><td>点头像授权，能翻页、搜名字，离线好友也行</td></tr>
 <tr><td><code class="cmd">/extendclaim 格数</code></td><td>把脚下领地往你面朝的方向扩大</td></tr>
 </table></div>
-<figure class="menu-shot"><a href="images/menus/full/claim_quick.png"><img src="images/menus/claim_quick.png" alt="一键圈地（/lingdi）" loading="lazy"></a><figcaption>一键圈地（/lingdi） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 <h3 id="圈新地并合并">合并 / 圈成长方形 /lingdi merge</h3>
 <figure class="shot"><img src="images/diagrams/land_merge.png" alt="示意图：旧领地和新框住的范围合成一块长方形，只扣斜线那部分额度" loading="lazy" width="900" height="390"><figcaption>示意图（不是游戏截图）。</figcaption></figure>
 <ol class="steps">
@@ -180,12 +178,11 @@
 <tr><td>数量</td><td>卖 + 收购合计：普通 <strong>16 个</strong> · 茶友 <strong>24 个</strong> · 掌柜 <strong>32 个</strong>（见<a href="member.html">茶屋会员</a>）。开店成功会提示「已开 N / 上限」。会员到期<strong>店不会拆</strong>，照常营业、补货、改价，只是超过 16 个时不能再开新的</td></tr>
 <tr><td>顾客怎么买</td><td>右键箱子 / 告示牌：左边买 1 件；右边左键买一组、右键买 8 件</td></tr>
 <tr><td>收购店</td><td>拿着样品对着箱子 <code class="cmd">/cshop buy 单价</code>（或告示牌第一行 <code>[收购]</code>）。别人右键把东西卖给你，钱从你余额出，你不在线也收</td></tr>
-<tr><td>商街税</td><td>按<strong>单笔成交总价</strong>（单价 × 件数）算：<strong>19 币以内免税</strong>，20 币起对全额收 5%（向下取整，至少 1 币），从收钱的人那里扣。柜台菜单「我的钱包」里写着现在的起征线</td></tr>
-<tr><td>撤店</td><td><code class="cmd">/cshop remove</code> 或 Shift + 右键告示牌（东西还在）</td></tr>
+<tr><td>商街税</td><td>按<strong>单价</strong>算：<strong>单价 19 币以内免税（买一整组也免）</strong>；单价 20 币起每件收 5%（向下取整，至少 1 币），从收钱的人那里扣。所以买一组和一件一件买交的税一样。柜台「我的钱包」里写着现在的起征线；收购店同一条规则</td></tr>
+<tr><td>撤店</td><td><code class="cmd">/cshop remove</code> 或 潜行+右键告示牌（东西还在）</td></tr>
 <tr><td>名录</td><td><code class="cmd">/cshop</code>：全服的店，点一下传送过去</td></tr>
 <tr><td>收银柜台</td><td>家具馆 1,080 币，顾客在 24 格内右键就能买你的商品</td></tr>
 </table></div>
-<figure class="menu-shot"><a href="images/menus/full/market_dir.png"><img src="images/menus/market_dir.png" alt="全服箱子商店名录（/cshop）" loading="lazy"></a><figcaption>全服箱子商店名录（/cshop） · <span class="zoom">点图看每个按钮的说明</span></figcaption></figure>
 </section>
 </main>
 </div>

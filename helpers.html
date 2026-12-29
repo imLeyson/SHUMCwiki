@@ -40,6 +40,7 @@
 <nav id="sidebar" aria-label="目录"></nav>
 <main class="content">
 <header class="page-head"><img class="px" src="images/items/ui_helper.png" alt=""><div><h1>领地帮工</h1><p class="lead">这页讲雇帮工替你干农活；你能让帮工照看田地、茶园、动物和水塘，下线也有收成。</p></div></header>
+<!-- entry:start --><p class="entry"><span class="en-k">入口</span>Shift+F <span class="path"><b>茶屋手账</b><i>›</i><b>家园</b><i>›</i><b>领地帮工 / 茶屋职介所</b></span><span class="or">或</span><code class="cmd">/bangong</code></p><!-- entry:end -->
 <section class="sec sec-top">
 <p>帮工干得比你亲手<strong>少、品质低</strong>，而且<strong>你在线、不挂机</strong>她才全速干活。她是帮你省力的，不是刷钱机器。</p>
 </section>
@@ -88,7 +89,7 @@
 </section>
 <section class="sec">
 <h2 id="职介所">职介所等级</h2>
-<p>常雇帮工有好处：所有帮工<strong>真干活的天数</strong>加起来，升职介所等级。在 <code class="cmd">/bangong agency</code> 第 4 格看。</p>
+<p>常雇帮工有好处：所有帮工<strong>真干活的天数</strong>加起来，升职介所等级。在 <code class="cmd">/bangong agency</code>（茶屋职介所）里看。</p>
 <div class="table-wrap"><table>
 <tr><th>等级</th><th>要干满几天</th><th>解锁</th></tr>
 <tr><td>Lv1</td><td>0</td><td>—</td></tr>
@@ -145,7 +146,7 @@
 </section>
 <section class="sec">
 <!-- 渔夫重做 = CozyLife 1.9.173（本分支 12-23 写成 1.9.168，代码那时没进 main；原定 1.9.171，因撞号改为 1.9.173，数字按 1.9.173 代码）。未上线，上线后合 main。 -->
-<h2 id="渔夫怎么钓">🎣 渔夫怎么钓</h2>
+<h2 id="渔夫怎么钓">渔夫怎么钓</h2>
 <ul>
   <li>一竿一竿慢慢钓：甩竿、浮漂、咬钩、收线，等咬钩 20–40 秒。你在旁边时大约 <strong>每小时 50–60 条</strong>（心情好 65–70 条；冬天在露天少一些，约 40 条），你挂机时减半。</li>
   <li><strong>你下线或走远了她也慢慢钓</strong>：每小时约 15 条，最多算 8 小时（服务器关着的时间不算）。你回来、她那块地加载时一次放进箱子，聊天里会说「你不在的 N 小时里慢慢钓了 M 条」。一样算每天上限、当天第一次放鱼时扣日薪、箱子满了就停。</li>
@@ -158,13 +159,13 @@
 <p>帮工头顶一直写着她在干什么，路过就看得到：</p>
 <div class="table-wrap"><table>
 <tr><th>头顶</th><th>意思</th></tr>
-<tr><td>🎣 钓鱼中 · 今日 12/80 条</td><td>正在干活（农夫「🌾 收庄稼」、茶娘「🍵 采茶中」、养殖员「🐔 照看动物」）</td></tr>
-<tr><td>💤 慢慢钓 · 今日 …</td><td>老板挂机，她半速（别的帮工写「💤 慢慢干 · 今日 …」）</td></tr>
-<tr><td>💤 老板不在 · 慢慢钓着</td><td>老板下线了，渔夫照样慢慢钓（别的帮工写「💤 老板不在线」）</td></tr>
-<tr><td>📦 箱子满了，腾腾地方吧</td><td>箱子装不下了，她停手</td></tr>
-<tr><td>💤 没找到水</td><td>渔夫范围里要至少 3 格水源</td></tr>
-<tr><td>🍃 等庄稼成熟 / 等嫩芽长好</td><td>暂时没活</td></tr>
-<tr><td>😴 今天收工啦 · 今日 80/80 条</td><td>今天上限到了</td></tr>
+<tr><td>钓鱼中 · 今日 12/80 条</td><td>正在干活（农夫「收庄稼」、茶娘「采茶中」、养殖员「照看动物」）</td></tr>
+<tr><td>慢慢钓 · 今日 …</td><td>老板挂机，她半速（别的帮工写「慢慢干 · 今日 …」）</td></tr>
+<tr><td>老板不在 · 慢慢钓着</td><td>老板下线了，渔夫照样慢慢钓（别的帮工写「老板不在线」）</td></tr>
+<tr><td>箱子满了，腾腾地方吧</td><td>箱子装不下了，她停手</td></tr>
+<tr><td>没找到水</td><td>渔夫范围里要至少 3 格水源</td></tr>
+<tr><td>等庄稼成熟 / 等嫩芽长好</td><td>暂时没活</td></tr>
+<tr><td>今天收工啦 · 今日 80/80 条</td><td>今天上限到了</td></tr>
 </table></div>
 <p>打开她的工作页或她的箱子时，聊天里会告诉你上次之后她交了什么（比如「这 3 小时 钓到 23 条：鲜活溪鳕 ×8…」）。</p>
 </section>

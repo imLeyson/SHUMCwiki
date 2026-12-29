@@ -27,7 +27,7 @@ GROUPS = [
 ]
 
 PAGES = [
-    ("index.html", "首页 · 快速上手", "images/art/teahouse.png", "前 10 分钟做什么、最近更新", "新手入门"),
+    ("index.html", "首页 · 快速上手", "images/art/teahouse.png", "前 10 分钟、玩法在哪找、最近更新", "新手入门"),
     ("newbie.html", "新人任务 · 十件小事", "images/items/apprentice_journal.png", "学徒手帐三章十件、吃的礼物、学徒毕业、一键去野外", "新手入门"),
     ("route.html", "新手成长路线", "images/art/signpost.png", "第一天、第一周做什么，每日每周清单", "新手入门"),
     ("town.html", "主城与新手引导", "images/art/torii.png", "茶屋镇、商业街、NPC、资源世界", "新手入门"),
@@ -36,12 +36,12 @@ PAGES = [
     ("homestyle.html", "农耕扩容 · 家常菜", "images/items/home_onion_diced.png", "做菜料、砧板菜刀、稻草帆布堆肥、36 道家常菜", "日常玩法"),
     ("sifang.html", "私房菜 · 私房饮", "images/items/pd_stove_icon.png", "自己配菜酿酒、起名换样子、配方卡、私房小馆", "日常玩法"),
     ("fishing.html", "钓鱼、图鉴与捕虫", "images/art/creel.png", "75 种鱼、十大钓区、诱饵、昆虫", "日常玩法"),
-    ("crafts.html", "工坊 · 料理 · 锻造", "images/art/kettle.png", "酿造台做菜酿酒、宴席、锻造升星、符文", "日常玩法"),
+    ("crafts.html", "工坊 · 料理 · 锻造", "images/art/kettle.png", "酿造台做菜酿酒、宴席、锻造坊大厅、升星、符文、饰品匣", "日常玩法"),
     ("recipes.html", "配方与道具图鉴", "images/art/journal.png", "工作台合成格、灶台菜单、家常菜、小吃、宴席、神器", "日常玩法"),
     ("cozylife.html", "茶屋生活", "images/items/ui_tea_orders.png", "茶屋订单、茶友、师徒、小饭馆、厨艺赛", "日常玩法"),
     ("tools.html", "专精工具", "images/items/net_galaxy.png", "专精鱼竿、捕虫网、锄头、传奇工具", "日常玩法"),
     ("helpers.html", "领地帮工", "images/items/ui_helper.png", "四种帮工、职介所、收益估算", "日常玩法"),
-    ("economy.html", "经济 · 茶屋币", "images/art/purse.png", "怎么赚怎么花、每天上限、商店、建材百货", "经济与专精"),
+    ("economy.html", "经济 · 茶屋币", "images/art/purse.png", "怎么赚怎么花、每天上限、商店、建材百货 844 种", "经济与专精"),
     ("market.html", "茶屋行情", "images/items/ui_market_stats.png", "每天浮动的收购价、卖压、所有玩法共用的出货额度", "经济与专精"),
     ("jobs.html", "职业专精与天赋", "images/art/strawhat.png", "四种专精、天赋、技能、转职卡", "经济与专精"),
     ("member.html", "茶屋会员", "images/items/ui_mui_sponsor.png", "茶友 / 掌柜两档、怎么开通", "经济与专精"),
@@ -64,7 +64,7 @@ PAGES = [
     ("seasons.html", "四季与庆典", "images/art/wreath.png", "换季、庆典、疯狂星期四、连锁挖矿", "活动与小游戏"),
     ("xmas.html", "暖冬铃铛节", "images/items/xmas/xmas_icon_bell.png", "12-24 – 01-03：铃铛、日历、委托、大雪松、兑换铺、驯鹿、派对", "活动与小游戏"),
     ("games.html", "茶屋游园会", "images/items/ui_game_prophunt.png", "躲猫猫、碎茶盘、跑酷、幸运之柱，自己开局", "活动与小游戏"),
-    ("tabletop.html", "茶屋桌游", "images/items/wolf/wolf.png", "骗子酒馆、爆竹轮盘、斗地主、UNO、狼人杀圆桌", "活动与小游戏"),
+    ("tabletop.html", "茶屋桌游", "images/items/wolf/wolf.png", "斗地主、UNO、骗子酒馆、爆竹轮盘、炸金花、国际象棋、狼人杀", "活动与小游戏"),
     ("toys.html", "野外玩具与乐器", "images/items/ins_guitar.png", "咸鱼大棒、竹蜻蜓、星钩爪、乐器", "活动与小游戏"),
     ("items.html", "衣橱与新道具", "images/art/ringbox.png", "试衣间、特效与拖尾、搭配、方块帽、背饰、背包挂失", "装扮"),
     ("gacha.html", "茶屋扭蛋机", "images/items/gacha_key.png", "茶签、概率保底、44 件帽饰背饰玩偶", "装扮"),
