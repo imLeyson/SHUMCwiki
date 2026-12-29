@@ -66,8 +66,8 @@ images/xmas/        暖冬铃铛节：f_*.webp 家具 / 摆件模型渲染（取
 images/newbie/      新人任务：学徒手帐 / 补领子页菜单渲染（SHUMC docs/previews/newbie-chain/render.py，用材质包底图和图标）、/yindao wild 落点示意图
 images/diagrams/    route / town / land / economy / fishing 五页的自绘示意图（主城方位图按 CozySpawn 坐标、圈地 / 合并 / 箱子商店步骤、出货额度曲线按 market.sell-curve、钓鱼大赛领奖台、成长路线；图标取自材质包；生成脚本不在仓库）
 images/cinema/      放映屏示意图（自绘：砌墙、选角、聊天栏、菜单、播放模式、装 mod；不是游戏截图）
-images/menus/       游戏菜单渲染图（只保留箱子部分，网页内嵌用）
-images/menus/full/  同一菜单的完整渲染图（带每个按钮的悬停说明，点图时在灯箱里打开）
+images/tabletop/    炸金花 / 国际象棋：牌型表（tools/zjh_hands.py 用材质包扑克贴图拼）、桌子模型渲染、第一人称软件渲染示意（取自 SHUMC 仓库 docs/pending-1.9.183 / 1.9.184 预览）
+images/misc/        盘子剩几口、乐器琴板这类不是菜单的小示意
 images/mc/          界面小图：星级 / 星尘 / 皇冠 / 爱心 / 钱包、合成箭头、交易箭头、火焰、木板底纹；item/ 原版物品贴图、block/ 原版方块等轴图（Minecraft 26.3 客户端贴图，tools/mc_icons.py 生成）
 images/shots/       实机截图（站长在游戏里拍，见 docs/screenshot-shotlist.md；放进来后运行 python3 tools/shot_todo.py --fill）
 docs/               审查记录 audit-2026-12-13.md、实机截图拍摄清单 screenshot-shotlist.md
@@ -75,6 +75,10 @@ tools/strip_emoji.py  去 emoji / 检查（python3 tools/strip_emoji.py --check�
 tools/mcui.py       把配方 / 兑换表格转成物品格（一次性转换用；item_names*.json 是名字 → 图标对照）
 .nojekyll           让 GitHub Pages 原样发布文件
 ```
+
+## 2026-12-30 起：不放菜单图
+
+站长 12-30：游戏里换了带文字的新茶屋手账，百科**不再放任何菜单渲染图 / 菜单格位说明**（「第几格」「第几行」「右下角」都不写）。每页标题下有一条「入口」（`tools/entries.py` 生成：茶屋手账里的页名 › 按钮名 + 指令），玩法步骤用 `ol.picsteps` 图文卡（物品贴图 + 一句话）。`tools/strip_menus.py` 可重复运行，确保没有菜单图混进来。界面里的 Shift 统一写「潜行」（键盘 Shift+F 除外）。
 
 ## 排版约定（2026-12-09 起，2026-12-13 改版补充）
 
@@ -141,11 +145,9 @@ python3 -m http.server 8000
     <div><div class="i-name">樱花锦鲤</div><div class="i-sub">40–140 cm</div></div></div>
 </div>                                            （加 class="item legend" 是金框，"item oddity" 是虚线框）
 
-<figure class="menu-shot">                        游戏菜单图
-  <a href="images/menus/full/farm_dex.png"><img src="images/menus/farm_dex.png" alt="农耕中心" loading="lazy"></a>
-  <figcaption>农耕中心（/farm） · <span class="zoom">点图看每个按钮的说明</span></figcaption>
-</figure>
-<div class="shots">…多个 figure 并排…</div>
+<p class="entry">…</p>                         入口条（tools/entries.py 生成，别手写）
+<ol class="picsteps"><li><img src="images/items/xx.png" alt=""><div><strong>步骤名</strong>一句话</div></li></ol>   图文步骤卡
+<figure class="art"><img src="images/tabletop/zjh_hands.png" alt="…"><figcaption>…</figcaption></figure>       插图（不放菜单图）
 ```
 
 - 像素图请加 `class="px"`（或放在上面这些组件里），浏览器会用 `image-rendering: pixelated` 放大，不会糊。
@@ -163,7 +165,7 @@ python3 -m http.server 8000
 侧边栏、上一页/下一页和搜索都会自动包含新页面。
 
 4. `<head>` 里 `<!-- meta:start -->` 到 `<!-- meta:end -->` 之间是分享预览（Open Graph）和 canonical 标签，复制页面后把里面的标题、简介和网址改成新页面的；再在 `sitemap.xml` 加一行。
-5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v37；`assets/js/items-db.js` 里的 `shumc-items-vN` 跟着一起改），老访客的搜索才会立刻用上新内容。
+5. 改了页面清单或大改标题后，把 `assets/js/site.js` 里搜索缓存的 `shumc-search-vN` 版本号 +1（现在是 v39；`assets/js/items-db.js` 里的 `shumc-items-vN` 跟着一起改），老访客的搜索才会立刻用上新内容。
 
 ## 图片从哪来
 
@@ -178,8 +180,8 @@ python3 -m http.server 8000
 - **驯鹿模型图**：`images/models/xmas/lost_deer.webp` 裁自 `docs/xmas-2026/preview/v10/v10_xmas_lost_deer.png`。
 - **放映屏示意图**：`images/cinema/*.png` 是自己画的示意（脚本思路：224 宽小画布 + zpix 像素字，×3 放大），没有用原版贴图，也不是游戏截图；Dream Displays 的菜单是 mod 自带界面，图里只画了大概布局。
 - **星渊怪物模型图**：`images/models/monsters/*.webp` 取自 SHUMC 仓库 `resource-pack/monsters/preview/<id>_combat.gif` 的第一帧（待机姿势），抠掉背景和地面阴影后裁边（2026-12-12 按当前 60 层模型全部重做，73 个）。
-- **菜单底图预览**：`images/menus/tg_*.png` 复制自 SHUMC 仓库 `resource-pack/towns_guilds_preview/`（小镇 / 公会 / 公开地点 / 主菜单新布局的底图 4 倍预览，图里的名字只是示例，没有悬停说明）。
-- **菜单渲染图**：用 SHUMC 仓库的 `plugin-src/tools/menu-preview`（本地 Paper 26.3 测试服 + 4 个插件 + MenuHarness 导出 `/tmp/menus.json`，再用 `render_menus.py` 画成 PNG）生成。渲染时的测试玩家是虚拟存档，所以图里的余额、等级、进度只是示例。插件菜单改版后，重新跑一遍工具，把对应 PNG 覆盖到 `images/menus/full/`；`images/menus/` 里的是裁掉右侧说明栏和下方空背包后的版本（宽 672 像素）。
+- **（12-30 起停用，图已删）菜单底图预览**：`images/menus/tg_*.png` 复制自 SHUMC 仓库 `resource-pack/towns_guilds_preview/`（小镇 / 公会 / 公开地点 / 主菜单新布局的底图 4 倍预览，图里的名字只是示例，没有悬停说明）。
+- **（12-30 起停用，图已删）菜单渲染图**：用 SHUMC 仓库的 `plugin-src/tools/menu-preview`（本地 Paper 26.3 测试服 + 4 个插件 + MenuHarness 导出 `/tmp/menus.json`，再用 `render_menus.py` 画成 PNG）生成。渲染时的测试玩家是虚拟存档，所以图里的余额、等级、进度只是示例。插件菜单改版后，重新跑一遍工具，把对应 PNG 覆盖到 `images/menus/full/`；`images/menus/` 里的是裁掉右侧说明栏和下方空背包后的版本（宽 672 像素）。
 
 只提交页面里真正用到的图片，没用到的可以删掉。
 
@@ -206,3 +208,4 @@ python3 -m http.server 8000
 - **2026-12-20 傍晚 卖价按出货价第二版**（站长同意；数值依据 SHUMC b87543ef：`econ/PriceTableV2` + `MarketManager.computeBalance` 保底，对照 `docs/prices-before-after-v2.txt`，线上 CozyLife 1.9.149 config 无 `market.price-mult` 覆盖、`price-balance.rules` 用缺省 v2）：farming 12 种特色作物 / 原版作物 / 牧场加工品、recipes 灶台 34 道 / 家常菜 36 道 / 老 17 道 / 宴席一份 / 做菜料、crafts 茶饮、homestyle 做菜料与「家常菜是赚钱菜」，全部写成出货底价（星级 / 体型、行情前；作物写普通 ~ 珍品并附行情 0.6–1.45 后的范围，工坊行情 0.7–1.35）；建材百货 town「615 种」/ economy「600 多种」统一成线上开服日志的 687 种商品；cinema 加「屏幕是红色进度条？」FFmpeg 排查、mod 1.10.12 或更新
 
 - **2026-12-22 同步 rel1160**（站长 23:08「可以，补充好」；线上 2026-12-22 19:27 起 CozyLife 1.9.160 / CozyFish 1.5.17 / CozyAbyss 0.12.6，代码依据 SHUMC 49d12ac8，数值按线上 config）：pvp 新增「切磋」（/qiecuo、/guild duel、公会成员页；12 格 / 30 秒 / 3 秒倒数 / 场地 24 格 / 180 秒平局 / 2 颗心算输；只在两人之间解开同公会免伤与新手保护）；member 新增「掌柜飞行」（主世界含野外与领地，交手后 10 秒不给、自动缓降免摔，切磋中不给）；towns 新增「小镇领地额度」（quota-v3：基础 2 万、活跃居民 1 万 / 其他居民 1 千、近 4 周最好一周、新镇 30 天起步期、捐格 / 买格 20 / 30 / 50 / 80 币每格、每镇最多买 20 万格、休眠 30 天、80% / 95% 提醒、迁移保底），繁荣度表补 Lv6–Lv10，建镇费按小镇扶持改 3,000（land / faq 同步）；items 背饰补 3D 重挂与「着色器背饰」/yichu shader；fishing / cozylife 鱼饵按 CozyFish 1.5.17（+5%、对口 +4%、权重 ×2 / ×3、单独封顶 15% / 活虫 22%、咬钩快 15%、香饵共 +8%）；abyss「只用弓」挑战房 0.12.6；social 萌宠动作预览 6 张；sifang 已退役一栏；commands / guilds 补指令；首页最近更新与本次更新卡片；页脚版本号；搜索缓存 v36。
+- **2026-12-23 会员特权写清楚 + 查方块记录（待上线，分支 wiki/member-perks-1223）**（站长 14:23「会员增加 /co i」、14:25「把特权都写清楚」；代码依据 SHUMC CozyLife 1.9.167）：member 两档表补私房配方本（菜 / 饮各 10 / 16 道，普通 6 道，漆木食盒 / 琉璃盏）、掌柜免费帽饰写明 25 顶、新行「查方块记录 /co i」；新段「查方块记录」（左键谁放 / 谁挖、右键邻格和门按钮、/co l 2 翻页、别人领地没权限的箱子不查、不能回滚 / 搜索、到期收回）；入口写 /huiyuan tequan；到期段补飞行和查方块收回；搜索缓存 v39（v38 留给 wiki/daixin-1223）。上线后再合 main。

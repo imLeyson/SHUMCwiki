@@ -817,3 +817,28 @@ li.idb-rc { list-style: none; margin: 8px 0 8px -1.3em; padding: 6px 8px; backgr
   .idb-top .idb-ib { order: 2; }
 }
 @media (min-width: 1100px) { .idb-list { grid-template-columns: 1fr 1fr 1fr; } }
+
+/* ---------- 入口条与图文步骤（2026-12-30 重写：不再放菜单图，菜单本身已经有文字） ---------- */
+.entry { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 10px 0 14px; padding: 8px 12px;
+  background: var(--paper-3); border: 2px solid var(--wood-dk); box-shadow: inset 2px 2px 0 var(--paper-hi), inset -2px -2px 0 #d6b68d; }
+.entry .en-k { font-weight: 800; color: #fff; background: var(--wood-dk); padding: 1px 8px; margin-right: 2px; }
+.entry .path { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px 4px; }
+.entry .path b { font-weight: 800; color: var(--ink); background: var(--strip); padding: 0 6px; border: 1px solid #d6b68d; white-space: nowrap; }
+.entry .path i { font-style: normal; color: var(--muted); }
+.entry .or { color: var(--muted); }
+.picsteps { list-style: none; counter-reset: ps; padding: 0; margin: 12px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.picsteps > li { counter-increment: ps; position: relative; display: flex; gap: 10px; align-items: flex-start; padding: 10px 10px 10px 12px; margin: 0;
+  background: var(--paper); border: 2px solid var(--wood-dk); box-shadow: inset 2px 2px 0 var(--paper-hi), inset -2px -2px 0 #d6b68d; }
+.picsteps > li::before { content: counter(ps); position: absolute; top: -10px; left: -6px; min-width: 22px; height: 22px; display: grid; place-items: center;
+  font-weight: 800; font-size: 13px; color: #fff; background: var(--rose); border: 2px solid var(--wood-dk); }
+.picsteps > li > img, .picsteps > li > .slot { flex: 0 0 40px; }
+.picsteps > li > img { width: 40px; height: 40px; object-fit: contain; image-rendering: pixelated; }
+.picsteps > li > div { min-width: 0; }
+.picsteps > li strong { display: block; margin-bottom: 2px; }
+figure.art { margin: 12px 0; text-align: center; }
+figure.art img { max-width: 100%; height: auto; image-rendering: pixelated; border: 2px solid var(--wood-dk); background: var(--paper-3); }
+figure.art figcaption { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.where-table td:first-child { white-space: nowrap; font-weight: 800; }
+ol.picnotes { list-style: disc; padding-left: 22px; margin: 8px 0; }
+ol.picnotes > li { margin: 4px 0; }
+ol.picnotes > li > span { display: inline; }
