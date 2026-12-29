@@ -70,7 +70,7 @@ def main():
                 e['py'], e['pi'] = it['py'], it.get('pi', '')
             db.append(e)
     out = os.path.join(ROOT, 'assets/search-index.json')
-    json.dump({'v': 37, 'sections': sections, 'items': items, 'db': db}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'v': 40, 'sections': sections, 'items': items, 'db': db}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(len(sections), '段', len(items), '个页面物品', len(db), '件物品查询 →', out, os.path.getsize(out), '字节')
 
 
